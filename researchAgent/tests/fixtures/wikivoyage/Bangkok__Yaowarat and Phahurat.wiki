@@ -1,0 +1,669 @@
+{{pagebanner|Yaowarat banner.jpg|pgname=Yaowarat and Phahurat|caption=Yaowarat Road|star=yes|dotm=yes}}
+[[File:Bangkok Wikivoyage locator maps - Yaowarat and Phahurat.png|150px|thumb|right|Location of the neighbourhoods Yaowarat and Phahurat in Bangkok]]
+'''Yaowarat and Phahurat''' (Thai: เยาวราชและพาหุรัด) is Bangkok's multicultural district, located west of [[Bangkok/Silom|Silom]] and southeast of [[Bangkok/Rattanakosin|Rattanakosin]]. Yaowarat Road is the home of Bangkok's sizeable Chinese community, while those of Indian ethnicity have congregated around Phahurat Road. By day, Yaowarat doesn't look that much different from any other part of Bangkok, though the neighbourhood feels like a big street market and there are some hidden gems waiting to be explored. But at night, the neon signs blazing with Chinese characters are turned on and crowds from the restaurants spill out onto the streets, turning the area into a miniature Hong Kong (minus the skyscrapers). Phahurat is an excellent place for buying fabrics, accessories and religious paraphernalia. A visit to the area is not complete without having some of its amazing delicacies that sell for an absolute bargain — such as bird's nest soup or some Indian curries.
+
+==Understand==
+[[File:Yaowarat Road in Samphanthawong District, Bangkok, Thailand.jpg|thumb|400px|Yaowarat Road]]
+Compared to the rest of the city, this district is fairly compact and can best be explored in [[Yaowarat and Phahurat Tour|a full-day (and night) walking tour]]. You'll come across street markets, shophouses, gold shops, beautiful remnants of colonial-style architecture and some interesting temples. Instead of tramping from temple to temple, this neighbourhood is mostly about catching a brief peek into commercial Bangkok as it has been the last two centuries. Rushing through won't be rewarding—take your time instead, sitting at a plastic chair and watching local traders sell their wares. As the street markets are not targeted to foreigners, you will find a wide array of products: ceramics, fabrics, gold, tacky teenager ware, ant-killer chalk, Bollywood films, ginseng roots. Who knows what you'll end up with at the end of the day. It is best to come during weekdays, as many stores close during the weekends. Also keep in mind that most shops close at 17:00 after which most of the area gets pretty much deserted (Yaowarat Road being a noteworthy exception).
+
+===Orientation===
+
+Orientation in Yaowarat is even trickier than elsewhere in Bangkok. The area is filled with narrow alleys and obscure pedestrian-only routes, and is crossed by a few giant roads that feel like small highways. Finding your way around is difficult as road signs are blocked by the bulk of neon-signs and other merchandise that sellers hang up to attract customers. The perfect map for the district still has to be created, so adapt to the situation and expect to get lost often. Also take note that alleys often bear the name '''trok''' instead of the usual '''soi''' and that many have multiple names attached to them. For example, Trok Issaranuphap is often signposted as Soi Issaranuphap or as Soi 16, while Soi Phadung Dao is also known as Soi Texas.
+
+Yaowarat is centred, as could be expected, around '''Yaowarat Road''', a big road bursting with neon signs. North of it is '''Charoen Krung Road''', which is also one of Bangkok's major traffic arteries. Running parallel to the south of Yaowarat Road is '''Sampheng Lane''', which is also known as Soi Wanit 1, a narrow pedestrian-only lane with many small department stores. Crossing these three streets is the pedestrian-only '''Trok Issaranuphap''', another interesting lane for shopping and having small snacks. Another small lane crossing Yaowarat Road is '''Soi Phadung Dao''', the place to go when you're hungry.
+
+[[File:Phahurat Road.JPG|right|thumb|350px|Phahurat Road]]
+Phahurat is centred around '''Phahurat Road''', which starts immediately west of Sampheng Lane. It is crossed by '''Chakphet Road''' and '''Tri Phet Road''', both major roads that have to cope with the immense traffic coming from the Memorial Bridge.
+
+===History===
+
+Yaowarat is one of the oldest Chinese communities in Thailand. The story of the Chinese in Bangkok starts in the late 1700s, when poor peasants from China's [[Chaoshan]] region moved to the Grand Palace area in [[Bangkok/Rattanakosin|Rattanakosin]]. They came to Siam to find work in [[Bangkok/Thonburi|Thonburi]] at the other side of the Chao Phraya River (which at that time was the capital of the country). The Chinese were requested to move outside the city walls when King Rama I set up his new capital in the Grand Palace area in 1782. 
+
+The new Chinese neighbourhood, nowadays named after Yaowarat Road, became Bangkok's main centre of commerce for the following two centuries. Formerly impoverished peasants worked their way up to become the backbone of trade in Siam. It also became known as a seedy area thriving on brothels, gambling houses and opium dens, though these activities are illegal nowadays and no longer to be found in the district. The business centre of the district moved from Sampheng Lane to Yaowarat Road and Charoen Krung Road in 1891, when those roads were built by a decree of King Rama V.
+
+A few years later a fire broke out, which opened the way for the construction of Phahurat Road in 1898. King Rama V named it after his daughter Phahurat Maneemai, in remembrance of her early death at the age of ten. The area used to be an enclave of Vietnamese immigrants, who had lived here since the reign of King Taksin in the late eighteenth century. Construction of the road made way for the Indian community to move in and since then, this neighbourhood evolved its own South Asian character that persists today.
+
+As Thailand became one of Asia's emerging economies, the commercial core moved from Yaowarat and Phahurat to the [[Bangkok/Siam Square|Siam Square]] area. However, this multicultural district still shows what commercial Bangkok has been like for almost two decades.
+
+==Talk==
+Although everybody speaks Thai as well, many older residents of Yaowarat speak [[Teochew phrasebook|Teochew]] as their mother tongue.
+
+==Get in==
+{{mapframe|13.73876|100.5069|width=610|height=500|zoom=15|staticmap=yaowarat-map.png}}
+{{mapshapes|Q806501}} <!-- BTS -->
+{{mapshapes|Q806485}} <!-- MRT -->
+{{mapshape|title=Airport Rail Link (ARL)|wikidata=Q1133704|type=geoline|stroke=#761f21|stroke-width=4|stroke-opacity=1}}
+{{Mapmask|13.7290,100.5124|13.7314,100.5149|13.7327,100.5155|13.7343,100.5158|13.7353,100.5158|13.7367,100.5157|13.7381,100.5156|13.7367,100.5190|13.7406,100.5199|13.7412,100.5157|13.7424,100.5158|13.7456,100.5163|13.7464,100.5117|13.7490,100.5044|13.7477,100.5041|13.7485,100.4963|13.7456,100.4963|13.7443,100.4965|13.7427,100.4948|13.7407,100.4938|13.7401,100.4952|13.7384,100.5012|13.7370,100.5065|13.7350,100.5097|13.7318,100.5116|13.7290,100.5124}}
+
+===By boat===
+
+Due to its location at the Chao Phraya River, most visitors enter Yaowarat and Phahurat using the Chao Phraya Express Boat service. A single trip from [[Bangkok/Rattanakosin|Rattanakosin]] or [[Bangkok/Silom|Silom]] takes about 20 minutes and costs around 18 baht. The most important stops are the '''Rachawongse''' and '''Si Phraya''' piers, both of which are served by all lines. Rachawongse is an ideal stop for central Yaowarat, while Si Phraya is close to the southeastern part of the district. Phahurat can best be reached using the '''Memorial Bridge''' pier (''Saphan Phut''), which is only attended by no-flag and orange flag lines. Other piers that could be useful are '''Rachini''' and '''Marine Department''', both of which are only served by no-flag lines.
+
+If you're coming from Thonburi, you can cross the river by taking a ferry. There is a ferry service from Kanlayanamit to Pak Khlong Talat, from Dindaeng to Rachawongse and from Klongsan to Si Phraya. Ferries leave about every 15 minutes for just 3 baht.
+
+===By public transit===
+
+Yaowarat and Phahurat can directly be reached by metro if you are coming from [[Bangkok/Silom|Silom]], [[Bangkok/Sukhumvit|Sukhumvit]] or [[Bangkok/Ratchadaphisek|Ratchadaphisek]]. The MRT's '''Hua Lamphong''', '''Wat Mangkon''' and '''Sam Yot''' stations are all lined along Charoen Krung Road, one of the area's two main arteries, and provide convenient access.
+
+===By bus===
+
+The bus system in Bangkok is complex, but it is actually one of the cheapest ways to travel around the city. Many lines run through the district, but let's start with a warning: as Yaowarat Road is a one-way road, bus lines only use it in westwards direction (to Rattanakosin). Buses going east use Charoen Krung Road instead!
+
+Ordinary and air-conditioned bus '''25''' is the most important bus route. It starts in the far southeast of [[Bangkok/Sukhumvit|Sukhumvit Road]], then follows that road northwest before heading through Ratchaprasong intersection (for [[Bangkok/Siam Square|Siam Square]]), Ratchadamri Road, [[Bangkok/Silom|Silom intersection]], Rama IV Road, Hualamphong Train Station and then runs right through Yaowarat Road and Phahurat Road. This route can also be taken from the other direction, then it comes from Tha Chang pier (near the Grand Palace in [[Bangkok/Rattanakosin|Rattanakosin]]) and takes Charoen Krung Road instead of Yaowarat Road.
+
+From [[Bangkok/Khao San Road|Khao San Road]], catch ordinary (circular) bus '''56''' which runs along Tanao Road at the eastern tip of Khao San Road and then goes south through Maha Chai Road and Chakphet Road (get off after the Merry King department store for Phahurat Road and Sampheng Lane; don't miss it, as it will cross the bridge to Thonburi right after). Ordinary bus '''4''' comes from [[Bangkok/Silom|Silom intersection]] along Rama IV Road and passes Hualamphong Train Station through Yaowarat Road and then goes southwest over the Phra Pok Klao bridge to [[Bangkok/Thonburi|Thonburi]] (as with all routes, in eastwards direction Yaowarat Road is skipped in favour of Charoen Krung Road).
+
+===By train===
+
+Yaowarat and Phahurat can easily be reached from '''Hualamphong Train Station''', which is on the eastern border of the district.  However, more and more long-distance services are being relocated to the new central station at [[Bang Sue]] on the northern outskirts of the city.
+
+==See==
+Sights abound around Yaowarat and Phahurat, but if you're looking for "must-sees", you might want to visit [[Bangkok/Rattanakosin|Rattanakosin]] first. While enjoying a relaxed walk through this district, you should at least incorporate a visit to '''Wat Mangkon Kamalawat''' and '''Wat Traimit'''. Other sights could be considered optional or more interesting for adventurous travellers.
+
+===Temples===
+* {{see
+| name=Guru Tawan Sikh Temple | alt=คุรุดวาราศรีคุรุสิงห์สภา Gurudwara Siri Guru Singh Sabha | url= | email=
+| address=565 Chakphet Rd | lat=13.74417 | long=100.50109 | directions=next to the India Emporium, south of the Phahurat Rd and Chakphet Rd intersection
+| phone=+66 2 221-1011 | tollfree=
+| hours=10:00-18:00 daily | price=Free
+| wikidata=Q97368877
+| content=Established in 1932, this Sikh temple is the most iconic landmark of Phahurat. It is a white six-storey building with a large golden dome on top, and is the second-largest Sikh temple outside India. This temple is very important for daily life as most Indians in this neighbourhood are Sikhs. The main room is on the fourth floor, and it is possible for non-Sikhs to enter, but they need to take off their shoes and cover their head with an orange cloth. The Sikh community gathers in large numbers on Sundays and during religious festivals. They serve free Indian vegetarian food in the community kitchen on these occasions.
+}}
+*{{see | name=Wat Chai Chana Songkhram | alt=วัดชัยชนะสงคราม | url=http://watchaichana.siam2web.com/ | email= | address=83 Chakrawat Rd | lat=13.744722 | long=100.505833 | directions=walk 150 m north along Chakrawat Rd from Yaowarat Rd | phone=+66 2 221-4310 | tollfree= | hours= | price=Free | wikidata=Q13020660 | content=This third-class royal temple dates from 1848, the reign of King Rama III. The temple was the project of chief commander Chao Phraya Bodindecha, who led Siam to victory in the wars against Vietnam and Cambodia. He designated his house and the surrounding land as a site for a new temple, which he called "War Victory Temple" as a commemoration to his victories. It is a relatively large temple complex with an enshrined Buddha inside the main building.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+[[Image:Crocodile in a pond in Wat Chakrawat, Samphanthawong District, Bangkok, Thailand.jpg|right|thumb|350px|Crocodile at Wat Chakrawat]]
+
+* {{see
+| name=Wat Chakrawat | alt=วัดจักรวรรดิราชาวาสวรมหาวิหาร | url= | email=
+| address=Chakrawat Rd | lat=13.742199 | long=100.504158 | directions=enter the compound via a small alley from Maha Chak Rd
+| phone= | tollfree=
+| hours= | price=Free
+| wikidata=Q2552262
+| content=The temple itself actually is rather small, though it does have some interesting features. To the right as you walk through the gate is a small viharn. Its outer wall is decorated in a remarkable black and gold pattern, which is unusual, as usually these decorations are found on interior walls. Most travellers like to visit this place for its serene atmosphere with crocodiles, birds, dogs, birds, and relaxed monks. Crocodiles have been living in the small pond beside the temple for about fifty years. At that time, a crocodile that was found in the Chao Phraya River was brought to this temple for the safety of Bangkok's citizens. This original crocodile can still be viewed in the glass case above the pond.
+}}
+* {{see
+| name=Wat Ga Buang Kim | url= | email=
+| address=Soi Krai | lat=13.7414 | long=100.5053 | directions=walk into the small alleys from Anawong Rd or Rachawongse Rd
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=Definitely off the tourist trail, this more or less deserted temple shows how local residents practise their religion. The most interesting room is the wonderfully ornamented '''Boonsamakan Vegetarian Hall''', which is home to miniature gold characters reappearing several times in different moods and positions. Around the doorway, at the top of the stairs, you can find finely crafted ceramic figurines drawn from Chinese opera stories. Chinese opera performances are occasionally held at the other building in the temple compound.
+}}
+* {{see
+| name=Wat Kanikapon | alt=วัดกณิการ์ผล, also known as Wat Mae Lao Feng | url= | email=
+| address=Trok Issaranuphap | lat=13.74436 | long=100.51005 | directions=at the intersection of Trok Issaranuphap and Phlap Phla Chai Rd
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=A short walk from the much-visited Wat Mangkon Kamalawat is Wat Kanikapon, built in the late 19th century. Certainly off the beaten path, if it is known by travellers, then it is because the temple was founded by a brothel owner. The dark green tiles decorate that the window frames bear resemblance to the green curtains used in the brothels that once thrived in Yaowarat (in Thailand, green was used to designate brothels in a similar way as red was used to designate brothels in the West). Next to the ubosot in a smaller viharn housing a Western-looking Buddha image.
+}}
+* {{see
+| name=Wat Mangkon Kamalawat | alt=วัดมังกรกมลาวาส Dragon Flower Temple or วัดเล่งเน่ยยี่ Wat Leng Noei Yi | url= | email=
+| address=Charoen Krung Rd | lat=13.74359 | long=100.50957 | directions=at the Charoen Krung Rd and Trok Issaranuphap intersection, take the small passageway from Charoen Krung Rd
+| phone=+66 2 222-3975 | tollfree= | fax=
+| hours=06:00-17:00 daily | price=Free
+| content=On the list of every Yaowarat visitor, you will be amazed by the impressive multi-tiered gateway when you enter the temple. It is a Mahayana Buddhist temple, the school of Buddhism followed by most Chinese, and it has mixed with other Chinese practices like Confucianism and Taoism. It was built in 1871 in the traditional [[Chaoshan|Teochew]] architectural style. There are plenty of statues and shrines inside. Most interesting is the part right after the second entrance. Four golden statues will greet you, each with a symbolic object: a parasol, a pagoda, a snake's head, and a mandolin. It is one of Chinatown's liveliest temples with many Thai-Chinese praying and burning incense.
+}}
+* {{see
+| name=Wat Pathum Khongkha | alt=วัดปทุมคงคา | url= | email=
+| address=Song Wat Rd | lat=13.73594 | long=100.51074 | directions=between Sampheng Lane and Soi Wanit 2
+| phone= | tollfree= | fax=
+| hours=07:00-18:00 daily | price=Free
+| content=This ancient monastery was founded in the Ayutthaya period. It was renovated during the reign of King Rama I by a rich Thai citizen, who gave the temple its current name. The main Buddhist image in the temple is in the subduing mara posture. The doors and windows are exquisitely decorated in with lacquered ornamentation in gold leaf patterns. Behind the temple is the Execution Stone, where King Rama III ordered the execution of Krommaluang Rak Ronnaret for planning a rebellion against him. The canal in front of the temple is a holy site as the ash of cremated members of the royal family and the royal elephants are scattered here. The temple has been completely restored, making the golden Buddha images look shinier than ever.
+}}
+* {{see
+| name=Wat Ratchaburana | alt=วัดราชบูรณะหรือวัดเลียบ | url= | email=
+| address=Tri Phet Rd | lat=13.74216 | long=100.49924 | directions=at the Tri Phet Rd and Chakrawat Rd intersection
+| phone=+66 2 225-1595 | tollfree= | fax=
+| hours=06:00-18:00 daily | price=Free
+| content=This temple is at the foot of the Rama I Memorial Bridge on the Bangkok side. Built in the late Ayutthaya period by a Chinese merchant, it is otherwise known as Wat Liap and is one of the 3 principal temples of the capital which include Wat Ratchaburana, Wat Ratchapradit, and Wat Mahathat. It had been regularly restored since the reign of King Rama I through to the reign of King Rama VII, except in the sixth reign. Some of the temple's principal buildings, especially Phra Ubosot, the ordination hall, which houses mural paintings by Khrua In Khong, were badly damaged by bombing during World War II. The buildings were later restored to their good condition.
+}}
+* {{see
+| name=Wat Samphanthawong | alt=วัดสัมพันธวงศารามวรวิหาร | url= | email=
+| address=Song Sawat Rd | lat=13.73849 | long=100.50998 | directions=north of the Song Sawat Rd and Sampheng Lane intersection
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=In the Ayutthaya period this temple bore the name "Wat Ko", which means "island temple", as it was surrounded by a canal flowing from the Chao Phraya River. King Rama I turned it into a royal temple in 1796. King Rama IV gave the temple its current name after Prince Samphanthawong. Inside is a statue of Mara, with rows of golden Buddhas at the back.
+}}
+* {{see
+| name=Wat Traimit | alt=วัดไตรมิตรวิทยารามวรวิหาร | url= | email=
+| address=Tri Mit Rd | lat=13.73799 | long=100.51365 | directions=from Yaowarat Rd, take a left at the Odeon Circle
+| phone=+66 2 225-9775 | tollfree= | fax=
+| hours=08:00-17:00 daily | price=20 baht
+| content=This temple is one of the highlights of Yaowarat, but was built in a traditional Thai architectural style. It houses the '''Phra Phuttha Maha Suwan Patimakon''' (พระพุทธมหาสุวรรณปฏิมากร), the world's largest solid-gold Buddha image, which originates from the Sukhothai period. It is over 3&nbsp;m tall and weighs 5.5 tonnes, with an interesting history. The image was only rediscovered about 50 years ago when it dropped from a crane while being moved. This cracked the plaster exterior that was (as it's said) applied to hide the image from the invading Burmese army. There is an impressive white structure with a golden spire next to the temple, that reaches higher than many other buildings in the district.
+}}
+
+===Shrines===
+[[File:Leng buai ia shrine.jpg|thumb|350px|Leng Buai Ia Shrine]]
+* {{see
+| name=Leng Buai Ia Shrine | alt=ศาลเจ้าเล่งบ๊วยเอี๊ยะ | url= | email=
+| address=Trok Issaranuphap | lat=13.74202 | long=100.50918 | directions=from Yaowarat Rd, walk north into Trok Issaranuphap and take a right
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This shrine, housed in a traditionally Chinese-style building is considered to be the oldest Chinese shrine in Thailand. This claim is based on the plaque inside with a Chinese inscription that states that the shrine was built in 1658. That year corresponds to the Ayutthaya period, far before Bangkok became the capital of the country. During all these years, Chinese businessmen in the area came to the shrine for refuge and to improve the prosperity of their businesses. The roof is made of glazed coloured tiles with two ceramic-clad dragons on top. The two main columns beside the entrance also both feature a ceramic-clad dragon. Inside there is a shrine dedicated to Leng Buai Ia and his wife in the centre, a shrine dedicated to the deity Going-Wu on the left and a shrine dedicated to the Queen of Heaven on the right.
+}}
+*{{see
+| name=Kwong Siew Foundation | alt=มูลนิธิกว๋องสิว | url= | email=
+| address=5/3-5/5 Charoen Krung Rd | lat=13.74175 | long=100.51076 | directions=from Yaowarat Rd, walk north through Soi Phadung Dao and take a left
+| phone=+66 2 226-5704 | tollfree= | fax=
+| hours= | price=
+| content=As with the other foundations and medical centres in the area, this charity also has an impressive shrine known as the '''Guang Dong Shrine''' (ปูชนียสถานมณฑลกวางตุ้ง). This 130-year old shrine was built in a traditional Chinese style and used to be a meeting place of overseas Chinese from the Guangdong region in China. It was built mostly with construction materials and Buddha images from their homeland.
+}}
+* {{see
+| name=Li Thi Miew Shrine | alt=ศาลเจ้าหลีตี่เบี้ยว | url= | email=
+| address=494 Plap Phla Chai Rd | lat=13.74283 | long=100.51030 | directions=from Charoen Krung Rd, walk into Plaeng Nam Rd and follow the road on the left-hand side
+| phone=+66 2 221-6985 | tollfree= | fax=
+| hours= | price=
+| content=One of the larger and more open Chinese shrines in Bangkok, you'll not find many other travellers here. This Taoist temple has a large roof with plenty of smaller shrines. As typical in Chinese shrines, the roof features two dragons that play with a pearl. The building next to the temple features a large shrine, which just like the Thien Fa Foundation, is dedicated to Kuan Yin, the Goddess of Mercy.
+}}
+*{{see
+| name=Poh Teck Tung Foundation | alt=มูลนิธิป่อเต็กตึ๊ง | url=http://pohtecktung.org/ | email=
+| address=326 Chao Kham Rob Rd | lat=13.74434 | long=100.51091 | directions=at the end of Soi Issaranuphap, pass the police station and cross the street
+| phone=+66 2 225-0020 | tollfree= | fax=
+| hours=07:00-20:00 daily | price=Free
+| content=This charity organisation was established by Dr Utain Techapaiboon more than 100 years ago for arranging funerals for unidentified corpses, such as accident victims. Between the foundation and the Li Thi Miew Shrine are plenty of funerary paraphernalia shops. Most interesting is the '''Da Feng Zu Shrine''' inside. It is a very lively shrine with many Thai-Chinese coming over to worship the Da Feng Zu God, make merit and get rid of their bad fortune. Many satin banners and paper offerings such as fake money are burned to ensure that the spirit of the deceased has lots of good things in the afterlife.
+}}
+* {{see
+| name=San Jao Sieng Kong | alt=ศาลเจ้าเซียงกง | url= | email=
+| address=Soi Wanit 2 | lat=13.73501 | long=100.51171 | directions=from Soi Wanit 2 or Song Sawat Rd, walk into Soi Phanu Rangsi and follow the signs to River View Guesthouse
+| phone= | tollfree= | fax=
+| hours=06:00-18:00 daily | price=Donation requested
+| content=In one of the small sois and particularly difficult to find, this 200-year old riverbank shrine is one of the oldest Chinese shrines in the city. It is guarded by a playful rooftop terracotta dragon. One of the former owners of the shrine made money by collecting taxes on birds nest delicacies. It gets lively during the Vegetarian Festival in October, when Chinese operas and fairground games are staged. It is in the middle of the Sieng Kong Zone, a car spare parts market named after the shrine, and thus could be combined with a visit to it.
+}}
+* {{see
+| name=Thien Fa Foundation | alt=มูลนิธิเทียนฟ้า | url= | email=
+| address=Yaowarat Rd | lat=13.7381 | long=100.5123 | directions=walk towards and into Yaowarat Rd from the Odeon Circle
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This is the oldest charitable society of Bangkok, founded in 1902 by Chinese immigrants. The local clinics at the site provide free medical treatment for the poor using traditional Chinese as well as modern practices. Most interesting for foreign visitors is the courtyard which boasts the '''Guan Yin Shrine''' (ปูชนียสถานเจ้าแม่กวนอิม), commonly known as the "Shrine for the Goddess of Mercy". Local visitors of the shrine follow the Mahayana school of Buddhism, which is different from the Theravada school that is dominant in Thailand. The statue of the goddess Ming, to whom the shrine is dedicated, is the highlight of the temple. The statue was carved out from a single piece of solid teak and shows Ming in the attitude of giving blessings. It was carved in China in Tang Dynasty-style and is believed to be around 800 years old. The statue has been in possession of the foundation since 1958, when it was taken out of China and placed inside the temple. The exterior's architecture is typically Chinese with an impressive roof and beautiful teak carvings of dragons and other Chinese symbols. It is particularly lively during [[Chinese New Year]].
+}}
+
+===Museums and monuments===
+*{{see
+| name=Chinese shophouses | url= | email=
+| address=Maha Chak Rd | lat=13.74308 | long=100.50491 | directions=from Sampheng Lane, walk north into Maha Chak Rd for about 30&nbsp;m, then take a left into a covered passage
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=Rows of stuccoed yellow Chinese shophouses are to be found far inside an alley. It's a serene and peaceful environment seemingly far away from urban life. They are typical for the area, and photogenic too, so don't miss a picture of these. (Note: As of August 2016 these shophouses are barricaded off and being renovated, so you can't actually see anything.)
+}}
+
+[[File:Arch in Samphanthawong District, Bangkok, Thailand.jpg|right|thumb|350px|Chinese arch that marks the beginning of Yaowarat Rd]]
+
+* {{see
+| name=King's Birthday Celebration Arch | alt=ประตูจีนที่วงเวียนโอเดียน | url= | email=
+| address= | lat=13.73723 | long=100.51301 | directions=at the Odeon Circle, the Tri Mit Rd and Charoen Krung Rd intersection
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=This Chinese-style ceremonial gate was built by Thais of Chinese descent to show their loyalty to King Bhumibol Adulyadej. It was officially inaugurated on his 72nd birthday on 5 December 1999. The four Chinese characters on the arch mean "Long Live The King" and are in the handwriting of HRH Princess Maha Chakri Sirindhorn (who is fluent in Chinese).
+}}
+* {{see
+| name=King Rama I the Great Monument | alt=พระบรมราชานุสาวรีย์พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช | url= | email=
+| address=Tri Phet Rd | lat=13.74064 | long=100.49801 | directions=behind the Memorial Bridge
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=Built in commemoration of Bangkok's 150th anniversary celebrations in 1932, the monument is at the foot of the Great Memorial Bridge on the Bangkok side. King Rama I was the first king in the Royal House of Chakri and founder of Bangkok as the capital of the Kingdom of Siam, as Thailand was then known. He was born in Ayutthaya, one of Thailand's former capitals, on 20 March 1736. He ascended to the throne on 6 April 1782 and passed away 27 years later.
+}}
+* {{see
+| name=Samphanthawong Museum | alt=พิพิธภัณฑ์ท้องถิ่นกรุงเทพมหานคร | url= | email=
+| address=Song Wat Rd | lat=13.73687 | long=100.51093 | directions=inside Wat Pathum Khongkha School, enter building 2 and head upstairs
+| phone=+66 2 233-3216 | tollfree= | fax=
+| hours=Mon-Fri 08:00-16:00 | price=Free
+| content=This community museum is dedicated to the early Chinese immigrants in Bangkok. Pictures and text in Thai and English give the visitor an overview of the history of this ethnic group and their lives and contributions to Yaowarat (part of which is also called Samphanthawong District). There are pictures to see what Sampheng Lane was like about one hundred years ago. An interesting museum if you want to get a deeper understanding of the area.
+}}
+
+===European-style buildings===
+[[File:ธนาคารกรุงเทพสาขาสำเพ็ง947.jpg|thumb|300px|Bangkok Bank Building]]
+
+* {{see
+| name=Bangkok Bank Building | alt=ธนาคารกรุงเทพ | url= | email=
+| address=Sampheng Lane | lat=13.74073 | long=100.50711 | directions=at the Sampheng Lane and Mangkon Rd intersection
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Opposite the Tang To Kang gold shop, and quite similar to it, the Bangkok Bank Building is one of Bangkok's oldest commercial buildings. The exterior is an example of classic early Rattanakosin-style with clear European influences. The interior is heavy with hardwood panelling.
+}}
+* {{see
+| name=Holy Rosary Church | alt=วัดแม่พระลูกประคำ Wat Mae Phra Luk Prakham | url=http://rosary.catholic.or.th/ | email=
+| address=1318 Yotha Rd | lat=13.73123 | long=100.51349 | directions=from River City, walk into the small street market
+| phone=+66 2 266-4849 | tollfree=
+| hours=Religious services Mon-Sat 06:00, Sun 06:15, 08:00, 10:00 | price=
+| wikidata=Q18658070
+| content=Portuguese descendants of the early traders in Ayutthaya first settled at the other bank of the river in Thonburi (at the site of the Santa Cruz Church), but gradually moved to the opposite bank of the river. As the Portuguese were one of the most important trading nations in Siam, this church was built with a land grant from King Rama I in 1786, about four years after Bangkok was established as Siam's capital. As Portugal's influence overseas diminished, the Portuguese community was dispersed and the church fell into disuse. Due to the Indochina Wars of the mid-20th century, many Catholic Vietnamese and Cambodians fled to Bangkok and adopted this church as their main house of worship. Throughout its history, it has been rebuilt twice, with the present church dating from the 1890s. The cream-coloured church has a towering spire, an interesting set of European-style stained-glass windows, as well as a statue of Christ that is carried through the streets at Easter.
+}}
+* {{see
+| name=Siam Commercial Bank Building | alt=อาคารธนาคารไทยพาณิชย์ สาขาตลาดน้อย | url= | email=
+| address=Soi Wanit 2 | lat=13.73193 | long=100.51281 | directions=Take the passageway from Soi Wanit 2, slightly N of the Holy Rosary Church
+| phone= | tollfree= | fax=
+| hours=Mon-Fri, 10:00-18:00 | price=Free
+| content=Instead of trying to find this Art Deco-style building on foot, it is actually best seen from the Chao Phraya Express Boat. It is the first commercial bank of Thailand run by Thais. It was designed by the Italian architect Annibale Rigotti and completed in 1904 in typical 19th century European style. Each gable is unique with delicate patterns of stucco.
+}}
+*{{see
+| name=Song Wat Road | alt=ถนนทรงวาด | url= | email=
+| address= | lat=13.73752 | long=100.50862 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A century ago, this road was the centre of a rice trading industry. A stroll along the road gives a good impression of the old days with tumbled down nineteenth century-style warehouses and business houses.
+}}
+* {{see
+| name=Tang To Kang Gold Shop | alt=พิพิธภัณฑ์ทองคำห้างทองตั้งโต๊ะกัง | url= | email=
+| address=345 Sampheng Lane | lat=13.74059 | long=100.50727 | directions=at the Sampheng Lane and Mangkon Rd intersection
+| phone=+66 2 224-2422 | tollfree= | fax=
+| hours=Mon-Sat 09:30-16:00 | price=Free
+| content=Chinatown is one of Bangkok's oldest districts and about 14% of the buildings have been designated as historical landmarks. Tang To Kang is one of them, an interesting colonial-style building and actually the oldest gold shop of Bangkok (which is difficult to believe now with so many gold shops scattered over the district). If you want to see the gold museum, you have to make an appointment two days ahead.
+}}
+
+==Do==
+
+Take the [[Yaowarat and Phahurat Tour]], a full day walking tour around the most interesting sights, markets and restaurants of the area.
+
+* {{do
+| name=Chalerm Krung Royal Theatre | alt=เฉลิมกรุงรอยัลเธียเตอร์ | url= | email=
+| address=66 Charoen Krung Rd | lat=13.74679 | long=100.50007 | directions=next to the Old Siam Plaza
+| phone=+66 2 225-8757 | tollfree= | fax=
+| hours=10:00-18:00 daily | price=
+| content=Opened in 1933, the theatre places a heavy emphasis on Thai dramas known as "khon" — traditional Thai dances based on Thai history and legends that take about two hours. The "khon" are mostly performed during the winter months, while other performing arts (including cinema) are staged throughout the year. It is best to call first to find out about which performances are on.
+}}
+
+===Festivals===
+* {{do
+| name=Chinese New Year | alt=เทศกาลตรุษจีน | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A great time to visit Yaowarat, when Bangkok's Chinatown goes on steroids. Yaowarat Road will be closed to traffic as street festivities, lion dances, and food fairs take place. Generally, a member of the Thai royal family comes over to celebrate among the Chinese community. Temples will be more packed than ever with many Thai-Chinese coming over to pray and burn incense. The best temples to visit this time of the year are Wat Mangkon Kamalawat and Thien Fa Foundation.
+}}
+* {{do
+| name=Mooncake Festival | alt=เทศกาลไหว้พระจันทร์ | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Every year around late September or early October. Also known as mid-Autumn Festival or Lantern Festival, is held. Chinese families and friends gather under the full moon to pay respect to the Goddess of the Moon. Their celebrations include the eating of mooncakes and pomelos together under the light of the bright moon. Many stores in Yaowarat sell mooncakes during the festival, so you might want to try one of these sweet cakes in all their many varieties.
+}}
+* {{do
+| name=Vegetarian Festival | alt=เทศกาลกินเจ | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Ten days long, generally taking place around September-October. Many Thai-Chinese (and increasingly ethnic Thai) come over to Yaowarat during festival time to buy vegetarian products, such as vegetables, fruits, and other ingredients. Most of the action happens around Wat Mangkon Kamalawat (which is also more lively) and in the area around Talat Noi. Look for the yellow flags at the carts denoting their meat-free status. Restaurants also adapt to the tradition, substituting soy-based products for meat, even for traditional Thai dishes like tom yam. The most interesting festival dish is the yellow Hokkien-style noodles that are usually served with vegetables and mushrooms.
+}}
+
+==Buy==
+
+===Street markets===
+[[File:Sampeng Lane in Samphanthawong District, Bangkok, Thailand.jpg|thumb|350px|Sampheng Lane]]
+
+Typical of Yaowarat are its small crowded lanes filled with markets, that sell... well, inauthentic can find to sell. You'll stumble on items for sale as diverse as Chinese medicine, snake blood, Buddhist paraphernalia, toys, ant-killer chalk, car spare parts, typical teenager stuff and more.
+
+Parallel to the big Yaowarat Road lies {{marker|type=buy|name=Sampheng Lane|alt=สำเพ็ง|lat=13.74031|long=100.50746}} (sometimes signposted as ''Soi Wanit 1'', 08:00-18:00 daily) which is probably the most characteristic (if tacky) shopping lane of the area. This narrow lane, at some places having a width of less than one metre, used to be a shady area thriving on brothels, gambling houses and opium dens, but has now turned into a crowded lane of endless ramshackle department stores. The lane can roughly be divided into three sections, all of them selling different kind of products at bargain rates. The lower eastern part of Sampheng Lane focuses on cheap teenager accessories, such as cheap jewellery, toys, and hair products. In the middle part, there is more of a focus on shoes, Chinese ceramics and lanterns. Indian merchants have mostly taken over the part west of Rachawongse Road, where you can find fabrics, silk and other clothing. Don't expect any quality here, just shop for fun.
+
+Crossing Sampheng in the middle is '''Trok Issaranuphap''', the most exotic of Yaowarat's shopping lanes. The part south of Yaowarat Road is known as {{marker|type=buy|name=Talat Kao|alt=ตลาดเก่า|lat=13.74068|long=100.50818}} (04:00-11:00 daily) or "Old Market", which is not an understatement as it has been up and running since the late 18th century. This market is a more down-to-earth than Sampheng and more authentic, but get here early as it closes in the early afternoon. It is largely a food market with fresh meat, fish, vegetables, fruits and other food ingredients for sale. But there are also plenty of non-food products like ant-killer chalk, Chinese medicines and ginseng roots. The part north of Yaowarat Road is known as {{marker|type=buy|name=Talat Mai|alt=ตลาดใหม่|lat=13.74204|long=100.50908}} (04:00-18:00 daily), which means "New Market" despite it being about one hundred years old. It has similar products as elsewhere on Trok Issaranuphap, but it has an even more exotic aura to it. Unlike Talat Kao, this market stays open till the early evening. As it is fully covered, it's a good place to sneak into if it starts raining.
+
+Some of the smaller markets include:
+
+* {{buy
+| name=Ban Mo | alt=บ้านหม้อ | url= | email=
+| address=Soi Thip Wari | lat=13.74602 | long=100.49851 | directions=side street from the Old Siam Plaza
+| phone= | tollfree= | fax=
+| hours=09:00-17:00 daily | price=
+| content=Hundreds of shops selling electronics and home appliances. There are numerous repair shops and replacement parts on sale. Counterfeit and pornographic CDs and DVDs galore. There are few foreigners here, most visitors are Thai males looking for cheap electronics and spare parts.
+}}
+* {{buy
+| name=Khlong Thom Market | alt=คลองถม | url= | email=
+| address= | lat=13.74632 | long=100.50691 | directions=between Luang Rd, Charoen Krung Rd, Worachak Rd and Suapa Rd
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Another one of Chinatown's typical markets, and one of the largest. It is not really one market, but instead a combination of speciality stores and open-air markets. It is mostly of interest if you're looking for low-cost electronics and hardware, such as cell phones, CDs and DVDs, gadgets, household tools, toys, vehicle spare parts, some clothing and small things.
+}}
+* {{buy
+| name=Noi Market | alt=ตลาดน้อย | url= | email=
+| address=Charoen Krung Soi 20 and 22 | lat=13.73391 | long=100.51337 | directions=Between Soi Wanit 2 and Charoen Krung Rd
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This market is so off the beaten path, you may not even find your way back. Its hidden location between Soi 20 and 22 gives this market a very local atmosphere. The vendors sell fruit, vegetables, and non-food products from China. Observing daily life here is more interesting than the actual products sold. You might walk through a living room and see more of the peoples' lives at home. Nearby is the Sieng Kong Zone, which can easily be visited from here.}}
+*{{buy
+| name=Plaeng Nam Road | alt=ถนนแปลงนาม | url= | email=
+| address= | lat=13.74121 | long=100.51000 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This small commercial road feels like a time machine set for 1914. Residents and retailers have crossed ways here for more than one hundred years. Local merchants here sell products in daily use by Chinese households, such as kitchen equipment, Chinese medicine and medicinal herbs. You can also find local shops selling traditional Chinese musical instruments, as well as lanterns and kerosene-fuelled stoves. These stores did have to adapt somewhat to changing times. The store selling Chinese musical instruments now repairs old instruments and sells equipment for use in shrines. The shops that sell lanterns and kerosene stoves now repair these items brought in by collectors. Commerce at this road never comes to a standstill as dining facilities serve food around the clock.
+}}
+* {{buy
+| name=Saphan Lek Market | alt=ตลาดสะพานเหล็ก | url= | email=
+| address=Boriphat Rd | lat=13.74498 | long=100.50333 | directions=at the Boriphat Rd and Yaowarat Rd intersection
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This cheap market on the banks of Khlong Ong Ang (คลองโอ่งอ่าง) is easily visited together with the Thieves' Market. It feels quite cramped as the shops are congregated around a very small pathway. The products for sale are toys and electronics, such as air guns, video games, camcorders, used cameras and accessories.
+}}
+
+[[File:Sieng Kong Zone (Soi Wanit 2) in Samphanthawong District, Bangkok, Thailand.jpg|right|thumb|350px|Sieng Kong Zone]]
+
+* {{buy
+| name=Sieng Kong Zone | url= | email=
+| address=Soi Wanit 2 | lat=13.73581 | long=100.51156 | directions=at the Soi Wanit 2 and Soi Phanu Rangsi intersection
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The oldest car spare parts market in Bangkok. Here you can get a glimpse of the daily life of the Chinese population. The locals here work in garages or repair cars on the street. You will walk by huge piles of car parts, some of them more than 3&nbsp;m high. The area is named after the San Jao Sieng Kong temple.
+}}
+* {{buy
+| name=Thieves' Market | alt=เวิ้งนาครเกษม Woeng Nakhon Kasem | url= | email=
+| address=Nakhon Kasem 1 and 2 | lat=13.74497 | long=100.50449 | directions=between Chakrawat Rd and Boriphat Rd
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=It is called the Thieves' Market as many of the goods sold here in the past were stolen. Now it is mostly known for its combination of garage sales, brass ware, blue-and-white porcelain, old furniture and reproduction antiques. Not too interesting for most foreigners, but it might be worth a look just to observe local commerce. Some of its visitors are drawn by the sale of all kinds of musical instruments, from guitars to flutes.
+}}
+
+===Gold shops===
+Yaowarat has been the home of '''gold and gem trading''' for a couple of centuries, and it is no wonder that some of the oldest buildings in the district are gold shops. Originally, the four "tycoon" gold shops were Seng Heng Li, Hua Seng Heng, Tung Jin Aeng, and Tang To Kang. Now there are more than 130 gold shops along Yaowarat Road alone, which is why it is known as the '''Golden Road'''. Generally, the gold is of high standard (approximately 23 karat) and most shops are a member of the Gold Merchants Association. As this district is out of the tourist eye, it is a lot safer to buy gems here than in other districts, but still be on the lookout for the gem scam. See the [[Bangkok#Stay safe|Stay safe]] section of the Bangkok page for more information about the scam and what to do once you've fallen for it. Some of the better trusted gem stores include:
+
+* {{buy
+| name=Johny's Gems | alt= | url=https://www.facebook.com/johnysgems/ | email=
+| address=199 Fuang Nakhon Rd | lat=13.74807 | long=100.49785 | directions=from the Burger King side of Khao San Rd, take a right into Tanao Rd and walk 20 mins
+| phone=+66 2 224-4065 | tollfree= | fax=
+| hours=Mon-Sat 09:30-18:00 | price=
+| content=Known among Bangkok's expats as one of the more trusted gem shops. It focuses mainly on rubies and emeralds and has something for all budgets. The original owner, whom the shop is named after, has since died, but the store has been taken over by his son.
+}}
+
+===Phahurat===
+[[File:Flowermarket001.jpg|thumb|350px|Roses for sale at Pak Khlong Talat]]
+Shopping in Phahurat is not rewarding for the average traveller, unless you are into Bollywood DVDs, betel nut leaves (paan) or Punjabi sweets. If you're looking for '''fabrics''', however, Phahurat is definitely the place to be. And even if you're not specifically looking for fabrics, it is still a great adventure to visit the '''Phahurat Market'''. Besides fabrics, Phahurat is also an excellent place for buying '''accessories''', such as bracelets, trinkets, and sandals. There are thousands of different kinds for sale, and all at a bargain, so mix and match as you wish. You'll also notice many stores selling '''religious paraphernalia''' like statues and pictures of Indian deities.
+
+* {{buy
+| name=India Emporium | alt=อินเดีย เอ็มโพเรี่ยม | url= | email=
+| address=561/77 Chakphet Rd | lat=13.74380 | long=100.50113 | directions=at the end of Yaowarat Rd, turn left into Chakphet Rd and cross Phahurat Rd
+| phone=+66 2 623-9301 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=This four-storey Indian shopping centre is a lot more modern than others in the area. It is mostly interesting for fabrics and Indian-style clothing, though they also have a good restaurant at the ground floor (which closes late at 23:00).
+}}
+* {{buy
+| name=The Old Siam Plaza | alt=ดิโอลด์สยามพลาซ่า | url= | email=
+| address=12 Tri Phet Rd | lat=13.74586 | long=100.50017 | directions=Phahurat Rd and Tri Phet Rd intersection
+| phone=+66 2 226-0156 | tollfree=
+| hours=10:00-21:00 daily | price=
+| content=A big shopping centre in a lovely restored European-style building. It is an excellent place to fresh up after long walks as it is fully air conditioned. It has an eclectic mix of products for sale, such as branded and second-hand clothes, gadgets, electronics, handicrafts and gold. For clothes shopping, the ground store is the most interesting with plenty of cheap deals. Upstairs has some speciality wedding tailors and boutiques. Surrounding the shopping centre are stores selling weapons and ammunition, but you must have a license to buy them.
+}}
+* {{buy
+| name=Pak Khlong Talat | alt=ปากคลองตลาด | url= | email=
+| address=Chakphet Rd | lat=13.74222 | long=100.49655 | directions=
+| phone= | tollfree= | fax=
+| hours=24 hours daily | price=
+| content=As Phahurat becomes deserted at night, Pak Khlong Talat just starts to become lively. Not having anything to do with the Indian community, this wholesale flower market is a great stroll through and a highlight in its own right. The endless piles of orchids, roses, and other flowers are an aromatic sight, and there is something to be found for any budget. There are amazingly expensive bouquets for thousands of baht, but also beautifully created roses for just 50 baht. The market is always open, but the best time to visit is around 03:00 when boats and lorries arrive with flowers from the surrounding provinces. If that is too late (or too early), visit it from 20:00 onwards when the market is beautifully illuminated and very lively.
+}}
+* {{buy
+| name=Phahurat Market | alt=ตลาดพาหุรัด | url= | email=
+| address=Phahurat Rd | lat=13.7446 | long=100.5005 | directions=between Phahurat Rd, Tri Phet Rd and Chakphet Rd
+| phone= | tollfree= | fax=
+| hours=09:00-18:00 daily | price=
+| content=The first task is to actually find it. It is carefully hidden and you need to walk through a couple of other stores to get into it. Once you're there, you'll definitely know though, as it is a fabrics market on steroids. Thousands of retailers of Indian descent sell fabrics in so many colours, shapes and patterns. Some shops specialise in custom-made wedding gifts, dresses, and souvenirs. This old market is a labyrinth of narrow lanes, barely wide enough for two people to pass each other. It is the most typical market the Indian neighbourhood has to offer and has managed to keep its unique character.
+}}
+* {{buy
+| name=Saphan Phut Night Market | alt=สะพานพุทธ | url= | email=
+| address= | lat=13.74004 | long=100.49841 | directions=Memorial Bridge pier
+| phone= | tollfree= | fax=
+| hours=Tue-Sun 20:00-00:00 | price=
+| content=A visit to Pak Khlong Talat can easily be combined with the night market at the Memorial Bridge. This cramped night bazaar is a fun walk through the dark as plenty of colourful lights bright up the place. Expect nothing spectacular though, most of the products for sale are clothing, shoes and accessories, mostly for teenagers, as well as second-hand items.
+}}
+
+==Eat==
+{{eatpricerange|Under 100 baht|100-500 baht|Over 500 baht}}
+{{infobox|Shark fin soup|The Chinese in Yaowarat love shark fin soup. But the environmental effects are devastating. It hinges on the brutal practice of shark finning (catching a shark, chopping off its dorsal fin, then throwing the wounded shark back into the sea to slowly die) which happens largely unseen and unregulated at sea. As the Chinese economy booms, more and more Chinese can afford to eat shark fin soup. Shark specialists estimate that annually anywhere between 38 million and 100 million sharks are only killed for their fins. It is such a large number that it has the potential to significantly alter oceanic ecosystems.}}
+[[File:Cart selling bird&#039;s nest soup in Yaowarat.jpg|thumb|Bird's nest soup for sale in Yaowarat]]
+Yaowarat is a haven for foodies. It has the city's best selection of Chinese restaurants, many of which specialise in expensive delicacies like shark fin, bird's nest or fresh seafood (often still swimming in tanks near the entrance). Gather the biggest group you can, preferably with a Teochew speaker or two, and head down for some ''renao'' ("hot and noisy") banqueting.
+
+'''Bird's nest''' and the controversial '''shark fin soup''' are two of the finest ways to flaunt your wealth. Bird's nest has been a delicacy in Chinese cooking for over 400 years. It is made from the solidified saliva of swifts found deep inside limestone caves across Southeast Asia. Climbers used to risk their lives on networks of bamboo scaffolding to extract it from the highest reaches of the caves, but because of increasing demand nesting houses are now purposefully built for it. Due to its scarcity and dubious health benefits associated with it, it has gained a following among the ultra-rich in Asia, but tasting it as a newcomer it's difficult to understand what the fuss is all about. If you do want to give it a try, you can buy it (cooked into a sort of soup) from lots of street carts at 100 baht for a small paper cup. Many of the carts don't have English, so look for the Chinese characters 燕窝.
+
+It's better to go for the '''high-end seafood'''. While pricey, it can be enjoyed here for relatively affordable prices compared with other large cities in the world. Most seafood dishes cost around 300-500 baht per head, but crab costs more than 1,000 baht. Seafood is best ordered in the large restaurants around Yaowarat Road and Soi Phadung Dao (often known as ''Soi Texas''). These restaurants specialise mainly in Southern Chinese fare. '''Dim sum''' is a staple and some of the restaurants are fully specialised in it. Other popular dishes are Cantonese-style roasted duck, Peking duck and abalone in oyster sauce. Forget about any sort of ambience as these restaurants serve in very noisy rooms with overly bright lighting.
+
+Travellers on a budget might want to venture into the little side-streets and take a bite at one of the numerous '''hawker stalls''' and '''street restaurants'''. The hawker stalls here have been internationally acclaimed among food enthusiasts. The street food here is very authentic as original recipes from Chinese immigrants have been passed on for three generations. Each street restaurant specialises in one particular dish and the owners have been fine-tuning it to perfection for decades. The street food scene lights up at sunset as queues of people line up on the road waiting to be seated. Simple meals are around 50 baht per dish, which are best shared in a group. Visit a couple of these, or ask a local for advice as everyone seems to have a particular hidden favourite.
+
+'''Indian curries''' are served in restaurants around Phahurat Road and Chakphet Road. These roads tend to be deserted after dark, so you might want to head off by taxi when dinner time is over. If all this sounds too exotic or adventurous for you, there are some tourist-friendly Western and Thai restaurants in the '''Old Siam Plaza'''. It also has some fast-food outlets and a food court for those on a budget.
+
+===Budget===
+
+*{{eat
+| name=Chong Kee | alt=ชองกี่ | url= | email=
+| address=84 Soi Sukon 1 | lat=13.73702 | long=100.51467 | directions=from the Odeon Circle, walk towards Wat Traimit and pass it, take a right into the second alley
+| phone=+66 2 236-1171 | tollfree= | fax=
+| hours=Tue-Sun 09:30-19:00, Mon 09:30-14:00 | price=60 baht
+| content=Many of the eateries here specialise in one dish, and here pork satay with sweet toast is the only dish served. Forget the passable satay usually served from street carts, Chong Kee knows how to make this. The skewers here are smoky and tender, and fat cuts of pork are used. Lots of herbs and the right amount of chilis are used in the peanut sauce making it sweet as it's supposed to be. Try to avoid peak hours as those can be crowded.
+}}
+*{{eat
+| name=Kuay Jab Nai Ek | url= | email=
+| address=442 Yaowarat Rd | lat=13.74020 | long=100.51001 | directions=at the main road near the intersection with Soi Phadung Dao
+| phone=+66 2 226-4651 | tollfree= | fax=
+| hours=09:00-01:00 daily | price=40-50 baht
+| content=One of the famous places to get kuay jab (ก๋วยจั๊บน้ำใส), a roll-like rice noodle with crispy pork belly, blood and intestines served in clear soup. Sounds delicious, doesn't it? It looks just like any other simple budget eatery, but insiders hail the freshness of the ingredients here. The locals flock to this place, so if you're coming in the early evening, you may have to wait in line.
+}}
+*{{eat
+| name=Nai Sow | alt= | url= | email=
+| address=3/1 Maitri Chit Rd | lat=13.7461 | long=100.51198 | directions=walk north through Soi Issaranuphap, pass the police station and take the first lane right at the intersection where five roads come together
+| phone=+66 2 222-1539 | tollfree=
+| hours=10:00-22:00 daily | price=50 baht
+| content=A Thai-Chinese restaurant that has been consistently excellent for the last 40 years. It used to be run by Mr. Sow at Sampheng Lane, but moved to its current location at Phlap Phla Chai intersection as his son took over business. Foreigners praise the tom yam kung, but the locals come here for pan-fried hoi tod (fried mussels with eggs). You can also try the muu sa-ded, pork rubbed with garlic. The owner does not boil the pork as other restaurants do, but grills it on a hot cooker until it is black. This place is so popular that it can be difficult to find a seat in the evening.
+}}
+* {{eat
+| name=Old Siam Plaza Food Court | alt= | url=http://theoldsiam.co.th/ | email=
+| address=3F, Old Siam Plaza, 12 Tri Phet Rd | lat= 13.7456 | long=100.5000 | directions=Phahurat Rd and Tri Phet Rd intersection
+| phone=+66 2 226-0156 | tollfree= | fax=
+| hours=10:00-21:00 daily | price=90 baht
+| content=Excellent food court with delicious Thai and Chinese dishes. It works with a coupon system. If you're still hungry afterwards, head for the first floor of the building which has an excellent choice of local sweets and desserts.
+}}
+
+===Mid-range===
+
+[[File:Yaowaratroad.JPG|thumb|350px|Seafood restaurants in Yaowarat]]
+
+*{{eat
+| name=Siang Ki Khao Tom Pla | url= | email=
+| address=54 Soi Charoen Krung 12, Samphanthawong | lat=13.74351 | long=100.50672 | directions=
+| phone=+66 89 968 6842 | tollfree= | fax=
+| hours=17:00-22:00 daily | price=250 baht
+| content=This hole in the wall is known to sell some of Bangkok's most expensive rice and fish soup (khao tom plaa). It's a simple Chaozhou dish, largely forgotten in China but it has a loyal following here. The reason for the 250 baht price is the incredibly fresh fish that's used. The owners are an elderly Thai-Chinese couple who prepares each meal with care and it is possible to add ingredients to the menu if you wish. This eatery has participated in World Street Food Awards, so you're up for something. Only mid-range in price, not in ambience.
+}}
+*{{eat
+| name=China Town Scala | alt=ภัตตาคารหูฉลามไชน่าทาวน์สกาล่า | url=http://chinatownscala.com/ | email=
+| address=483-485 Yaowarat Rd | lat=13.73964 | long=100.51129 | directions=next to the Shanghai Mansion Hotel
+| phone=+66 2 623-0183 | tollfree= | fax=
+| hours=10:30-02:00 daily | price=300-450 baht
+| content=This is one of the more upmarket restaurants in the area. Beforehand you can choose one of the usual Chinese appetizers such as dim sum, spring rolls, or prawn crackers. The menus are in English and have pictures so you can just point to your desired dish.
+}}
+*{{eat
+| name=Fikeaw Yao Warat | alt=ร้านไฟเขียว เยาวราช | url=http://chinatownscala.com/ | email=
+| address=483-485 Trok Issanaruphop | lat=13.740702 | long=100.508212 | directions=just 25 metres off Yaowarat Rd
+| phone= | tollfree= | fax=
+| hours= | price=80-300 baht
+| content=A street food restaurant with about 5 employees. Fresh cooked food. Reasonably sized portions. Special menu available on Fridays and Saturdays featuring crab and lobster barbeque.
+}}
+*{{eat
+| name=Hongkong Noodle | alt=ฮ่องกง นู้ดเดิ้ล - หัวลำโพง | url= | email=
+| address=513-514 Rong Muang Rd | lat=13.73818 | long=100.51684 | directions=MRT Hua Lamphong, in front of the train station
+| phone=+66 2 613-8977 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=100-140 baht
+| content=This chain restaurant started out as a small noodles stall in Trok Issaranuphap near Yaowarat Road. Its original location had built up a good reputation, but has since closed. New branches have spread all over Bangkok and it turned lot more upmarket. Its interior looks like an old Chinese tea shop. Their Hong Kong-style noodles with shrimp soup is well regarded.
+}}
+* {{eat
+| name=Hua Seng Hong | alt=ร้านอาหาร ฮั่ว เซ่ง ฮง | url=http://www.huasenghong.co.th/ | email=
+| address=371-373 Yaowarat Rd | lat=13.74082 | long=100.50910 | directions=
+| phone=+66 2 222-7053 | tollfree= | fax=
+| hours=09:00-01:00 daily | price=100-1,000 baht
+| content=The typical messy place you would expect around Yaowarat with fresh crabs and king prawns hanging out front. Inside it is a plain long hall and it is usually packed. Order the Chinese dishes, particularly the crab is worth it. Stir-fried crab with yellow curry powder is around 1,000 baht, but you can also go for cheaper dishes like braised goosefeet or roasted duck. There's also ample choice of dim sum that will be served on multiple small plates.
+}}
+* {{eat
+| name=Nam Sing | alt=ร้านอาหาร นำซิง | url= | email=
+| address=39-47 Soi Phadung Dao | lat=13.73984 | long=100.51098 | directions=at the Yaowarat Rd and Soi Phadung Dao intersection
+| phone=+66 2 222-6292 | tollfree= | fax=
+| hours=09:00-02:00 daily | price=200-300 baht
+| content=A large and functional restaurant, best known for its bird nest but there's plenty of other fare on offer. Try the chili crab and pork neck. There is an English menu with pictures available. They accept Visa and MasterCard.
+}}
+* {{eat | name=Royal India Restaurant | alt=ร้านอาหารรอแยล อินเดียน | url=http://royalindiathailand.com/ | email= | address=392/1 Chakphet Rd | lat=13.74320 | long=100.50155 | directions=opposite India Emporium | phone=+66 2 221-6565 | tollfree= | fax= | hours=10:00-22:00 daily | price=250 baht | content=Tucked off in a small alley in the middle of the Indian neighbourhood, this simple restaurant is a little uninspiring, but is still worth it because of its excellent Indian cuisine. Its curries won many awards over the years. You might want to try the rogan josh.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{eat
+| name=Shangarila Restaurant | alt=ร้านอาหาร เชียงการีล่า | url= | email=
+| address=206 Yaowarat Rd | lat=13.74216 | long=100.50703 | directions=at the corner of Yaowarat Rd and Ratchawongse Rd
+| phone=+66 2 224-5933 | tollfree= | fax=
+| hours=11:00-22:00 daily | price=250-500 baht
+| content=A large banquet restaurant that resembles the typical dim sum restaurants you can find in Hong Kong. It's mostly families that come here in large groups for dim sum, seafood and other Cantonese dishes.
+}}
+*{{eat
+| name=Tang Jai Yoo | alt=ภัตตาคารตั้งใจอยู่ | url= | email=
+| address=85-89 Yaowa Phanit Rd | lat=13.74008 | long=100.50921 | directions=from Yaowarat Rd, walk inside Yaowa Phanit Rd and take a left just into Phat Sai Rd
+| phone=+66 2 224-2167 | tollfree= | fax=
+| hours=11:00-14:00, 16:30-22:00 daily | price=250-500 baht
+| content=As featured in Anthony Bourdain's "No Reservations" television programme, this open-air restaurant is a must-try for some culinary delights. They only have Chinese Chaozhou-style seafood dishes. Their speciality is roasted baby pig skin, very crispy and delicious. When you've finished the skin, the pig will be brought back to the kitchen and its meat will be used for your main dish.}}
+*{{eat
+| name=The Canton House | alt=เดอะ แคนตัน เฮ้าส์ | url= | email=
+| address=530 Yaowarat Rd | lat=13.73943 | long=100.51128 | directions=at the corner of Yaowarat Rd and Song Sawat Rd
+| phone=+66 2 221-3335 | tollfree= | fax=
+| hours=11:00-22:00 daily | price=100-150 baht
+| content=One of the most popular restaurants for Hong Kong-style dim sum. Good value at 19 baht a dish, but order a lot of them (five per person) to get full. The atmosphere is frenetic and overwhelming, but you wouldn't expect any different from a place in Chinatown. Service is fast and decent, and its sterile white interior looks remarkably professional for the area.
+}}
+*{{eat
+| name=T&K Seafood | alt=ต๋อย & คิด ซีฟู้ด | url= | email=
+| address=49-51 Soi Phadung Dao | lat=13.74014 | long=100.51070 | directions=just inside Soi Phadung Dao
+| phone=+66 2 223-4519 | tollfree= | fax=
+| hours=16:30-02:00 daily | price=100-500 baht
+| content=Hailed as the best barbecued seafood restaurant in Bangkok, masses of people generally stand out in front of the entrance waiting to be seated. It looks very cheap and basic by Western standards, but its great local atmosphere and delicious food make more than up for it. Air-conditioned upstairs.
+}}
+
+==Drink==
+
+The daily life of the locals can best be observed at the area's remaining coffeeshops. Some of these have been passed on for generations and still have a similar noisy atmosphere as they had one hundred years ago. The '''Chaozhou coffee''' at Eiah Sae is locally famous as it is made from a secret recipe that has been in the family for four generations. If you want to go out in style, you can't go wrong with the live jazz sessions at Cotton Bar.
+
+* {{drink
+| name=Double Dogs Tea Room | alt= | url=https://www.facebook.com/DoubleDogsTeaRoom | email=
+| address=406 Yaowarat Rd | lat=13.74060 | long=100.50922 | directions=near the Yaowarat Rd and Yaowa Phanit Rd intersection
+| phone=+66 8 6329-3075 | tollfree= | fax=
+| hours=Tue-Thu 13:00-21:00, Fri-Sun 13:00-23:00 | price=150-200 baht
+| content=Tea lovers rejoice. This hidden gem has the best tea selection of Bangkok. Just picking a tea from the menu shows the wide array of varieties available. First the teas are split by country of origin and then roughly by colour. Picking a Chinese tea seems like an obvious choice, but there are also Japanese, Sri Lankan and Taiwanese varieties available. Ask the staff for a recommendation. It has a wonderfully serene atmosphere with a relaxing tune on the background, a culture shock with the happenings just outside. It is fully air conditioned. Tea packs can be bought for home use. Prices are higher than elsewhere, but that's understandable considering the high quality of the products involved.
+}}
+*{{drink
+| name=Eiah Sae | alt= | url= | email=
+| address=101-103 Phat Sai Rd | lat=13.73931 | long=100.51063 | directions=from Yaowarat Rd, walk into Phadung Dao Rd towards the river, then a left into Phat Sai Rd, pass the China Town Hotel
+| phone=+66 2 221-0549 | tollfree= | fax=
+| hours=04:00-20:00 daily | price=50 baht
+| content=As always in Yaowarat, this coffee joint does not sell the usual latte or cappuccino. The special treat is Chaozhou coffee, a bittersweet Chinese brew. It's locally famous for its coffee beans, which are roasted and blended following a secret family recipe. This place is over 80 years old and has been in the family for four generations. This place has a real character and still serves as a meeting place for old Chinese businessmen. Its simple wooden chairs, Art Deco purple walls and old paintings on the wall give it a unique retro atmosphere. Besides coffee, you can try their traditional sweet drinks, such as ''nor kao'' (a tea and coffee mix) or ''heng yim'' (an almond-flavoured drink).
+}}
+*{{drink
+| name=Ek Teng Phu Ki | alt=เอ็กเต็งผู่กี่ | url= | email=
+| address=163 Phat Sai Rd | lat=13.73915 | long=100.51097 | directions=from Yaowarat Rd, walk into Song Sawat Rd, then a right into Phat Sai Rd, pass the China Town Hotel
+| phone=+66 2 221-4484 | tollfree= | fax=
+| hours=05:00-21:30 daily | price=50-100 baht
+| content=Another one of those lively old joints where locals have heated discussions over a cup of coffee. A noisy atmosphere, but it's all in good fun. Coffee is a must, they also have small snacks to go with it.
+}}
+* {{drink
+| name=Floral Cafe | alt= | url=https://www.instagram.com/floralcafe_napasorn/ | email=
+| address=67 Chakphet Rd., Phra Nakhon | lat=13.742522 | long=100.496699 | directions=Walk through a flower shop called Napasorn and up a set of stairs at the back to enter Floral Cafe
+| phone= | tollfree= | fax=
+| hours=Open Mon-Sat 10:00-22:00 | price=Cafe latte, 120 baht; very berry brownie, 90 baht; lychee smoothie, 150 baht; pot of tea blends: lavender rose, cherry rose, or minty rose, 90 baht; homemade ice cream in the signature flavors of lavender rose, cherry rose, and minty rose, 100 baht
+| lastedit=2017-11-23
+| content=The cafe features flowers, branches, and fronds at every turn. They serve up homemade coffees, cakes, and frappes that can compete with any of Bangkok's finest.}}
+
+==Sleep ==
+{{sleeppricerange|Under 1,000 baht|1,000 baht to 2,500 baht|Over 2,500 baht}}
+Not many people spend the night in Yaowarat or Phahurat, but there are some hotels available for those who would like to explore the area in more than just one day. Yaowarat is an interesting medium-cost alternative for [[Bangkok/Khao San Road|Khao San Road]] as the atmosphere is much more authentic. Many of the hotels have the same ramshackle feel as those found in the average Chinese city.
+
+===Budget===
+
+If you need to catch one of the early trains (to [[Ayutthaya]], [[Kanchanaburi]] or beyond), it can pay to spend the night in the area around '''Hualamphong Station'''. Its location is at the meeting point of three interesting districts ([[Bangkok/Siam Square|Siam Square]], [[Bangkok/Silom|Silom]] and Yaowarat) and it is served by an MRT station. There are plenty of places here that want to store your luggage for a fee.
+*{{sleep | name=Grand Palace Hostel | alt= | url=http://www.grandpalacehostel.com/ | email= | address=238 Phahurat Rd | lat=13.7450 | long=100.4987 | directions=at the corner of Phahurat Rd and Charoen Krung Soi 2 | phone=+66 2 623-9073 | tollfree= | fax= | checkin= | checkout= | price= | content=.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Golden Chain Hotel | alt=โรงแรม โกลเด้นเชน | url=https://www.facebook.com/godenchainhotel/ | email=
+| address=231 Yaowarat Rd | lat=13.74227 | long=100.50734 | directions=
+| phone=+66 2 221-0384 | tollfree= | fax=
+| checkin= | checkout= | price=Room with fan 240 baht, air conditioning 470 baht, deluxe air conditioning 570 baht
+| content=Very cheap hotel with 37 rooms that have a TV, refrigerator, table, bathroom and hot water. A restaurant on the ground floor.
+}}
+* {{sleep
+| name=Pop art hostel Bangkok | alt= | url= | email=
+| address=46 soi Phantha Chit 2, Pomprabsattrupai | lat=13.741731 | long=100.514322 | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=Aircon Dorms 150-250, Double Privates 500
+| content=Friendly hostel located close to the central train station and Chinatown.
+}}
+
+[[File:Bkk-Hualamphong-newlypainted-0802-4.jpg|350px|thumb|Hualamphong Station]]
+*{{sleep
+| name=Krung Kasem Srikung Hotel | alt= | url=http://www.srikrunghotel.com | email=
+| address=1860 Krung Kasem Rd | lat= 13.7389 | long=100.5153 | directions=MRT Hua Lamphong
+| phone=+66 2 225-8900, +66 2 225 0132 | tollfree= | fax=
+| checkin= | checkout= | price=650 baht
+| content=It's not the prettiest building ever, but its clean, sizable rooms are good value. Its location is excellent, both close to Chinatown and to the MRT station to Silom. Try to get a room with an even number as the uneven ones are closer to the road and its street noise.
+}}
+*{{sleep
+| name=River View Guest House | url=http://riverviewbkk.com/ | email=
+| address=768 Soi Phanu Rangsri | lat=13.73436 | long=100.51177 | directions=MRT Hua Lamphong exit 1 to Bangkok Center Hotel, cross the small bridge over the canal, turn left into Tri Mit Rd, pass Wat Trai Mit and turn left at the Arch into Charoen Krung Rd, walk on and turn right into Song Wat Rd, walk for a while and turn left into Soi Phanu Rangsri, then follow the signs
+| phone=+66 2 234-5429 | tollfree= | fax=
+| hours= | price=450-900 baht
+| checkin= | checkout=
+| content=This hotel is really difficult to find. It is hidden from the chaos in a filthy residential neighbourhood, but that's the charm: it feels like a serene, tranquil and village-like atmosphere, which is quite unusual in the megalopolis of Bangkok. Its roof terrace gives an excellent view over the Chao Phraya River (hence the name). But don't forget that it is a budget hotel that is aimed at backpackers, so it is very basic and not always clean. There are cheaper fan rooms and more expensive air conditioned rooms, but don't expect a lot from the cheaper rooms.
+}}
+* {{sleep
+| name=Sri Hualamphong Hotel | alt= | url= | email=
+| address=445 Rong Mueang Rd | lat=13.73717 | long=100.51696 | directions=MRT Hua Lamphong
+| phone=+66 2 214-2610 | tollfree= | fax=
+| checkin= | checkout= | price=250-400 baht
+| content=An old hotel, as is common this area, but this one clearly has a history behind it. It is in a distinctive Chinese style, and must have been an amazing attraction in the past. Now it's dusty and old, but still decent as a station hotel. They only have fan and cold water rooms.
+}}
+* {{sleep
+| name=Station Hotel | url= | email=
+| address=518 Rong Mueang Rd | lat=13.73811 | long=100.51713 | directions=down a small food stall soi to the left of the station when exiting the train station, look high up for the sign
+| phone=+66 2 214-2794 | tollfree= | fax=
+| hours= | price=250-400 baht
+| checkin= | checkout=
+| content=This hotel is very basic, but it's clean and in a convenient location. Air-conditioned rooms are of better quality than the fan rooms and have Western-style toilets.
+}}
+* {{sleep | name=Train Inn | alt= | url=http://www.thetraininn.com/ | email= | address=428 Rong Mueang Rd | lat=13.73977 | long=100.51741 | directions=MRT Hua Lamphong | phone=+66 2 215-3055 | tollfree= | fax= | checkin= | checkout= | price=450-900 baht | content=Don't expect anything more than a budget hotel, most travellers just use it to catch an early train, as the train station is only a 3-minute walk. The hotel feels a bit claustrophobic, some rooms don't have windows, and there can be a disgusting smell. The rooms are OK and have air conditioning. The staff are polite.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+===Mid-range===
+*{{sleep | name=China Town Hotel | alt=โรงแรม ไชน่าทาวน์ | url=http://www.chinatownhotel.co.th/ | email= | address=526 Yaowarat Rd | lat=13.73930 | long=100.51114 | directions=Yaowarat Rd and Song Sawat Rd intersection | phone=+66 2 225-0204 | tollfree= | fax= | hours= | price=1,200-4,200 baht | checkin= | checkout= | content=A mid-range hotel with a diverse selection of rooms. Its cheapest rooms are tiny and simple, but its more upscale rooms feel more like a boutique hotel. Rooms are worn down, as this is an old hotel in need of renovation. Ask to inspect the room before booking permanently. The staff barely speak any English, but you'll get along with non-verbal communication.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{sleep
+| name=Grand China Hotel | alt=โรงแรม แกรนด์ไชน่า | url=http://grandchina.com/ | email=
+| address=215 Yaowarat Rd | lat=13.74275 | long=100.50701 | directions=Yaowarat Rd and Rachawongse Rd intersection
+| phone=+66 2 224-9977 | tollfree= | fax=
+| hours= | price=2,200-4,200 baht
+| checkin= | checkout=
+| content=The hotel seems a bit dated at first, but its location, good service and breakfast definitely make up for it. Also, the rooms have a nice view over the city and are spotlessly clean. To top it up, there's a panoramic rotating restaurant at the top floor that is really worth it.
+}}
+*{{sleep
+| name=Grande Ville Hotel | alt= | url= | email=
+| address=903 Maha Chai Rd | lat=13.74575 | long=100.50327 | directions=at the end of Yaowarat Rd, take a right into Maha Chai Rd
+| phone=+66 2 225-0050 | tollfree= | fax=
+| hours= | price=2,000-3,400 baht
+| checkin= | checkout=
+| content=The rooms are rather dated and not well-maintained, but at least they are clean. English is spoken. Everything requires an additional fee, such as the tiny swimming pool (50 baht) and the fitness room. Wi-Fi in the room costs 100 baht/hr. There's a bar on the roof, it serves Western and Asian dishes. Do not use the airport transfer service as hailing a taxi yourself is cheaper.
+}}
+
+===Splurge===
+*{{sleep | name=Miramar Hotel | url=http://www.miramarbangkok.com/ | email= | address=777 Maha Chai Rd | lat=13.74731 | long=100.50348 | directions=Charoen Krung Rd and Maha Chai Rd intersection | phone=+66 2 222-4191 | tollfree= | fax= | hours= | price=3,000-5,500 baht | checkin= | checkout= | content=This stylish boutique hotel has an amazing contemporary design, although it does mix in some elements of historic Thai architecture. Wi-Fi is available in all the rooms, but you need to buy an access card at the lobby first. There's also a luxury restaurant and massage facilities.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Shanghai Mansion Bangkok | alt=โรงแรม เซี่ยงไฮ้ แมนชั่น | url=http://shanghaimansion.com/ | email=
+| address=479 Yaowarat Rd | lat=13.73968 | long=100.51119 | directions=sandwiched in-between two branches of the China Town Scala restaurant
+| phone=+66 2 221-2121 | tollfree= | fax=
+| hours= | price=4,000-5,500 baht
+| checkin= | checkout=
+| content=Probably the only boutique hotel in Yaowarat. It tries to give the visitor the experience of being in a 1930s Shanghai merchant's house. The rooms are designed in a colourful Chinese style with bright walls and silk lights. Breakfast is included and Wi-Fi is available.
+}}
+
+==Connect==
+Despite the crush of people on the street, there are not many options for public Internet access. Cotton Bar has Wi-Fi available for customers. Some of the hotels have Internet, so you could visit one of them and hope they allow non-guests to use it for a fee. There are a few Internet cafes near Hualamphong Station. Or you could just hail a taxi and surf the web in [[Bangkok/Khao San Road|Khao San Road]] or [[Bangkok/Siam Square|Siam Square]].
+
+==Go next==
+If you liked the street markets in Yaowarat and Phahurat, you should visit the much-larger '''Chatuchak Weekend Market''' in [[Bangkok/Phahonyothin|Phahonyothin]]. It is a vast market with more than 8,000 vendors under one roof. Another option is [[Bangkok/Pratunam|Pratunam]], which has street markets all over the district. It is especially interesting for clothing.
+
+{{routebox
+| image1=
+| imagesize1=22
+| directionl1=W
+| majorl1=END
+| minorl1=
+| directionr1=E
+| majorr1=[[Bangkok/Phahonyothin|Phahonyothin]]
+| minorr1=[[Bangkok/Silom|Silom]]
+}}
+
+{{related|Yaowarat and Phahurat Tour}}
+
+{{stardistrict}}
+{{IsPartOf|Bangkok}}
+{{geo|13.73972|100.50791|zoom=15}}

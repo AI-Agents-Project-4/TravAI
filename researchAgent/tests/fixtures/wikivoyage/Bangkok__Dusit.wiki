@@ -1,0 +1,340 @@
+{{pagebanner|Dusit banner.jpg|pgname=Dusit|caption=Abhisek Dusit Throne Hall}}
+
+'''Dusit''' (Thai: ดุสิต) is a leafy, European-style district of Bangkok that functions as the political centre of Thailand. Its development dates back to the early 1900s, when King Rama V built the '''Dusit Palace''', a complex of palaces and royal residences he created to escape the heat and chaos of the Grand Palace. The seat of power to this day, there are numerous political institutions, international organisations and royal palaces spread throughout the district.
+
+==Understand==
+[[Image:King Rama V Equestrian Sunrise.jpg|350px|thumb|King Rama V overlooks Dusit]]
+King Rama V was the first Thai monarch to visit Europe. He was very impressed with what he had seen there, and came up with some drastic ideas to make Bangkok ready for the 20th century. Rattanakosin was a cramped district with many waterways, as opposed to Europe where broad avenues dominated cities like Paris and London. King Rama V decided that most of the original canals in Rattanakosin had to disappear in favour of roads for horse carriages. But this was only the beginning; King Rama V started designing a completely new district from scratch that had to become the "new royal city", a district with grandeur, wide avenues and a leafy, European feel. The result of this process is Dusit.
+
+The best example of this modernization process is the '''Dusit Palace'''. It is a massive complex of royal residences and palaces in many different styles, some of them with a European feel. The Italian Renaissance-style '''Anantasamakhom Throne Hall''' dominates the stage, and right in front of it in the middle of a wide avenue stands the King Rama V Equastrian Statue, a large statue of the King himself that is beautifully adorned with garlands on Chulalongkorn Day (October 23). King Rama V is still popular among the Thai people and his modernization strategy is credited with having saved Siam from Western colonization.
+
+It is the seat of power with nearly all of Thailand's decision-making institutions within its boundaries. Near the Dusit Palace is the '''National Assembly''', a modern building that is the parliament of the country. South of it lies the Venetian Gothic-style '''Government House''', which is mostly used for state ceremonies, and can only be visited once a year on Children's Day (January 9). The '''Amphorn Sathan Residential Hall''', the primary (though not official) residence of incumbent King Vajiralongkorn, is within the Dusit Palace complex.
+
+A good day to catch the stately feel of the district is at December 2, when Dusit hosts the annual '''Trooping the Colour''' ceremony. Hundreds of officers of the Royal Guard demonstrate their allegiance to the King by parading around Suan Amporn, which is right next to King Rama V's statue.
+
+In 2016, it was home to 96,000 people.
+
+==Get in==
+{{mapframe|13.7806|100.5172|zoom=13|staticmap=Dusit-map.png}}
+{{Mapmask|13.7526,100.5190|13.7743,100.5277|13.7967,100.5367|13.7977,100.5371|13.7996,100.5332|13.7981,100.5323|13.7989,100.5288|13.7985,100.5269|13.7992,100.5259|13.7992,100.5250|13.7998,100.5220|13.8003,100.5166|13.7957,100.5143|13.7843,100.5038|13.7729,100.4992|13.7689,100.4972|13.7663,100.5021|13.7626,100.5043|13.7665,100.5067|13.7568,100.5163|13.7550,100.5172|13.7531,100.5174|13.7526,100.5190}}
+
+Dusit is not particularly easy to reach by public transport. The Chao Phraya Express Boat serves the district, but it is still quite a hike towards the Dusit Palace from the pier. There are plenty of bus lines going through, but we all know what a hassle that is. If you're too lazy to cope with all this, you might just want to go by taxi, which is by far the easiest option.
+
+===By boat===
+You can enter Dusit using the '''Chao Phraya Express Boat''' service. '''Thewet''' pier is an excellent entry point into the southwestern area of Dusit. From there it is a 20 minute walk to Dusit Palace.
+
+Orange flag boats connect Thewet with '''Tha Chang''' pier (if you're coming from the Grand Palace) and Phra Arthit pier (if you're coming from [[Bangkok/Khao San Road|Khao San Road]]). From downtown, you can take the Skytrain to '''Saphan Taksin''' station and transfer onto the express boat. A single trip from '''Sathorn (Taksin)''' in [[Bangkok/Silom|Silom]] to '''Thewet''' takes about 40 minutes and costs 13 baht. You can take any express boat, as Thewet is among the most important stops, but the yellow flag line is the fastest one.
+
+There are some other express boat piers in Dusit, but they are far off the interesting sights.
+
+===By bus===
+If you're coming from the Old City, ordinary and air-conditioned '''Bus 70''' runs directly to the Dusit Palace. Get on it at Sanam Luang if you happen to be around the Grand Palace, or get on at Ratchadamnoen Klang Road if you happen to be around [[Bangkok/Khao San Road|Khao San Road]]. Get off outside the Royal Elephant National Museum at Uthong Nai Road. To be sure, ask one of the locals where to get off, or you might go too far.
+
+From downtown, take the Skytrain to '''Victory Monument''' station. There you can take air-conditioned '''Bus 515''' that goes straight to the Dusit Palace over Ratchawithi Road. If this is too much hassle, you can take a metered taxi instead.
+
+==See==
+[[Image:Vimanmek Mansion in Dusit District, Bangkok, Thailand.jpg|thumb|350px|Vimanmek Mansion]]
+
+* {{listing
+   | type = see
+   | name = Dusit Palace
+   | alt = พระราชวังดุสิต
+   | url = 
+   | email = 
+   | address = 
+   | lat = 13.774046
+   | long = 100.512457
+   | directions = 
+   | phone = 
+   | tollfree = 
+   | hours = 09:30-16:00
+   | price = 
+   | lastedit = 2025-12-16
+   | wikidata = Q2089016
+   | content = PERMANENTLY CLOSED! Sometimes called ''New Royal City'', ''Dusit Park'', ''Dusit Garden'', or simply ''Dusit'', is a complex of palaces and royal residences in the south of the Dusit district. The palace was established by King Rama V, the first Thai monarch to visit Europe. He was impressed by the royal parks and residences he had seen there, which were leafy, relaxed, spacious and cool, as opposed to the Grand Palace, which was cramped with buildings for his numerous wives, children, and servants. These buildings blocked air flow inside the Grand Palace, which heated it up considerably. As a replacement, King Rama V started building the Dusit Palace.
+}}
+**The main structure is the '''Vimanmek Mansion''', touted as the world's largest golden teakwood residence and the former home of King Rama V. Get a ticket for 100 baht on the northwest side of the palace grounds, or enter for free if you still have the '''Grand Palace''' entry ticket (remains valid for a week). You can visit all the museums on the palace grounds with one ticket, except the '''Anantasamakhom Throne Hall''' and the '''Royal Elephant National Museum''' which cost an additional 50 baht. Keep in mind that the same '''dress codes''' apply here as in the Grand Palace, so leave shorts and sleeveless shirts in your hotel room. You must store your belongings in a locker before entering each museum. It's free everywhere, except at the Vimanmek Mansion, so if you're on a stringent budget, go to another museum first and leave your belongings there. The last (compulsory) tour of the Vimanmek Mansion starts around 15:15. Some of the smaller museums close at 15:30. Allow a full morning and afternoon if you want to see all the buildings and museums. Also make sure you get a map when buying the ticket, as the palace grounds are large and hard to navigate without a map.
+
+====Vimanmek Mansion Museum====
+
+Belonging to the Vimanmek Mansion Museum are the residential halls that can be visited using the Vimanmek Mansion entry ticket. In order of visit:
+
+* {{listing
+   | type = see
+   | name = Vimanmek Mansion
+   | alt = พระที่นั่งวิมานเมฆ
+   | url = 
+   | email = 
+   | address = 
+   | lat = 13.773889
+   | long = 100.512778
+   | directions = 
+   | phone = +66 2 628-6300
+   | tollfree = 
+   | hours = 
+   | price = 
+   | wikidata = Q1479428
+   | content = Touted as the world's largest golden teak building, this palace was the home of King Rama V in the early 20th century. It was built as a summer retreat on the island of [[Ko Si Chang]], but was transported to Bangkok in pieces in 1901. A guided tour is compulsory and tells you all about the life of King Rama V, and about his collection of fin de siecle royal memorabilia placed inside the building. As King Rama V tried to modernise Thailand along European lines, you can see the first Thai indoor bathroom, the first typewriter with Thai characters, and some of the first portrait paintings of Thailand.
+}}
+
+[[Image:Abhisek Dusit Throne Hall in Dusit District, Bangkok, Thailand.jpg|thumb|right|350px|Abhisek Dusit Throne Hall]]
+
+* {{see
+| name=Abhisek Dusit Throne Hall | alt=SUPPORT Museum | url= | email=
+| address= | lat=13.773472 | long=100.513064 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q7475804
+| content=Built in 1904, this beautiful hall used to be used for royal meetings and banquets. Its exterior is unique as it is clearly a mix of Victorian and Islamic influences. Home to the largest part of HM Queen Sirikit's SUPPORT Museum, it exhibits a collection of handicraft masterpieces created by skillful people from the countryside. Some of the items on display are handbags, baskets, pots, jewellery, figurines, and silk, all created using traditional techniques. HM Queen Sirikit set up this foundation to preserve and revitalise these traditional Thai handicrafts and techniques, as demand for them has significantly decreased in modern Thai society.
+}}
+* {{see
+| name=H.M. King Bhumibol's Photographic Museum No 2 | alt=HRH Princess Bussaban Bua-Phan Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Besides being the King of Thailand, H.M. King Bhumibol Adulyadej is also a photographer. Some of his works are on display in this building, that used to be the residence of HRH Princess Bussaban Bua-Phan, a sister of King Rama V. The collection includes pictures of the king playing music and pictures showing HM Queen Sirikit and other members of the royal family.}}
+* {{see
+| name=H.M. King Bhumibol's Photographic Museum No 1 | alt=HRH Princess Arun-Wadi Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This two-storey-building was built by King Rama V for his sister HRH Princess Arun-Wadi. The residence has been turned into a photo museum showing pictures taken by the current King of Thailand, HM King Bhumibol Adulyadej. The photos here show projects HM King Bhumibol Adulyadej has supported to improve the conditions of the people living in poorer parts of the country.}}
+* {{see
+| name=Ancient Clock Museum | alt=HRH Princess Puang Soi Sa-Ang Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This is a two-storey brick house that King Rama V built for his sister HRH Princess Puang Soi Sa-Ang. It is close to the other three residential halls that were built for his other sisters. The residence has been turned into a museum displaying old clocks and timepieces. The ground floor has 19th-century antique clocks on display from the United Kingdom, Germany, and the United States. The rooms upstairs display an art collection, royal gifts and souvenirs of King Rama V.}}
+* {{see
+| name=Ancient Cloth and Silk Museum | alt=HRH Princess Orathai Thep Kanya Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This is the fourth royal residence King Rama V created for one of his sisters, and it is slightly larger than the other three. It has been the residence of HRH Princess Orathai Thep Kanya. Now there are plenty of rare fabrics and textiles on display here that were used during the reigns of King Rama IV and King Rama V. These textiles are around 150 years old. The SUPPORT Foundation also has modern pieces of textiles on show, which have been woven using traditional methods, but come from the 21st century.}}
+* {{see
+| name=Prehistoric Ban Chiang Pottery Museum | alt=Krom Luang Vorased Thasuda Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This small brick building was the home of Princess Bootri, a daughter of King Rama III. King Rama V considered her his grandmother, as she raised Princess Phra Thepsirin who is the mother of King Rama V. Has a display of prehistoric pottery from the Ban Chiang Archaeological Site. This site in northern Isaan was discovered in 1966 by Stephan Young, and is considered one of the most important prehistoric sites of Southeast Asia. The artifacts on show are from a civilization that existed between 3600 BCE and 200 CE.}}
+* {{see
+| name=Paraphernalia of High Rank Hall No 1 | alt=Suan Farang Kangsai Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This is the former residence of Phra Raja Jaya Dara Rasmi, the daughter of the Prince of Chiang Mai and a consort of King Rama V. The building was completed in 1909. Now it displays some personal paraphernalia of King Rama V, including oil paintings that are about 100 years old. Other items on show are pottery from all over the world (such as China, Germany and the United Kingdom) and old European oil lamps.}}
+* {{see
+| name=Royal Ceremonial Photography Museum | alt=Suan Hong Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This two-storey wooden building is the first one you encounter if you enter the complex from its northern entrance. It previously was the residence of Queen Savang Vadhana, the grandmother of King Rama V. It now houses photos and models of the royal barges that are used in the beautiful Royal Barge Ceremony. If you want to see the royal barges yourself, you can visit the Royal Barges National Museum in Thonburi.}}
+* {{see
+| name=Royal Carriage Museum | alt=Royal Carriage Buildings No 1 and 3 | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=As King Rama V wanted to modernise Thailand along European lines, he filled up many of the traditional canals and turned them into roads, so horse carriages could be used. It was recorded that 2,698 horse carriages were in use in Bangkok by 1925. These buildings show off 23 royal carriages that have been used since the late 19th century. The museum was opened in 1991 on the 60th birthday of HM Queen Sirikit. It is the only museum where taking pictures is allowed.}}
+* {{see
+| name=Paraphernalia of High Rank Hall No 2 | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Another building that houses a large collection of royal paraphernalia. On display is a royal palanquin with four gables and an ornate roof and palanquins that were used by the ladies of the court.}}
+* {{see
+| name=HM King Bhumibol Collection Museum No 2 | alt=Suan Bua Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The former residence of Princess Saisavali Bhiromya, the royal consort of King Chulalongkorn. On display is a large collection of Buddha statues and photographs from the reign of King Chulalongkorn. Gifts HM King Bhumibol received on state visits to other countries can also be seen.}}
+* {{see
+| name=The Presentation Hall | alt=Suan Bua Plew | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This hall features a multimedia slideshow about the history of the Dusit Palace. It also gives an overview of the different residential halls and their exhibits, so you can more easily decide which ones you want to visit. There's also a collection of pictures showing the Vimanmek Mansion beautifully illuminated at night.}}
+* {{see
+| name=Pottery from Shipwrecks Museum | alt=Tamnak Ho Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Tamnak Ho is a residence built in 1903 for the wedding of Prince Paribatra Sukhumbandhu, the Prince of Nakhon Sawan and son of King Rama V. It was built on the grounds of the Bang Khun Phrom Palace, but when the Bank of Thailand took over there, the building was moved to the Sukhothai Palace in 1985. Another move occurred in 1998, when HM King Bhumibol Adulyadej dismantled the building and moved it to the Dusit Palace. Now the hall displays pottery from the Sukhothai and Ayutthaya periods, which were recovered in 1976 from underwater shipwrecks at the bottom of the Gulf of Thailand (off the coast of the provinces of Rayong and Chantaburi). It is believed that these ships were Chinese and Vietnamese trade junks from the 15th to the 18th century.}}
+* {{see
+| name=HM King Bhumibol Collection Museum No 1 | alt=Suan Si Rue Du Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This hall is a former residence of HM Queen Saovabha and HRH Princess Valaya Alongkorn, who is HM King Bhumibol Adulyadej's aunt. The Princess Mother has also lived here in her childhood. On display are gifts and art objects HM King Bhumibol Adulyadej received on the 50th anniversary of his ascension to throne in 1996.}}
+* {{see
+| name=HM King Bhumibol's Oil Paintings Museum | alt=Suan Kularb Residential Hall | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This used to be the residence of HRH Prince Asdang Dejavudh, a son of King Rama V and Queen Saovabha. The prince lived here until his death in 1924. Now it is a museum that set up a display of HM King Bhumibol Adulyadej's oil paintings.}}
+
+====Separate entry fee====
+
+[[Image:Anantasamakhom Throne Hall in Dusit District, Bangkok, Thailand.jpg|thumb|350px|Anantasamakhom Throne Hall]]
+
+* {{see
+| name=Anantasamakhom Throne Hall | alt=พระที่นั่งอนันตสมาคม | url= | email=
+| address= | lat= | long= | directions=behind the Abhisek Dusit Throne Hall
+| phone=+66 2 628-6300(-5119) | tollfree= | fax=
+| hours=Daily, 09:30-16:00, closed holidays | price=50 baht
+| content=This Renaissance and neo-classical-style building was constructed of Italian marble under the commission of King Rama V in 1906. He intended to use it as a royal reception and assembly hall. The construction was completed in the reign of King Rama VI. The dome of the throne hall houses picturesque frescoes of royal activities undertaken during the reigns of King Rama I to King Rama VI. The building serves as a venue for royal and state ceremonies and was used as the national assembly building before it was moved to the current building behind it. It now houses beautiful arts and crafts made with traditional Thai techniques.}}
+* {{see
+| name=Royal Elephant National Museum | alt=Changton National Museum | url=http://www.thailandmuseum.com/thaimuseum_eng/changton/main.html | email=
+| address=Uthong Nai Rd | lat= | long= | directions=Near the National Assembly inside the Dusit Palace compound
+| phone=+66 2 282-3336 | tollfree= | fax=
+| hours=Daily, 09:30-16:00, closed holidays | price=5 baht
+| content=At the site that used to house the royal white elephant stables, since 1988 has been a museum about these extremely rare creatures. They are considered holy animals in Thailand, as a white elephant with six tusks appeared in a dream to Buddha's mother when she conceived her child. This museum tells you all about the history of white elephants in Thailand and the criteria an elephant must meet in order to be considered a "royal white" elephant.}}
+
+===Parks and monuments===
+* {{see
+| name=Dusit Zoo | alt=สวนสัตว์ดุสิต | url=http://www.dusitzoo.org/ | email=
+| address=71 Rama V Rd | lat=13.774358 | long=100.517190 | directions=Between the Dusit and Chitralada Palaces
+| phone=+66 2 281-2000 | tollfree=
+| hours=Daily, 08:00-18:00 | price=100 baht
+| content=The zoo is an excellent destination for families and children. It is a lush and green zoo with many flowers, trees and ponds. A fun activity is floating on the water with the foot-peddle boats, or riding the small tram, but it costs 60 baht more. There are many playgrounds and picnic areas, as well as some restaurants in case you get hungry. They also have animals, such as giraffes, zebras, deer, hippos, elephants and tigers.
+}}
+* {{see
+| name=King Rama V Equestrian Statue | alt=พระบรมรูปทรงม้า | url= | email=
+| address=Uthong Nai Rd | lat=13.769223 | long=100.512031 | directions=Intersection, Uthong Nai and Si Ayutthaya Rd
+| phone= | tollfree=
+| hours= | price=Free
+| content=The entrance to Dusit Palace is a gigantic motorway with the statue of King Rama V (Chulalongkorn) riding a stallion right in the centre. It is the first monument dedicated to a Thai king, completed in 1908 and inaugurated by King Rama V himself. The monument was financed by public donations, as the Thai people were grateful for King Rama V's pursuit of modernising the country. Each year on 5 December, the Trooping of the Colours ceremony is held here.
+}}
+
+===Temples===
+[[Image:Wat Benchamabophit Dusitvanaram 02.jpg|thumb|350px|Wat Benchamabophit]]
+
+* {{see
+| name=Wat Benchamabophit | alt=วัดเบญจมบพิตร, also known as the Marble Temple | url= | email=
+| address=Si Ayutthaya Rd | lat=13.766562 | long=100.514139 | directions=Intersection, Si Ayutthaya and Rama V Rd
+| phone=+66 2 281-2501 | tollfree=
+| hours=Daily, 06:00-18:00 | price=20 baht
+| content=The newest of Bangkok's famous temples, this unique wat was constructed during the reign of King Rama V. It employs European ecclesiastical details, such as stained glass windows, and contains a cloister collection of bronze Buddha images. In the early morning, this is the best place to offer food and daily necessities to monks when they gather in front of the temple.
+}}
+* {{see
+| name=Wat Intharawihan | alt=วัดอินทรวิหาร | url= | email=
+| address=114 Wisut Kasat Rd | lat=13.766927 | long=100.502947 | directions=From Khao San Rd, walk 1km N along Samsen Rd, then turn right at Samsen Soi 10 after the Wisut Kasat Rd junction
+| phone=+66 2 628-5552 | tollfree=
+| hours=Daily, 08:30-20:00 | price=Free
+| content=This temple is known for the so-called Standing Buddha or Big Buddha (''Luang Pho To''), a 32 m high golden Buddha image. The statue is covered with 24,000 golden mosaics from Italy. The topknot of the Buddha image contains a relic of Lord Buddha brought from Sri Lanka. The temple is worth a visit just for the sake of photographing the Buddha. However, it's worth mentioning that this temple is a regular site on the "gem scam" circuit, so ignore anyone approaching you for a "free" tuk-tuk tour or bringing up the topic of purchasing gems.
+}}
+
+===Museums and galleries===
+
+* {{see | name=Bank of Thailand Museum | alt=พิพิธภัณฑ์ธนาคารแห่งประเทศไทย | url=http://www.bot.or.th/English/BOTMuseum/Pages/BOTMuseum1.aspx | email= | address=273 Samsen Rd | lat= | long= | directions=Inside the Bang Khun Phrom Palace in the same compound as the Bank of Thailand | phone=+66 2 283-5353 | tollfree= | fax= | hours=Mon-Fri 09:30-122:00, 13:30-16:30, contact the museum at least one week in advance | price=Free | content=The museum building is in the Bang Khum Phrom Palace, a former royal residence of HRH Prince Boriphat Sukhumphan, the 33rd son of King Rama V (Chulalongkorn). After 1932, the palace was used as a governmental office for a period, until 1945 when it became the headquarters of the Bank of Thailand. The Bank of Thailand Museum was established in 1982, accommodating 14 rooms on two floors. The first floor focuses on the history of Thai currency since the first century, while the second floor focuses on the 60 year history of the Bank of Thailand.}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{see | name=Numthong Gallery | alt= | url=http://gallerynumthong.com/ | email= | address=Room 109, Bangkok Co-op Housing Bldg, 1129/29 Thoet Damri Rd | lat= | long= | directions=Slightly N of the Thoet Damri Rd and Nakhon Chaisi Rd intersection | phone=+66 2 243-4326 | tollfree= | fax= | hours=Mon-Sat, 11:00-18:00 | price= | content=This art gallery shows works of some of the hottest upcoming Thai artists. The interior is whiter than white, so you can completely take in the beauty of the magnificent paintings. Some of the artists connected to the gallery are Niti Wattuya, Kamin Lertchaiprasert, and Natee Utarit.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Press Museum | alt=พิพิธภัณฑ์หนังสือพิมพ์ไทย | url= | email=
+| address=Nakhon Ratchasima Rd | lat= | long= | directions=Opposite Suan Dusit Rajabhat University
+| phone=+66 2 669-7124 | tollfree= | fax=
+| hours=Mon-Fri, 09:00-17:00 | price=Free
+| content=
+}}
+* {{see
+| name=Suan Dusit Art Gallery | url= | email=
+| address=Nakhon Ratchasima Rd | lat= | long= | directions=Inside Suan Dusit Rajabhat University
+| phone=+66 2 243-9051(-5) | tollfree= | fax=
+| hours= | price=
+| content=}}
+
+==Do==
+You might want to visit one of the two daily '''traditional Thai dance performances''' at the Dusit Palace. The shows start at 10:00 and 14:00 with free entry.
+
+*{{do
+| name=Royal Turf Club of Thailand | alt=ราชตฤณมัยสมาคม | url= | email=
+| address=183 Phitsanulok Rd | lat= | long= | directions=
+| phone=+66 2 280-0020(-9) | tollfree= | fax=
+| hours=Every two weeks on Sun, 12:30-18:00 | price=50-100 baht
+| content=This is a venue for horse races under royal patronage. Races are held every two weeks on Sunday.}}
+
+==Buy==
+There is not much in the way of shopping in Dusit, but there are a few stores that might interest you.
+
+* {{buy
+| name=Naga House | url= | email=
+| address=315 Ongkharak Soi 13, Sam Sen Soi 28 | lat= | long= | directions=If coming from Thewet pier, walk onto Sam Sen Rd in northwards direction; then take a right into Sam Sen Soi 28 (also known as Soi Ongkarak); after a while, take a left into Ongkarak Soi 13 and walk straight on
+| phone=+66 2 669-3416 | tollfree= | fax=
+| hours= | price=
+| content=This antiques store is set in a wonderful teak house from the 1920s. There is plenty of furniture on site, including silverware baskets from northern Thailand, teak tables from China, and lacquer ware from Myanmar.}}
+* {{buy
+| name=Thewet Market | alt=ตลาดเทเวศร์ | url= | email=
+| address=Krung Kasem Rd | lat= | long= | directions=In front of Thewet Pier
+| phone= | tollfree= | fax=
+| hours=Daily, 08:00-18:00 | price=
+| content=This pot plant market is along the bank of Phadung Krung Kasem Canal. It has plenty of tropical plants for sale, as well as the seeds so you can grow them yourself. You can buy one if you wish, but first check with authorities to see if you are allowed to import them to your country. Even if you're not buying anything, it's still nice to stroll around and see the commercial activity take place.}}
+
+==Eat==
+Dusit is not a district for splurge meals, but the river view makes a beautiful setting. The guest houses also serve decent Thai food.
+
+*{{eat
+| name=In Love | alt=formerly Chon-Ngern or Silver Spoon | url= | email=
+| address=2/1 Krung Kasem Rd | lat= | long= | directions=Thewet pier
+| phone=+66 2 281-9228 | tollfree= | fax=
+| hours=Daily, 18:00-01:00 | price=400 baht
+| content=This is an elegant restaurant with breathtaking nightly views of the Rama VIII Bridge and the Chao Phraya River. As the name indicates, many Thais go here to impress their loved one, and so should you, as the atmosphere is very romantic. Try the plaa kraphong neung manao, a delicious steamed sea bass with lemon.}}
+*{{eat
+| name=Kaloang Seafood | url= | email=
+| address=2 Si Ayutthaya Rd | lat= | long= | directions=In the alley near the National Library, it is right at the Chao Phraya River
+| phone=+66 2 281-9228 | tollfree= | fax=
+| hours=Daily, 10:00-22:00 | price=200 baht
+| content=This off-the-beaten-track restaurant is typical Bangkokian with its simple plastic chairs and unassuming interior. But its delicious seafood is a bargain and you get a nice view over the Chao Phraya River. The local favourite is the seafood platter, which gives you a lot of value for a small price. You might also want to try the yam pla duk foo, a spicy grilled fish salad, or the larb goong, a spicy shrimp salad with banana blossoms.}}
+*{{eat
+| name=Krua Apsorn | alt=ครัวอัปสร | url= | email=
+| address=503-505 Sam Sen Rd | lat= | long= | directions=From Thewet pier, turn left at Sam Sen Rd, walk past the National Library, pass the small canal and you will find it on the left side
+| phone=+66 2 668-8788 | tollfree= | fax=
+| hours=Mon-Fri, 10:30-19:30; Sat, 10:30-18:00 | price=100-250 baht
+| content=A great restaurant that places emphasis on its authentic Thai dishes prepared in a traditional way. While it looks unpretentious at first, it has won the "best restaurant" contest of the ''Bangkok Post'' in 2006, and has served members of the Thai royal family. The staff watch local soap operas on the TV and their children run around as if it were kindergarten, but disregard the surroundings. It's all about the food and a must-try is the mouth-watering crab omelette.}}
+
+==Drink==
+Don't expect any nightlife in Dusit. For that, head off to nearby [[Bangkok/Khao San Road|Khao San Road]]. If you just want to fresh up with a glass of lemonade, the guest houses in southwest Dusit suffice.
+
+==Sleep==
+Dusit's wide avenues and heavy traffic make it a less than compelling places to stay the night. Most budget travellers sleep in nearby [[Bangkok/Khao San Road|Khao San Road]], while upper class hotels can be found in [[Bangkok/Sukhumvit|Sukhumvit]]. The adjacent [[Bangkok/Siam Square|Siam Square]] has some of both worlds. If you do want to stay in Dusit, and with that try something different, some small guest houses have congregated in the southwest corner of the district, close to Thewet pier.
+
+* {{sleep
+| name=Shanti Lodge | url=http://www.shantilodge.com/ | email=
+| address=37 Si Ayutthaya Soi 16 | lat= | long= | directions=Walk towards the river from the intersection of Sam Sen and Si Ayutthaya
+| phone=+66 2 281-2497 | tollfree= | fax=
+| hours= | price=400-750 baht, dorms 200 baht per person
+| checkin= | checkout=10:00
+| content=Decorated like a tropical oasis, Shanti Lodge is surrounded by plants and trees and feels like a tranquil environment in the middle of a big metropolis. Its location is ideal, close to the river and to Rattanakosin. Expect somewhat basic rooms. The checkout at 10:00 is pretty early, so be aware of that. There's also a massage parlour and a restaurant with standard guesthouse prices (07:30-23:00 daily). Wi-Fi is good, but not available everywhere—best reception is in the common area and the restaurant.}}
+*{{sleep
+| name=Sri Ayutthaya Guest House | url= | email=
+| address=23/11 Si Ayutthaya Soi 14 | lat= | long= | directions=Thewet pier
+| phone=+66 2 282-5942 | tollfree= | fax=
+| hours= | price=500-700 baht
+| checkin= | checkout=
+| content=Easily the best budget hotel in Dusit. The atmosphere is homey as you stay in a simple house made of wood. It feels kind of tranquil; while there are other backpackers around, it really is in a local neighbourhood with Thai families. Rooms are obviously basic, but good, and if you choose an air-con room you also get a good bathroom. Like the other guest houses, there is a restaurant downstairs with Thai, Western, and vegetarian food.}}
+* {{sleep
+| name=Suan Dusit Place Hotel | url= | email=
+| address=295 Nakhon Ratchasima Rd | lat= | long= | directions=Inside the Suan Dusit Rajabhat University complex, at the intersection of Nakhon Ratchasima and Ratchawithi
+| phone=+66 2 241-7571 | tollfree= | fax=
+| hours= | price=900 baht
+| checkin= | checkout=
+| content=This is a basic hotel, but it is clean and probably the closest hotel to the Vimanmek Mansion. It mostly caters to local teachers, students, and convention goers who want to stay near the university. That's why the staff's English is not that good, but at least they try their best. The restaurant serves good Thai meals and is not too expensive.}}
+* {{sleep
+| name=Tavee Guesthouse | url= | email=
+| address=83 Si Ayutthaya Soi 14 | lat= | long= | directions=Walk towards the river from the intersection of Sam Sen and Si Ayutthaya
+| phone=+66 2 280-1447 | tollfree= | fax=
+| hours= | price=300-450 baht
+| checkin= | checkout=
+| content=Simple budget hotel with clean and tidy rooms. There's a nice common space with wooden furniture and a restaurant that is open 24 hours. No longer has a dormitory.}}
+
+==Connect==
+* {{listing
+| name=National Library | alt=หอสมุดแห่งชาติ | url=http://www.nlt.go.th | email=
+| address=Sam Sen Rd | lat= | long= | directions=
+| phone=+66 2 281-5212 | tollfree= | fax=
+| hours=Mon-Fri, 09:00-19:30; Sat Sun, 09:00-17:00 | price=Free
+| content=Internet access for all visitors is limited to one hour. You must complete a form and give your passport as a deposit with the library staff. Also, games, chat, and USB devices are not permitted.}}
+
+
+
+{{guidedistrict}}
+{{IsPartOf|Bangkok}}
+{{geo|13.776944|100.520556}}
