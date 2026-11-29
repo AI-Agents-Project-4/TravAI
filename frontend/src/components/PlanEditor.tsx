@@ -140,7 +140,10 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
     setBusy("save");
     setNotice(null);
     try {
-      // Save the totals the user saw, which never undercount the planner's.
+      // The backend recomputes total, cost_breakdown and warnings from stored
+      // prices and keeps only title, summary and days. We still send our
+      // totals for the mock backend. `saved` is the backend's version, so the
+      // total shown after saving is the backend's.
       const saved = await api.savePlan({ ...plan, total: total.total, cost_breakdown: total.breakdown });
       setBase(saved);
       setPlan(saved);
