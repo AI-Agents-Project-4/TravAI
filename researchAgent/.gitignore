@@ -5,3 +5,4 @@ __pycache__/
 tests/outputs/
 sandbox_misses.jsonl
 sandbox_data/
+credit_ledger.jsonl

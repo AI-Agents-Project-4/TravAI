@@ -1,0 +1,3094 @@
+{
+  "request_id": "group-of-four",
+  "status": "ok",
+  "generated_at": "2026-11-29T16:23:38Z",
+  "currency": "USD",
+  "advisories": [
+    {
+      "level": "normal",
+      "region": "Iceland",
+      "summary": "Exercise normal precaution in Iceland . Iceland is generally a safe destination for travelers. Iceland regularly experiences quickly changing weather, dangerous natural features, active volcanoes, and earthquakes. Review our information on weather and natural disasters in Iceland. Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings. Most crimes against f",
+      "regions": [],
+      "map_data_reliability": "good",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isl.html",
+      "retrieved_at": "2026-11-29T16:23:38Z"
+    }
+  ],
+  "flights": [
+    {
+      "id": "fl-synthetic-8962",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "MIA",
+          "depart_at": "2027-09-08T19:10:00",
+          "arrive_at": "2027-09-09T01:13:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC5257"
+        },
+        {
+          "from": "MIA",
+          "to": "KEF",
+          "depart_at": "2027-09-09T03:32:00",
+          "arrive_at": "2027-09-09T10:54:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC1337"
+        },
+        {
+          "from": "KEF",
+          "to": "LAX",
+          "depart_at": "2027-09-14T10:30:00",
+          "arrive_at": "2027-09-14T08:19:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9152"
+        },
+        {
+          "from": "LAX",
+          "to": "SEA",
+          "depart_at": "2027-09-14T10:52:00",
+          "arrive_at": "2027-09-14T14:28:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA1745"
+        }
+      ],
+      "duration_minutes": 1182,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 2931.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-89622828627ad311c7d0e76b",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-7eb6",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "MIA",
+          "depart_at": "2027-09-08T09:10:00",
+          "arrive_at": "2027-09-08T16:06:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA4609"
+        },
+        {
+          "from": "MIA",
+          "to": "KEF",
+          "depart_at": "2027-09-08T19:01:00",
+          "arrive_at": "2027-09-09T01:31:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA3776"
+        },
+        {
+          "from": "KEF",
+          "to": "DXB",
+          "depart_at": "2027-09-14T05:20:00",
+          "arrive_at": "2027-09-14T14:54:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD6421"
+        },
+        {
+          "from": "DXB",
+          "to": "SEA",
+          "depart_at": "2027-09-14T17:49:00",
+          "arrive_at": "2027-09-14T09:41:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD1337"
+        }
+      ],
+      "duration_minutes": 1242,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 3203.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-7eb636572b8ee9a00eb2374c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-a251",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "KEF",
+          "depart_at": "2027-09-08T05:10:00",
+          "arrive_at": "2027-09-08T18:35:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB6461"
+        },
+        {
+          "from": "KEF",
+          "to": "SEA",
+          "depart_at": "2027-09-14T09:30:00",
+          "arrive_at": "2027-09-14T10:55:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB7633"
+        }
+      ],
+      "duration_minutes": 890,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 3822.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-a25168da96fa6d425d97ca0d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    },
+    {
+      "id": "fl-synthetic-b18c",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "DOH",
+          "depart_at": "2027-09-08T16:10:00",
+          "arrive_at": "2027-09-09T04:59:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA8757"
+        },
+        {
+          "from": "DOH",
+          "to": "LAX",
+          "depart_at": "2027-09-09T06:41:00",
+          "arrive_at": "2027-09-08T22:03:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA8954"
+        },
+        {
+          "from": "LAX",
+          "to": "RKV",
+          "depart_at": "2027-09-09T00:33:00",
+          "arrive_at": "2027-09-09T10:48:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA7653"
+        },
+        {
+          "from": "RKV",
+          "to": "ATL",
+          "depart_at": "2027-09-14T20:30:00",
+          "arrive_at": "2027-09-14T18:12:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA4326"
+        },
+        {
+          "from": "ATL",
+          "to": "MIA",
+          "depart_at": "2027-09-14T19:23:00",
+          "arrive_at": "2027-09-14T22:20:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA1482"
+        },
+        {
+          "from": "MIA",
+          "to": "SEA",
+          "depart_at": "2027-09-14T23:34:00",
+          "arrive_at": "2027-09-14T23:22:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA4666"
+        }
+      ],
+      "duration_minutes": 1290,
+      "stops": 4,
+      "cabin": "economy",
+      "price": {
+        "amount": 4948.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-b18c4c2ba10027cf9e106736",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 3
+    },
+    {
+      "id": "fl-synthetic-916d",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "AMS",
+          "depart_at": "2027-09-08T13:30:00",
+          "arrive_at": "2027-09-09T01:10:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9148"
+        },
+        {
+          "from": "AMS",
+          "to": "RKV",
+          "depart_at": "2027-09-09T03:34:00",
+          "arrive_at": "2027-09-09T06:20:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA1574"
+        },
+        {
+          "from": "RKV",
+          "to": "ATL",
+          "depart_at": "2027-09-14T16:30:00",
+          "arrive_at": "2027-09-14T15:23:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC7720"
+        },
+        {
+          "from": "ATL",
+          "to": "SEA",
+          "depart_at": "2027-09-14T17:29:00",
+          "arrive_at": "2027-09-14T19:02:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC979"
+        }
+      ],
+      "duration_minutes": 1162,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 6156.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-916ddbb9f977c9bcaeacf462",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-7239",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "RKV",
+          "depart_at": "2027-09-08T16:10:00",
+          "arrive_at": "2027-09-09T06:37:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC2109"
+        },
+        {
+          "from": "RKV",
+          "to": "SEA",
+          "depart_at": "2027-09-14T20:20:00",
+          "arrive_at": "2027-09-14T20:47:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD6568"
+        }
+      ],
+      "duration_minutes": 894,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 6964.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-723923318191dc8a78d6271d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    }
+  ],
+  "lodging": [
+    {
+      "id": "ho-synthetic-10bc",
+      "name": "Synthetic Hotel 6179",
+      "type": "hotel",
+      "location": {
+        "lat": 64.1296,
+        "lng": -21.91445
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.0,
+      "review_count": 344,
+      "price": {
+        "amount": 137.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 822.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-10bc665de1d2b427deb9",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.3
+    },
+    {
+      "id": "ho-synthetic-b836",
+      "name": "Synthetic Hotel 5524",
+      "type": "hotel",
+      "location": {
+        "lat": 64.16068,
+        "lng": -21.93321
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.9,
+      "review_count": 196,
+      "price": {
+        "amount": 187.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1122.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-b8368bcc24332637546e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.7
+    },
+    {
+      "id": "ho-synthetic-cb93",
+      "name": "Synthetic Hotel 0160",
+      "type": "apartment",
+      "location": {
+        "lat": 64.15072,
+        "lng": -21.93499
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 5.0,
+      "review_count": 350,
+      "price": {
+        "amount": 287.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1722.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-cb93f98aec4efefd8358",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "ho-synthetic-b20f",
+      "name": "Synthetic Hotel 4299",
+      "type": "hotel",
+      "location": {
+        "lat": 64.15504,
+        "lng": -21.92199
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.6,
+      "review_count": 522,
+      "price": {
+        "amount": 276.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1656.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-b20f2719713008461526",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "ho-synthetic-ba9b",
+      "name": "Synthetic Hotel 9992",
+      "type": "hotel",
+      "location": {
+        "lat": 64.15431,
+        "lng": -21.91534
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 3.8,
+      "review_count": 981,
+      "price": {
+        "amount": 178.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1068.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-ba9b92ddb90f6aeca160",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.6
+    },
+    {
+      "id": "ho-synthetic-f6a7",
+      "name": "Synthetic Hotel 3439",
+      "type": "hotel",
+      "location": {
+        "lat": 64.1235,
+        "lng": -21.97224
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.5,
+      "review_count": 1018,
+      "price": {
+        "amount": 129.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 774.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-f6a76c5c250151205448",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.9
+    },
+    {
+      "id": "ho-synthetic-3830",
+      "name": "Synthetic Hotel 2952",
+      "type": "apartment",
+      "location": {
+        "lat": 64.15306,
+        "lng": -21.90365
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 3.7,
+      "review_count": 1786,
+      "price": {
+        "amount": 212.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1272.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-3830354be1c59eaba8cb",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.1
+    },
+    {
+      "id": "ho-synthetic-e067",
+      "name": "Synthetic Hotel 9028",
+      "type": "hotel",
+      "location": {
+        "lat": 64.13671,
+        "lng": -21.93078
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.8,
+      "review_count": 1193,
+      "price": {
+        "amount": 181.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1086.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-e0674149a5f2ee10b8fb",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "ho-synthetic-d8ce",
+      "name": "Synthetic Hotel 7450",
+      "type": "hotel",
+      "location": {
+        "lat": 64.14928,
+        "lng": -21.93758
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.1,
+      "review_count": 725,
+      "price": {
+        "amount": 189.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1134.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-d8ce04d2e30bc73f2c0d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "ho-synthetic-1417",
+      "name": "Synthetic Hotel 8332",
+      "type": "hotel",
+      "location": {
+        "lat": 64.11224,
+        "lng": -21.88287
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.2,
+      "review_count": 9099,
+      "price": {
+        "amount": 121.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 726.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-1417aea17bec3946381e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.8
+    },
+    {
+      "id": "ho-synthetic-6214",
+      "name": "Synthetic Hotel 7038",
+      "type": "hotel",
+      "location": {
+        "lat": 64.14644,
+        "lng": -21.95954
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.2,
+      "review_count": 973,
+      "price": {
+        "amount": 225.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1350.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-62141db0d1036a29d65c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 0.9
+    },
+    {
+      "id": "ho-synthetic-70b7",
+      "name": "Synthetic Hotel 8012",
+      "type": "hotel",
+      "location": {
+        "lat": 64.17063,
+        "lng": -21.91991
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-14",
+      "rating": 4.4,
+      "review_count": 1249,
+      "price": {
+        "amount": 204.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1224.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-70b73d083db1eb6d38b0",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.0
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-510c73277dc6",
+      "name": "The Black Cone (Monument to Civil Disobedience)",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public sculpture in Reykjavik serving as a monument to civil disobedience.",
+      "location": {
+        "lat": 64.1470329,
+        "lng": -21.9405287
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/3891077137",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Svarta keilan, minnisvarði um borgaralega óhlýðni",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-510b32b89c01",
+      "name": "Face of the Sun",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public artwork in Reykjavik known in English as Face of the Sun.",
+      "location": {
+        "lat": 64.146097,
+        "lng": -21.9375246
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://safneign.listasafnreykjavikur.is/is/verk/H-064",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Andlit Sólar",
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51d06ba285ba",
+      "name": "The Unknown Bureaucrat",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public sculpture in central Reykjavik depicting an anonymous civil servant.",
+      "location": {
+        "lat": 64.1457834,
+        "lng": -21.9403461
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4342611900",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Minnisvarði um óþekkta embættismanninn",
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-512dd4f59f90",
+      "name": "Jón Sigurðsson Statue",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "A statue honoring Jón Sigurðsson, a leader of the Icelandic independence movement.",
+      "location": {
+        "lat": 64.1471915,
+        "lng": -21.9397068
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/1110038051",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Jón Sigurðsson",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-512df9e989f8",
+      "name": "Hub of Reykjavík",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public artwork in Reykjavik known as Hub of Reykjavík.",
+      "location": {
+        "lat": 64.1485973,
+        "lng": -21.9412924
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4342611892",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Miðja Reykjavikur",
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51b9d8fedf22",
+      "name": "Prospect",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public artwork in Reykjavik known in English as Prospect.",
+      "location": {
+        "lat": 64.148676,
+        "lng": -21.9419384
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4342611895",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Horfur",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51bef73768af",
+      "name": "Memorial to French Sailors",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "A memorial in Reykjavik commemorating French sailors.",
+      "location": {
+        "lat": 64.1446715,
+        "lng": -21.947989
+      },
+      "area": "Vesturbær",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/9566490617",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Minnisvarði yfir Frakkneska sjómenn",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51ad174339d1",
+      "name": "Ingibjörg H. Bjarnason Monument",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "A monument in Reykjavik dedicated to Ingibjörg H. Bjarnason.",
+      "location": {
+        "lat": 64.1468772,
+        "lng": -21.9406925
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/3891077143",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Ingibjörg H. Bjarnason",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-511b1c0a211b",
+      "name": "Víkurgarður (Old Reykjavik Cemetery)",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "A historic old cemetery in central Reykjavik.",
+      "location": {
+        "lat": 64.1473829,
+        "lng": -21.9418125
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/1497398808",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Víkurgarður",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51fc485ba670",
+      "name": "National Gallery of Iceland",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Iceland's national art museum in Reykjavik.",
+      "location": {
+        "lat": 64.1441073,
+        "lng": -21.9392189
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 2500,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 20.03
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.listasafn.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Official page lists National Gallery of Iceland adults 2.500 kr. Combined ticket with Einar Jónsson Museum is 2.900 kr. Cheapest standard adult ticket is 2,500."
+      },
+      "name_local": "Listasafn Íslands",
+      "price_source": {
+        "url": "https://www.listasafn.is/cn/opening-hours-and-prices",
+        "provider": "web_search"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51a93528f5c0",
+      "name": "Reykjavik Art Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A municipal art museum in Reykjavik.",
+      "location": {
+        "lat": 64.1490648,
+        "lng": -21.9404443
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 2550,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 20.43
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://listasafnreykjavikur.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Official page lists Adults 2.550 kr. The ticket is valid for 24 hours at all three Reykjavik Art Museum locations."
+      },
+      "name_local": "Listasafn Reykjavíkur",
+      "price_source": {
+        "url": "https://listasafnreykjavikur.is/en/admission",
+        "provider": "web_search"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51d8a66730fc",
+      "name": "Reykjavik Museum of Photography",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in Reykjavik dedicated to photography.",
+      "location": {
+        "lat": 64.1493077,
+        "lng": -21.9413481
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 28.8,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://borgarsogusafn.is/ljosmyndasafn",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Ljósmyndasafn Reykjavíkur",
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "13:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "13:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-512865adfc8d",
+      "name": "Icelandic Phallological Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in Reykjavik dedicated to phallic specimens of mammals.",
+      "location": {
+        "lat": 64.1484683,
+        "lng": -21.9357603
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 3900,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 31.24
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.phallus.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The museum's official site states adult admission of 3,900 ISK at its Hafnartorg location. Third-party sites list lower figures, which look outdated."
+      },
+      "name_local": "Hið Íslenzka Reðasafn",
+      "price_source": {
+        "url": "https://phallus.is/history",
+        "provider": "web_search"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "19:00"
+        }
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-51615022c5ba",
+      "name": "National Museum of Iceland",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Iceland's national museum of cultural history in Reykjavik.",
+      "location": {
+        "lat": 64.1419542,
+        "lng": -21.9481629
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 3300,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 26.43
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.natmus.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Official homepage lists Adults / Annual pass 3,300 ISK. The older FAQ page says 2,500 ISK, so it is likely outdated. The homepage is the more recent source."
+      },
+      "name_local": "Þjóðminjasafn Íslands",
+      "price_source": {
+        "url": "https://www.thjodminjasafn.is/english/",
+        "provider": "web_search"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-51483e1a78cc",
+      "name": "Einar Jónsson Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in Reykjavik dedicated to the sculptor Einar Jónsson.",
+      "location": {
+        "lat": 64.1418867,
+        "lng": -21.9289178
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 1500,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 12.02
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.lej.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Official National Gallery of Iceland ticket page lists general admission for the Einar Jónsson Museum at 1,500 ISK. Seniors and students pay less, and under-18s are free."
+      },
+      "name_local": "Listasafn Einars Jónssonar",
+      "price_source": {
+        "url": "https://www.listasafn.is/en/tickets/",
+        "provider": "web_search"
+      },
+      "hours": {
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-51ceca2227e7",
+      "name": "Whales of Iceland",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "An exhibition in Reykjavik about whales.",
+      "location": {
+        "lat": 64.1557079,
+        "lng": -21.9488396
+      },
+      "area": "Vesturbær",
+      "price": {
+        "amount": 4000,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 32.04
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.whalesoficeland.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Official site lists adult admission at 4,000 ISK. The old price of 4,300 ISK is crossed out, and the page mentions a limited-time special offer. If the offer ends, the price may return to 4,300 ISK."
+      },
+      "name_local": "Hvalasýningin",
+      "price_source": {
+        "url": "https://whalesoficeland.is",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "act-5150262488a9",
+      "name": "Museum of Design and Applied Art",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A design museum in Reykjavik area.",
+      "location": {
+        "lat": 64.0890499,
+        "lng": -21.9205556
+      },
+      "area": "Reykjavik",
+      "price": {
+        "amount": 1000,
+        "currency": "ISK",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.0080102,
+        "amount_normalized": 8.01
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.honnunarsafn.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The museum's site states adult admission is 1,000 kr. The museum is in Garðabær, near Reykjavik."
+      },
+      "name_local": "Hönnunarsafn Íslands",
+      "price_source": {
+        "url": "https://honnunarsafn.is/en",
+        "provider": "web_search"
+      },
+      "hours": {
+        "tue": {
+          "open": "12:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "12:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "12:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 6.5
+    },
+    {
+      "id": "act-51ba37d78177",
+      "name": "Reykjavík Cathedral",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "The Lutheran cathedral in central Reykjavik.",
+      "location": {
+        "lat": 64.1466535,
+        "lng": -21.9392866
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/87377712",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Dómkirkjan",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51471a2ae83c",
+      "name": "Hallgrímskirkja",
+      "name_source": "original",
+      "category": "culture",
+      "description": "A large Lutheran church in Reykjavik with a tower offering city views.",
+      "location": {
+        "lat": 64.1417951,
+        "lng": -21.9267103
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.hallgrimskirkja.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "20:00"
+        }
+      },
+      "distance_to_center_km": 0.9
+    },
+    {
+      "id": "act-510157e9dfc1",
+      "name": "Kyiv Square",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A small public square in Reykjavik named Kyiv Square.",
+      "location": {
+        "lat": 64.1476584,
+        "lng": -21.9443588
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/312086566",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Kænugarður",
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51dc78b6771a",
+      "name": "Hljómskálagarður Park",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A public park in Reykjavik near the city pond.",
+      "location": {
+        "lat": 64.1409703,
+        "lng": -21.9416623
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/52275277",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Hljómskálagarðurinn",
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-51bff02dd1d4",
+      "name": "Klambratún Park",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A public park in Reykjavik.",
+      "location": {
+        "lat": 64.1370404,
+        "lng": -21.9133755
+      },
+      "area": "Hlíðar",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/13253293",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Klambratún",
+      "distance_to_center_km": 1.8
+    },
+    {
+      "id": "act-51355007f4e2",
+      "name": "Sculpture Garden",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A garden in Reykjavik displaying sculptures.",
+      "location": {
+        "lat": 64.1417865,
+        "lng": -21.9292174
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/37680009",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Höggmyndagarðurinn",
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-513ee70d2fa4",
+      "name": "Reykjavik Family Park and Zoo",
+      "name_source": "llm_translation",
+      "category": "outdoors",
+      "description": "A family park with farm animals in Reykjavik.",
+      "location": {
+        "lat": 64.1386375,
+        "lng": -21.8715016
+      },
+      "area": "Laugardalur",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "https://mu.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Fjölskyldu- og húsdýragarðurinn",
+      "distance_to_center_km": 3.6
+    },
+    {
+      "id": "act-5183400a8cba",
+      "name": "Parliament Garden (Alþingisgarðurinn)",
+      "name_source": "llm_translation",
+      "category": "outdoors",
+      "description": "A small public garden next to the Icelandic parliament in Reykjavik.",
+      "location": {
+        "lat": 64.146537,
+        "lng": -21.940345
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/84324800",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Alþingisgarðurinn",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51b4d194f837",
+      "name": "Fish Market",
+      "name_source": "osm_name_en",
+      "category": "food",
+      "description": "Well-known Reykjavik restaurant serving Icelandic seafood and fusion dishes with Asian influences.",
+      "location": {
+        "lat": 64.1477313,
+        "lng": -21.9422603
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://fiskmarkadurinn.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Fiskmarkaðurinn",
+      "hours": {
+        "sun": {
+          "open": "18:00",
+          "close": "22:30"
+        },
+        "mon": {
+          "open": "18:00",
+          "close": "22:30"
+        },
+        "tue": {
+          "open": "18:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "18:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "18:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "18:00",
+          "close": "23:35"
+        },
+        "sat": {
+          "open": "18:00",
+          "close": "23:35"
+        }
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51ddc2a9c596",
+      "name": "Dirty Burger & Ribs",
+      "name_source": "original",
+      "category": "food",
+      "description": "Casual restaurant serving burgers and ribs.",
+      "location": {
+        "lat": 64.1477051,
+        "lng": -21.9398006
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://dbr.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-5153af5b04c6",
+      "name": "101 Bistro",
+      "name_source": "original",
+      "category": "food",
+      "description": "Restaurant in central Reykjavik (postcode 101) serving bistro-style meals.",
+      "location": {
+        "lat": 64.1480068,
+        "lng": -21.9405215
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://101bistro.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51cca843b813",
+      "name": "Hressó",
+      "name_source": "original",
+      "category": "food",
+      "description": "Casual café-restaurant in downtown Reykjavik with a menu of everyday dishes.",
+      "location": {
+        "lat": 64.1473724,
+        "lng": -21.9378009
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://hresso.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "16:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51e7d95141ea",
+      "name": "Hard Rock Cafe",
+      "name_source": "original",
+      "category": "food",
+      "description": "Reykjavik location of the international rock-themed restaurant chain serving American-style food.",
+      "location": {
+        "lat": 64.1469665,
+        "lng": -21.9371682
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://hardrock.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-5186504aad9c",
+      "name": "La Barceloneta",
+      "name_source": "original",
+      "category": "food",
+      "description": "Restaurant with a Spanish-style tapas and seafood menu.",
+      "location": {
+        "lat": 64.1463101,
+        "lng": -21.9398907
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/6795799685",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "wed": {
+          "open": "17:30",
+          "close": "21:30"
+        },
+        "thu": {
+          "open": "17:30",
+          "close": "21:30"
+        },
+        "fri": {
+          "open": "17:30",
+          "close": "21:30"
+        },
+        "sat": {
+          "open": "17:30",
+          "close": "21:30"
+        },
+        "sun": {
+          "open": "17:30",
+          "close": "21:30"
+        }
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-510c61904f23",
+      "name": "Icelandic Street Food",
+      "name_source": "original",
+      "category": "food",
+      "description": "Casual eatery known for Icelandic dishes such as lamb soup served in bread bowls.",
+      "location": {
+        "lat": 64.1464497,
+        "lng": -21.9380388
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.icelandicfoods.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51a425451acb",
+      "name": "Shalimar",
+      "name_source": "original",
+      "category": "food",
+      "description": "Restaurant serving Indian and Pakistani cuisine.",
+      "location": {
+        "lat": 64.1478842,
+        "lng": -21.9405991
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/286588682",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:30",
+          "close": "22:30"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "16:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "16:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-512fede588c6",
+      "name": "Pablo Discobar",
+      "name_source": "osm_name_en",
+      "category": "nightlife",
+      "description": "Disco-themed cocktail bar in central Reykjavik.",
+      "location": {
+        "lat": 64.1481537,
+        "lng": -21.9405294
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.burro.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "fri": {
+          "open": "16:00",
+          "close": "03:00"
+        },
+        "sat": {
+          "open": "16:00",
+          "close": "03:00"
+        },
+        "sun": {
+          "open": "16:00",
+          "close": "01:00"
+        },
+        "mon": {
+          "open": "16:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "16:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "16:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "16:00",
+          "close": "01:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51b0fe74a84b",
+      "name": "Uppsalir",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "Bar in central Reykjavik.",
+      "location": {
+        "lat": 64.1474475,
+        "lng": -21.9425607
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "http://en.hotelcentrum.is/about-us/uppsalir",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "12:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-5193d04ce60e",
+      "name": "Skúli Craft Bar",
+      "name_source": "llm_translation",
+      "category": "nightlife",
+      "description": "Pub specializing in Icelandic and international craft beers.",
+      "location": {
+        "lat": 64.1475268,
+        "lng": -21.9416336
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.skulicraftbar.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Skúli Craft",
+      "hours": {
+        "sun": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "mon": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51651bb80375",
+      "name": "The English Pub",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "British-style pub in downtown Reykjavik with live music and sports on screen.",
+      "location": {
+        "lat": 64.1475636,
+        "lng": -21.9392855
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.enskibarinn.is",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "12:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "01:00"
+        },
+        "sun": {
+          "open": "12:00",
+          "close": "01:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "04:00"
+        },
+        "sat": {
+          "open": "12:00",
+          "close": "04:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51ff9d488b8e",
+      "name": "Tjarnarbarinn",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "Bar in central Reykjavik.",
+      "location": {
+        "lat": 64.1461514,
+        "lng": -21.9435813
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/3781008370",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "17:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-519213dcfe4b",
+      "name": "Bad Mickey",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "Bar in the Reykjavik area.",
+      "location": {
+        "lat": 64.1471929,
+        "lng": -21.9386596
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.instagram.com/badmickeybar",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51dbb7a4b448",
+      "name": "Kolaportið Flea Market",
+      "name_source": "llm_translation",
+      "category": "shopping",
+      "description": "Indoor flea market near Reykjavik harbor selling secondhand goods, books, crafts and Icelandic food items.",
+      "location": {
+        "lat": 64.1488381,
+        "lng": -21.9386094
+      },
+      "area": "Miðborg",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://kolaportid.is/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Kolaportið",
+      "hours": {
+        "sat": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-dt19a4bf445d",
+      "name": "Golden Circle (Þingvellir, Geysir, Gullfoss)",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "The classic standard organized bus tour loops through Þingvellir National Park, the Geysir geothermal area and the huge Gullfoss waterfall.",
+      "location": {
+        "lat": 64.3266103,
+        "lng": -20.1216821
+      },
+      "area": "Reykjavik",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 240,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Golden%20Circle%20%28%C3%9Eingvellir%2C%20Geysir%2C%20Gullfoss%29%20Reykjavik",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 480,
+      "distance_to_center_km": 90.3
+    },
+    {
+      "id": "act-dt84c53bec47",
+      "name": "Blue Lagoon",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Regular scheduled buses run from Reykjavik's BSÍ terminal to this geothermal spa on the Reykjanes Peninsula (booking ahead is required).",
+      "location": {
+        "lat": 63.8791684,
+        "lng": -22.4443196
+      },
+      "area": "Reykjavik",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 180,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Blue%20Lagoon%20Reykjavik",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 150,
+      "distance_to_center_km": 38.5
+    },
+    {
+      "id": "act-dtc8deb39f94",
+      "name": "South Coast (Seljalandsfoss, Skógafoss, Reynisfjara)",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "A full-day organized coach tour to the south coast's waterfalls and the black sand beach at Reynisfjara near Vík.",
+      "location": {
+        "lat": 63.5321038,
+        "lng": -19.511292
+      },
+      "area": "Reykjavik",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 240,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=South%20Coast%20%28Seljalandsfoss%2C%20Sk%C3%B3gafoss%2C%20Reynisfjara%29%20Reykjavik",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 600,
+      "distance_to_center_km": 137.4
+    }
+  ],
+  "ground_transport": [
+    {
+      "id": "gt-apt-KEF",
+      "mode": "taxi",
+      "from": "KEF airport",
+      "to": "Reykjavik",
+      "from_geo": {
+        "lat": 63.9969408,
+        "lng": -22.627909
+      },
+      "to_geo": {
+        "lat": 64.145981,
+        "lng": -21.9422367
+      },
+      "distance_km": 51.2,
+      "duration_minutes": 40,
+      "price": {
+        "amount": 173.09,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
+        "price_layer": "category_estimate"
+      },
+      "source": {
+        "url": "https://www.rome2rio.com/map/KEF%20airport/Reykjavik",
+        "provider": "geoapify_routing"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Road route from Geoapify (may be inaccurate where map data is uncertain, and border waits are not included); fare is an estimate."
+      }
+    },
+    {
+      "id": "gt-car-rental",
+      "mode": "drive",
+      "from": "Reykjavik",
+      "to": "Reykjavik",
+      "duration_minutes": 0,
+      "price": {
+        "amount": 648.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:38Z",
+        "estimate_method": "Rental car estimate: $60/day x 6 days, scaled by cost tier; excludes fuel and insurance.",
+        "price_layer": "category_estimate"
+      },
+      "source": {
+        "url": "https://www.google.com/search?q=car%20rental%20Reykjavik",
+        "provider": "estimate"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Estimate only; no rental price source."
+      }
+    }
+  ],
+  "feasibility": {
+    "budget": 9000.0,
+    "estimated_minimum_total": 9075.0,
+    "verdict": "very_tight",
+    "reasoning": "Cheapest realistic combination comes to about 9,075 USD against a budget of 9,000 (101%). Largest cost: food and local transport (3,360). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included. The estimate is slightly over budget but within its margin of error; it may only work with the cheapest flights, lodging and meals, and the planner should say so.",
+    "breakdown": {
+      "flights": 2931.0,
+      "car_rental": 648.0,
+      "lodging": 2136.0,
+      "food_and_local_transport": 3360.0
+    }
+  },
+  "gaps": [],
+  "notes": [
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "KEF (Keflavík International) is the main international airport, about 50 km from Reykjavik. RKV (Reykjavík Domestic) is closer to the city but mainly serves domestic flights and flights to Greenland and the Faroe Islands.",
+    "Iceland is very expensive for visitors. The daily cost covers food and local transport only.",
+    "Dates: 2027-09-08 to 2027-09-14; 6 night(s) of lodging. Flight prices are totals for all 4 traveler(s).",
+    "Hotel prices are per room for up to 2 adults; the feasibility estimate assumes ceil(travelers/2) rooms.",
+    "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
+  ]
+}

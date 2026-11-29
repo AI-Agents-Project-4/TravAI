@@ -91,3 +91,20 @@ def test_offline_replay_needs_no_api_keys(monkeypatch):
     monkeypatch.setenv("TRAVAI_ALLOW_NETWORK", "1")                # gather mode: every key is needed (in the sandbox only Geoapify's is)
     with pytest.raises(RuntimeError, match="missing from .env"):
         core.secret("IGNAV_API_KEY")                              # live runs still fail loudly
+
+
+def _item(provider, price_type):
+    return {"price": {"price_type": price_type}, "source": {"provider": provider}}
+
+
+def test_price_basis_phrase_never_calls_synthetic_or_snapshot_data_live():
+    """Product rules 1 and 2: the feasibility reasoning must describe the prices behind it honestly."""
+    from research.agent import _price_basis_phrase
+    from research.core import set_data_mode
+    set_data_mode("sandbox")
+    synth = _price_basis_phrase({"flights": [_item("synthetic", "estimate")], "lodging": []})
+    assert "SYNTHETIC" in synth and "live" not in synth
+    est = _price_basis_phrase({"flights": [_item("ignav", "estimate")], "lodging": [_item("serpapi", "live_quote")]})
+    assert "estimates" in est and "live" not in est
+    snap = _price_basis_phrase({"flights": [_item("ignav", "live_quote")], "lodging": [_item("serpapi", "live_quote")]})
+    assert "recorded snapshots" in snap and "not live quotes" in snap

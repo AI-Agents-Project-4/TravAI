@@ -1,0 +1,148 @@
+{
+  "note": "SYNTHETIC flights and hotels; other data replayed from cache. Regenerate with scripts/make_sample_outputs.py",
+  "cases": [
+    {
+      "id": "tokyo-5d-5000",
+      "status": "ok",
+      "verdict": "comfortable",
+      "estimated_minimum_total": 1952.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 92,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "cos-daytrip-500",
+      "status": "ok",
+      "verdict": "comfortable",
+      "estimated_minimum_total": 101.54,
+      "flights": 0,
+      "lodging": 0,
+      "activities": 48,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "europe-2w-10000",
+      "status": "ok",
+      "verdict": "tight",
+      "estimated_minimum_total": 8065.67,
+      "flights": 10,
+      "lodging": 36,
+      "activities": 257,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "japan-month-500-impossible",
+      "status": "infeasible",
+      "verdict": "likely_impossible",
+      "estimated_minimum_total": 5843.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 92,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "ukraine-3d-1000-hard",
+      "status": "ok",
+      "verdict": "very_tight",
+      "estimated_minimum_total": 1047.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 89,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "solo-budget-cheap-regional",
+      "status": "ok",
+      "verdict": "comfortable",
+      "estimated_minimum_total": 719.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 75,
+      "gaps": 1,
+      "schema_errors": 0
+    },
+    {
+      "id": "tight-budget-borderline",
+      "status": "ok",
+      "verdict": "very_tight",
+      "estimated_minimum_total": 1603.0,
+      "flights": 3,
+      "lodging": 12,
+      "activities": 83,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "group-of-four",
+      "status": "ok",
+      "verdict": "very_tight",
+      "estimated_minimum_total": 9075.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 43,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "ambiguous-destination",
+      "status": "ok",
+      "verdict": "tight",
+      "estimated_minimum_total": 2192.0,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 86,
+      "gaps": 0,
+      "schema_errors": 0
+    },
+    {
+      "id": "remote-sparse-data",
+      "status": "error",
+      "verdict": "unknown",
+      "estimated_minimum_total": null,
+      "flights": 0,
+      "lodging": 0,
+      "activities": 0,
+      "gaps": 1,
+      "schema_errors": 0
+    },
+    {
+      "id": "invalid-past-date",
+      "status": "error",
+      "verdict": "unknown",
+      "estimated_minimum_total": null,
+      "flights": 0,
+      "lodging": 0,
+      "activities": 0,
+      "gaps": 1,
+      "schema_errors": 0
+    },
+    {
+      "id": "invalid-zero-budget",
+      "status": "error",
+      "verdict": "unknown",
+      "estimated_minimum_total": null,
+      "flights": 0,
+      "lodging": 0,
+      "activities": 0,
+      "gaps": 1,
+      "schema_errors": 0
+    },
+    {
+      "id": "non-usd-budget",
+      "status": "ok",
+      "verdict": "comfortable",
+      "estimated_minimum_total": 2132.03,
+      "flights": 6,
+      "lodging": 12,
+      "activities": 55,
+      "gaps": 0,
+      "schema_errors": 0
+    }
+  ]
+}

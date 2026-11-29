@@ -1,0 +1,3519 @@
+{
+  "request_id": "non-usd-budget",
+  "status": "ok",
+  "generated_at": "2026-11-29T16:23:40Z",
+  "currency": "GBP",
+  "advisories": [],
+  "flights": [
+    {
+      "id": "fl-synthetic-1111",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "IST",
+          "depart_at": "2027-10-05T09:30:00",
+          "arrive_at": "2027-10-05T15:10:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD4564"
+        },
+        {
+          "from": "IST",
+          "to": "JFK",
+          "depart_at": "2027-10-05T16:23:00",
+          "arrive_at": "2027-10-05T12:49:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD1716"
+        },
+        {
+          "from": "JFK",
+          "to": "AMS",
+          "depart_at": "2027-10-09T05:20:00",
+          "arrive_at": "2027-10-09T13:55:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD5077"
+        },
+        {
+          "from": "AMS",
+          "to": "LHR",
+          "depart_at": "2027-10-09T16:07:00",
+          "arrive_at": "2027-10-09T19:38:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD4367"
+        }
+      ],
+      "duration_minutes": 1057,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1379.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1050.69
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-1111e468037a1fc2b5f9acc3",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-ad8a",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "ORD",
+          "depart_at": "2027-10-05T20:00:00",
+          "arrive_at": "2027-10-05T17:16:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB3599"
+        },
+        {
+          "from": "ORD",
+          "to": "JFK",
+          "depart_at": "2027-10-05T18:29:00",
+          "arrive_at": "2027-10-05T23:19:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB5459"
+        },
+        {
+          "from": "JFK",
+          "to": "SEA",
+          "depart_at": "2027-10-09T17:00:00",
+          "arrive_at": "2027-10-09T17:44:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC4248"
+        },
+        {
+          "from": "SEA",
+          "to": "LHR",
+          "depart_at": "2027-10-09T19:14:00",
+          "arrive_at": "2027-10-10T06:36:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC922"
+        }
+      ],
+      "duration_minutes": 1015,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1379.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1050.69
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-ad8a355090265b5fb45833d9",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-8678",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "JFK",
+          "depart_at": "2027-10-05T06:50:00",
+          "arrive_at": "2027-10-05T08:56:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB1122"
+        },
+        {
+          "from": "JFK",
+          "to": "LHR",
+          "depart_at": "2027-10-09T09:40:00",
+          "arrive_at": "2027-10-09T21:46:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD7974"
+        }
+      ],
+      "duration_minutes": 852,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 1429.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1088.78
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-8678b235bc63f69291184f4f",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    },
+    {
+      "id": "fl-synthetic-d93e",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "EWR",
+          "depart_at": "2027-10-05T17:50:00",
+          "arrive_at": "2027-10-05T19:58:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD8782"
+        },
+        {
+          "from": "EWR",
+          "to": "LHR",
+          "depart_at": "2027-10-09T19:10:00",
+          "arrive_at": "2027-10-10T07:18:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC6268"
+        }
+      ],
+      "duration_minutes": 856,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 1329.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1012.59
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-d93e604b1f919a0c6ec42ea4",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    },
+    {
+      "id": "fl-synthetic-b809",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "DOH",
+          "depart_at": "2027-10-05T06:40:00",
+          "arrive_at": "2027-10-05T12:44:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9721"
+        },
+        {
+          "from": "DOH",
+          "to": "EWR",
+          "depart_at": "2027-10-05T14:14:00",
+          "arrive_at": "2027-10-05T10:18:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA100"
+        },
+        {
+          "from": "EWR",
+          "to": "DFW",
+          "depart_at": "2027-10-09T07:10:00",
+          "arrive_at": "2027-10-09T10:26:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA4739"
+        },
+        {
+          "from": "DFW",
+          "to": "LHR",
+          "depart_at": "2027-10-09T12:47:00",
+          "arrive_at": "2027-10-09T21:39:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA8384"
+        }
+      ],
+      "duration_minutes": 1087,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1386.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1056.02
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-b809a21e552d6ee54970644e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-5f40",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "DFW",
+          "depart_at": "2027-10-05T19:10:00",
+          "arrive_at": "2027-10-05T17:15:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC6440"
+        },
+        {
+          "from": "DFW",
+          "to": "EWR",
+          "depart_at": "2027-10-05T19:05:00",
+          "arrive_at": "2027-10-05T23:08:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC3075"
+        },
+        {
+          "from": "EWR",
+          "to": "LAX",
+          "depart_at": "2027-10-09T06:20:00",
+          "arrive_at": "2027-10-09T07:31:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB6856"
+        },
+        {
+          "from": "LAX",
+          "to": "LHR",
+          "depart_at": "2027-10-09T09:53:00",
+          "arrive_at": "2027-10-09T20:50:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB3384"
+        }
+      ],
+      "duration_minutes": 1108,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1424.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1084.97
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-5f4028aaaf56ad317e7f0f8e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    }
+  ],
+  "lodging": [
+    {
+      "id": "ho-synthetic-a078",
+      "name": "Synthetic Hotel 2936",
+      "type": "hotel",
+      "location": {
+        "lat": 40.76569,
+        "lng": -73.96009
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.7,
+      "review_count": 1053,
+      "price": {
+        "amount": 84.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 336.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-a078f77d0169f0a3907e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 7.1
+    },
+    {
+      "id": "ho-synthetic-4614",
+      "name": "Synthetic Hotel 7445",
+      "type": "hotel",
+      "location": {
+        "lat": 40.72988,
+        "lng": -74.01322
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.0,
+      "review_count": 1446,
+      "price": {
+        "amount": 477.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1908.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-4614919bfc85c48d0e9c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.1
+    },
+    {
+      "id": "ho-synthetic-3584",
+      "name": "Synthetic Hotel 8102",
+      "type": "hotel",
+      "location": {
+        "lat": 40.74669,
+        "lng": -74.01031
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 3.7,
+      "review_count": 2092,
+      "price": {
+        "amount": 180.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 720.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-3584e3c053f33b993f25",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.8
+    },
+    {
+      "id": "ho-synthetic-9c88",
+      "name": "Synthetic Hotel 0516",
+      "type": "hotel",
+      "location": {
+        "lat": 40.78269,
+        "lng": -73.96056
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 3.8,
+      "review_count": 2472,
+      "price": {
+        "amount": 135.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 540.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-9c8876ef9c1e352972df",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 8.7
+    },
+    {
+      "id": "ho-synthetic-0c81",
+      "name": "Synthetic Hotel 8825",
+      "type": "hotel",
+      "location": {
+        "lat": 40.72184,
+        "lng": -73.99449
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.0,
+      "review_count": 1456,
+      "price": {
+        "amount": 97.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 388.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-0c81a09a5b8ebda8412c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "ho-synthetic-c909",
+      "name": "Synthetic Hotel 0212",
+      "type": "hotel",
+      "location": {
+        "lat": 40.74275,
+        "lng": -74.02016
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.1,
+      "review_count": 445,
+      "price": {
+        "amount": 284.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1136.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-c909790f70a94ba73078",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.6
+    },
+    {
+      "id": "ho-synthetic-b5aa",
+      "name": "Synthetic Hotel 3114",
+      "type": "hotel",
+      "location": {
+        "lat": 40.79387,
+        "lng": -73.98977
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.4,
+      "review_count": 980,
+      "price": {
+        "amount": 146.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 584.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-b5aadd7373d33d4b02f3",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 9.2
+    },
+    {
+      "id": "ho-synthetic-ce4c",
+      "name": "Synthetic Hotel 1098",
+      "type": "hotel",
+      "location": {
+        "lat": 40.70945,
+        "lng": -73.97372
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 3.7,
+      "review_count": 998,
+      "price": {
+        "amount": 191.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 764.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-ce4c3354b61ac076f791",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.8
+    },
+    {
+      "id": "ho-synthetic-860c",
+      "name": "Synthetic Hotel 5654",
+      "type": "hotel",
+      "location": {
+        "lat": 40.73441,
+        "lng": -73.98237
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 3.9,
+      "review_count": 709,
+      "price": {
+        "amount": 80.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 320.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-860caafa5ebf0ef83159",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.2
+    },
+    {
+      "id": "ho-synthetic-13e6",
+      "name": "Synthetic Hotel 4531",
+      "type": "hotel",
+      "location": {
+        "lat": 40.77417,
+        "lng": -73.99061
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.0,
+      "review_count": 715,
+      "price": {
+        "amount": 441.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1764.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-13e621004cc97b745435",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 7.0
+    },
+    {
+      "id": "ho-synthetic-d4dc",
+      "name": "Synthetic Hotel 5877",
+      "type": "apartment",
+      "location": {
+        "lat": 40.77617,
+        "lng": -73.99311
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 4.2,
+      "review_count": 724,
+      "price": {
+        "amount": 65.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 260.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-d4dce94344d833d1f9d0",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 7.2
+    },
+    {
+      "id": "ho-synthetic-62b4",
+      "name": "Synthetic Hotel 1141",
+      "type": "hotel",
+      "location": {
+        "lat": 40.73651,
+        "lng": -73.99247
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-09",
+      "rating": 3.6,
+      "review_count": 4170,
+      "price": {
+        "amount": 165.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 660.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-62b4c93113839687c93e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.9
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-51945ee51a30",
+      "name": "5 in 1",
+      "name_source": "original",
+      "category": "culture",
+      "description": "A large public sculpture by Tony Rosenthal near Foley Square in Lower Manhattan, made of five interlocking discs.",
+      "location": {
+        "lat": 40.7127003,
+        "lng": -74.0029361
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://tonyrosenthal.com/5IN1.htm",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-514af3193830",
+      "name": "Foley Square",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "A public square in Lower Manhattan's civic center, surrounded by courthouses and government buildings.",
+      "location": {
+        "lat": 40.714438,
+        "lng": -74.0030793
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/relation/6802582",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "01:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-5148da328573",
+      "name": "Marine and Maritime Art",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A public artwork with a maritime theme in Lower Manhattan.",
+      "location": {
+        "lat": 40.7163748,
+        "lng": -74.0070508
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4972026327",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-5136fae29ca2",
+      "name": "Barthman's Sidewalk Clock",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "A historic cast-iron sidewalk street clock in Manhattan.",
+      "location": {
+        "lat": 40.7098195,
+        "lng": -74.0099251
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4822806224",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-510cc391512f",
+      "name": "Triumph of the Human Spirit",
+      "name_source": "original",
+      "category": "culture",
+      "description": "A bronze sculpture in Lower Manhattan commemorating the African Burial Ground.",
+      "location": {
+        "lat": 40.7144385,
+        "lng": -74.0028881
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/1329113669",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51b189cc5c60",
+      "name": "Benjamin Franklin Statue",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "A statue honoring Benjamin Franklin in Lower Manhattan.",
+      "location": {
+        "lat": 40.7118337,
+        "lng": -74.0058815
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/about/history/historical-signs/listings?id=11957",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Benjamin Franklin",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-513cbb213251",
+      "name": "Manhattan Sentinels",
+      "name_source": "original",
+      "category": "culture",
+      "description": "A sculpture installation in Lower Manhattan's civic center area.",
+      "location": {
+        "lat": 40.7153431,
+        "lng": -74.0049558
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://beverlypepper.net/site-specific/nyc",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-512ad2b30f68",
+      "name": "Nathan Hale Statue",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "A statue of Revolutionary War figure Nathan Hale in City Hall Park.",
+      "location": {
+        "lat": 40.7123393,
+        "lng": -74.0063514
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/9368527039",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Nathan Hale",
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-5128ee1dda6c",
+      "name": "The Bridewell",
+      "name_source": "original",
+      "category": "history",
+      "description": "A historic marker site in Lower Manhattan referring to a former colonial-era prison.",
+      "location": {
+        "lat": 40.7132862,
+        "lng": -74.0066438
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/7208979011",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-51c37cc38e50",
+      "name": "Horace Greeley Statue",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "A statue of newspaper editor Horace Greeley in Lower Manhattan.",
+      "location": {
+        "lat": 40.712962,
+        "lng": -74.0049168
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/575213949",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Horace Greeley",
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-5101e4d2edcf",
+      "name": "9/11 Memorial & Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Memorial and museum at the World Trade Center site honoring victims of the 2001 and 1993 attacks.",
+      "location": {
+        "lat": 40.7114527,
+        "lng": -74.0126703
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 28.8,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 21.94
+      },
+      "duration_minutes": 150,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.911memorial.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "20:00"
+        }
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-518a301fdaf1",
+      "name": "Museum of Chinese in America",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in Chinatown dedicated to the history and experiences of Chinese Americans.",
+      "location": {
+        "lat": 40.7194406,
+        "lng": -73.9990778
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 11.43
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.mocanyc.org",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "General adult admission $15 per the MOCA official visit page. Seniors, students and visitors with disabilities pay $10. Search snippets showed $10 for adults on this page, but the page fetch stated $15. This is a mild conflict."
+      },
+      "price_source": {
+        "url": "https://www.mocanyc.org/visit/plan-your-visit",
+        "provider": "web_search"
+      },
+      "hours": {
+        "tue": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      },
+      "distance_to_center_km": 1.0
+    },
+    {
+      "id": "act-518da968dd94",
+      "name": "Museum at Eldridge Street",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in the historic Eldridge Street Synagogue on the Lower East Side.",
+      "location": {
+        "lat": 40.7147291,
+        "lng": -73.993461
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 11.43
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.eldridgestreet.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Adult admission $15 per the official site. Pay-what-you-wish on Mondays and Fridays."
+      },
+      "price_source": {
+        "url": "https://www.eldridgestreet.org/visit",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 1.1
+    },
+    {
+      "id": "act-51c2da183be1",
+      "name": "National Museum of the American Indian",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A Smithsonian museum in the Alexander Hamilton U.S. Custom House at Bowling Green.",
+      "location": {
+        "lat": 40.704027,
+        "lng": -74.013747
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 0,
+        "currency": "GBP",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "osm_fee"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://americanindian.si.edu/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "OSM fee=no"
+      },
+      "price_source": {
+        "url": "https://www.openstreetmap.org/node/368061337",
+        "provider": "osm"
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "act-51dc45a49330",
+      "name": "Museum of Jewish Heritage",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum in Battery Park City focused on Jewish life and the Holocaust.",
+      "location": {
+        "lat": 40.7060019,
+        "lng": -74.0185742
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://mjhnyc.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "General adult admission $18 per the official visitor information page, seen via search result. The page fetch was blocked (403). Free Thursdays 4-8pm."
+      },
+      "price_source": {
+        "url": "https://mjhnyc.org/visitor-information/",
+        "provider": "web_search"
+      },
+      "hours": {
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 1.3
+    },
+    {
+      "id": "act-516fc257af71",
+      "name": "New York City Fire Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A museum of firefighting history housed in a former fire station in Hudson Square.",
+      "location": {
+        "lat": 40.7256009,
+        "lng": -74.0069298
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 11.43
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycfiremuseum.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The museum's official visitor information page lists general adult admission at $15.00. Open Wed–Sun 10am–5pm. Third-party sites show older prices of $8–$10."
+      },
+      "price_source": {
+        "url": "https://www.nycfiremuseum.org/visitor-information",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "act-51e24a87985c",
+      "name": "Tenement Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A Lower East Side museum preserving tenement apartments and telling immigrant stories through guided tours.",
+      "location": {
+        "lat": 40.7187837,
+        "lng": -73.9900266
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 30,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 22.86
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.tenement.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The NPS fees page lists adult tickets at $30.00 for both the apartment tour and the walking tour. Online and phone orders may add a service fee. The Tenement Museum's own site returned a 403, so I used the NPS page."
+      },
+      "name_local": "Lower East Side Tenement Museum",
+      "price_source": {
+        "url": "https://www.nps.gov/loea/planyourvisit/fees.htm",
+        "provider": "web_search"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "17:30"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:30"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:30"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:30"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:30"
+        }
+      },
+      "distance_to_center_km": 1.6
+    },
+    {
+      "id": "act-5106c94cb38a",
+      "name": "New Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "A contemporary art museum on the Bowery.",
+      "location": {
+        "lat": 40.7223463,
+        "lng": -73.9928406
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 28,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 21.33
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.newmuseum.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "A search snippet of the official Visit page showed adults at $28, seniors $24 and students $19. Direct fetches of the New Museum pages returned nothing, so I could not confirm this on the page itself. An older January 2025 press release listed adults at $25. Thursday 7–9pm is pay-what-you-wish."
+      },
+      "price_source": {
+        "url": "https://www.newmuseum.org/visit/",
+        "provider": "web_search"
+      },
+      "hours": {
+        "tue": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      },
+      "distance_to_center_km": 1.6
+    },
+    {
+      "id": "act-51d67716d39c",
+      "name": "St. Peter's Church",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A Catholic church in Lower Manhattan.",
+      "location": {
+        "lat": 40.7123496,
+        "lng": -74.009588
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://spcolr.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Saint Peter Catholic Church",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51efd111b996",
+      "name": "St. Paul's Chapel",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "A historic Episcopal chapel on Broadway dating to the 18th century.",
+      "location": {
+        "lat": 40.711318,
+        "lng": -74.0092102
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.trinitywallstreet.org/congregation/spc/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Saint Paul's Chapel",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-512d97b58385",
+      "name": "John Street Methodist Church",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "A Methodist church in the Financial District with roots in the 18th century.",
+      "location": {
+        "lat": 40.7090883,
+        "lng": -74.0081499
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.johnstreetchurch.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-5157af1bacf0",
+      "name": "Church of the Transfiguration",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A Catholic church in Chinatown that serves the local community.",
+      "location": {
+        "lat": 40.7146181,
+        "lng": -73.9990671
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.transfigurationnyc.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "act-51fafd06c58e",
+      "name": "Our Lady of Victory Church",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A Catholic church in the Financial District.",
+      "location": {
+        "lat": 40.7070006,
+        "lng": -74.0087236
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://spcolr.org/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Our Lady of Victory Catholic Church",
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "act-5121843e65da",
+      "name": "Mariners' Temple",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "A Baptist church building on the Lower East Side.",
+      "location": {
+        "lat": 40.7129669,
+        "lng": -73.9977045
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 21.6,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 16.46
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "www.marinerstemple.org",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Mariners Temple",
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-514df3904364",
+      "name": "City Hall Park",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A public park surrounding New York City Hall in Lower Manhattan.",
+      "location": {
+        "lat": 40.7128679,
+        "lng": -74.0058698
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/parks/city-hall-park",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-5148ab9578b8",
+      "name": "Zuccotti Park",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "A small public plaza in the Financial District, known as a site of the 2011 Occupy Wall Street protests.",
+      "location": {
+        "lat": 40.7092289,
+        "lng": -74.0112568
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/25026338",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-51ebb041502b",
+      "name": "Thomas Paine Park",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "A small park at Foley Square in Lower Manhattan.",
+      "location": {
+        "lat": 40.7147544,
+        "lng": -74.0027587
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/parks/thomas-paine-park",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "01:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51ff98b5131e",
+      "name": "Collect Pond Park",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "A small park in Lower Manhattan near the civic center, named for a historic pond.",
+      "location": {
+        "lat": 40.7163123,
+        "lng": -74.0018517
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/parks/collect-pond-park/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "01:00"
+        }
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-51d669878599",
+      "name": "Duane Park",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "A small triangular park in Tribeca.",
+      "location": {
+        "lat": 40.7171291,
+        "lng": -74.0093083
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/parks/duane-park",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "01:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "01:00"
+        }
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-510901a39852",
+      "name": "DeLury Square",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "A small public park in Lower Manhattan.",
+      "location": {
+        "lat": 40.7091044,
+        "lng": -74.0050528
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.nycgovparks.org/parks/delury-square-park",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-51e594ba5433",
+      "name": "Central Park Zoo",
+      "name_source": "osm_name_en",
+      "category": "entertainment",
+      "description": "A small zoo in Central Park in Manhattan featuring animal exhibits.",
+      "location": {
+        "lat": 40.7676005,
+        "lng": -73.9718455
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 22.95,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.76192,
+        "amount_normalized": 17.49
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "https://centralparkzoo.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The official tickets page lists adult (13+) general admission at $22.95. It includes the main zoo, the Tisch Children's Zoo and one 4-D Theater visit. A search result mentioned a cheaper limited ticket at $13.95, but I couldn't confirm it on the official page, so I did not use it."
+      },
+      "price_source": {
+        "url": "https://centralparkzoo.com/tickets",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 6.8
+    },
+    {
+      "id": "act-5192fd987b6d",
+      "name": "Bed-Stuy Aquarium",
+      "name_source": "original",
+      "category": "entertainment",
+      "description": "An aquarium listed in the Bedford-Stuyvesant area of Brooklyn.",
+      "location": {
+        "lat": 40.6832704,
+        "lng": -73.9441823
+      },
+      "area": "Brooklyn",
+      "price": {
+        "amount": 63.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 48.0
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.bedstuyaquarium.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "tue": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "wed": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "thu": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "fri": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "sat": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "sun": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "distance_to_center_km": 6.2
+    },
+    {
+      "id": "act-51ec71d7a8c2",
+      "name": "Prospect Park Zoo",
+      "name_source": "original",
+      "category": "entertainment",
+      "description": "A small zoo located in Prospect Park in Brooklyn.",
+      "location": {
+        "lat": 40.6652981,
+        "lng": -73.9650225
+      },
+      "area": "Brooklyn",
+      "price": {
+        "amount": 63.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 48.0
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://prospectparkzoo.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:30"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:30"
+        }
+      },
+      "distance_to_center_km": 6.4
+    },
+    {
+      "id": "act-51ca1c2675dd",
+      "name": "Substance Skatepark",
+      "name_source": "original",
+      "category": "entertainment",
+      "description": "A skatepark venue for skateboarding.",
+      "location": {
+        "lat": 40.7091662,
+        "lng": -73.9353917
+      },
+      "area": "Brooklyn",
+      "price": {
+        "amount": 63.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 48.0
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://substanceskatepark.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "mon": {
+          "open": "16:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "16:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "16:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "16:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "16:00",
+          "close": "20:00"
+        }
+      },
+      "distance_to_center_km": 6.0
+    },
+    {
+      "id": "act-5169c6a2e96c",
+      "name": "Tavern On Reade",
+      "name_source": "original",
+      "category": "food",
+      "description": "A tavern-style restaurant on Reade Street in Manhattan.",
+      "location": {
+        "lat": 40.7148666,
+        "lng": -74.0066475
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.tavernonreade.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "02:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51bb794f8a7b",
+      "name": "Chambers",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant in New York City.",
+      "location": {
+        "lat": 40.7146185,
+        "lng": -74.0075403
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://chambers.nyc",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "tue": {
+          "open": "17:30",
+          "close": "23:30"
+        },
+        "wed": {
+          "open": "17:30",
+          "close": "23:30"
+        },
+        "thu": {
+          "open": "17:30",
+          "close": "23:30"
+        },
+        "fri": {
+          "open": "17:30",
+          "close": "00:00"
+        },
+        "sat": {
+          "open": "17:30",
+          "close": "00:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51c67df5027d",
+      "name": "Da Claudio",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant in New York City.",
+      "location": {
+        "lat": 40.7108219,
+        "lng": -74.0076301
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.daclaudionyc.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:30",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "17:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "17:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-515fd9603c5e",
+      "name": "Rosella's Pizza",
+      "name_source": "llm_translation",
+      "category": "food",
+      "description": "A pizza restaurant in New York City.",
+      "location": {
+        "lat": 40.71016,
+        "lng": -74.0057517
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.rosellaspizzany.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Rosella’s Pizza",
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:30"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:30"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51db8d999f76",
+      "name": "1803",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant named 1803 in New York City.",
+      "location": {
+        "lat": 40.7154295,
+        "lng": -74.0072402
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://1803nyc.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:30",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "00:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-516bf0be2a97",
+      "name": "Benares",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant in New York City.",
+      "location": {
+        "lat": 40.7141066,
+        "lng": -74.0092265
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.benaresnyc.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51c7f6b5896e",
+      "name": "Temple Room",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant in New York City.",
+      "location": {
+        "lat": 40.7113229,
+        "lng": -74.0067467
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/11157811380",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51d462f0306d",
+      "name": "Le Gratin",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant in New York City.",
+      "location": {
+        "lat": 40.7112644,
+        "lng": -74.0066645
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 50.4,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 38.4
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4849652021",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51eec220fa7f",
+      "name": "Zizi's Wine Bar",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A wine bar in New York City.",
+      "location": {
+        "lat": 40.709189,
+        "lng": -74.0078111
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.ziziwinebarnyc.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "15:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "15:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-513f50132285",
+      "name": "Dark Horse",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A bar in New York City.",
+      "location": {
+        "lat": 40.713588,
+        "lng": -74.0081258
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.darkhorseny.com",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51679b1bd393",
+      "name": "Boss Tweeds",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A pub in New York City.",
+      "location": {
+        "lat": 40.7141063,
+        "lng": -74.0090225
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://bosstweeds.nyc/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51f3d203d575",
+      "name": "Bon Courage",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A bar in New York City.",
+      "location": {
+        "lat": 40.7154148,
+        "lng": -74.0071919
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://1803nyc.com/new-york-tribeca-1803-nyc-bon-courage",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-5167e9affc9e",
+      "name": "Monk McGinn's",
+      "name_source": "llm_translation",
+      "category": "nightlife",
+      "description": "A pub in New York City.",
+      "location": {
+        "lat": 40.7143268,
+        "lng": -74.0097038
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://monkmcginnsnyc.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Monk McGinns",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-5132607fc891",
+      "name": "Mudville 9",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A pub in New York City.",
+      "location": {
+        "lat": 40.7152236,
+        "lng": -74.0088979
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 54.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 41.14
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.mudville9.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51520fd1e80e",
+      "name": "Canal Street Market",
+      "name_source": "original",
+      "category": "shopping",
+      "description": "An indoor market on Canal Street in Manhattan with food and retail vendors.",
+      "location": {
+        "lat": 40.7190468,
+        "lng": -74.00091
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://canalstreet.market/retail/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "fri": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "19:00"
+        }
+      },
+      "distance_to_center_km": 0.9
+    },
+    {
+      "id": "act-51a5e73b3e3c",
+      "name": "Essex Market",
+      "name_source": "original",
+      "category": "shopping",
+      "description": "A public market on the Lower East Side of Manhattan with food and grocery vendors.",
+      "location": {
+        "lat": 40.7179242,
+        "lng": -73.9880515
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.essexmarket.nyc/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "18:00"
+        }
+      },
+      "distance_to_center_km": 1.7
+    },
+    {
+      "id": "act-51057cc8a53b",
+      "name": "Ludlow Flea Market",
+      "name_source": "original",
+      "category": "shopping",
+      "description": "A flea market in New York City.",
+      "location": {
+        "lat": 40.7210615,
+        "lng": -73.9880156
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.ludlowflea.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "fri": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "19:00"
+        }
+      },
+      "distance_to_center_km": 1.8
+    },
+    {
+      "id": "act-51e9407b9a38",
+      "name": "Fulton Stall Market",
+      "name_source": "original",
+      "category": "shopping",
+      "description": "A market in the Fulton Street area of New York City.",
+      "location": {
+        "lat": 40.7061847,
+        "lng": -74.0034548
+      },
+      "area": "Manhattan",
+      "price": {
+        "amount": 18.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 13.71
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://fultonstallmarket.org",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-dta970df51eb",
+      "name": "Hudson Valley: Dia Beacon",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Take the Metro-North Hudson Line from Grand Central to Beacon (about 90 minutes each way) to visit the huge contemporary art museum, then walk Beacon's Main Street and riverfront.",
+      "location": {
+        "lat": 41.5001712,
+        "lng": -73.9826016
+      },
+      "area": "New York City",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 96.0
+      },
+      "duration_minutes": 240,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Hudson%20Valley%3A%20Dia%20Beacon%20New%20York%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 200,
+      "distance_to_center_km": 87.6
+    },
+    {
+      "id": "act-dt1d3ae9a74d",
+      "name": "Philadelphia Historic District",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Ride Amtrak or NJ Transit and SEPTA from Penn Station to see Independence Hall, the Liberty Bell, Reading Terminal Market and cheesesteaks.",
+      "location": {
+        "lat": 39.9488873,
+        "lng": -75.150026
+      },
+      "area": "New York City",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 96.0
+      },
+      "duration_minutes": 360,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Philadelphia%20Historic%20District%20New%20York%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 340,
+      "distance_to_center_km": 129.0
+    },
+    {
+      "id": "act-dtcf4ceb751f",
+      "name": "Storm King Art Center",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Organized day tours and Metro-North plus shuttle options reach this 500-acre outdoor sculpture park in the Hudson Highlands, where monumental works sit among open meadows.",
+      "location": {
+        "lat": 41.4299138,
+        "lng": -74.0641049
+      },
+      "area": "New York City",
+      "price": {
+        "amount": 126.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 96.0
+      },
+      "duration_minutes": 300,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Storm%20King%20Art%20Center%20New%20York%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 280,
+      "distance_to_center_km": 79.9
+    }
+  ],
+  "ground_transport": [
+    {
+      "id": "gt-apt-JFK",
+      "mode": "taxi",
+      "from": "JFK airport",
+      "to": "New York City",
+      "from_geo": {
+        "lat": 40.6407036,
+        "lng": -73.7821366
+      },
+      "to_geo": {
+        "lat": 40.7127281,
+        "lng": -74.0060152
+      },
+      "distance_km": 33.0,
+      "duration_minutes": 30,
+      "price": {
+        "amount": 114.12,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-29T16:23:40Z",
+        "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
+        "price_layer": "category_estimate",
+        "fx_rate": 0.76192,
+        "amount_normalized": 86.95
+      },
+      "source": {
+        "url": "https://www.rome2rio.com/map/JFK%20airport/New%20York%20City",
+        "provider": "geoapify_routing"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Road route from Geoapify (may be inaccurate where map data is uncertain, and border waits are not included); fare is an estimate."
+      }
+    }
+  ],
+  "feasibility": {
+    "budget": 3500.0,
+    "estimated_minimum_total": 2132.03,
+    "verdict": "comfortable",
+    "reasoning": "Cheapest realistic combination comes to about 2,132 GBP against a budget of 3,500 (61%). Largest cost: flights (1,013). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
+    "breakdown": {
+      "flights": 1012.59,
+      "lodging": 388.0,
+      "food_and_local_transport": 731.44
+    }
+  },
+  "gaps": [],
+  "notes": [
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "LGA is a third NYC airport but is mainly domestic, so JFK and EWR are listed as the main international options from London.",
+    "Daily cost covers food and local transport for a mid-range traveller and is set on the high side. Accommodation is not included.",
+    "Assumption for 'New York, USA': Interpreted 'New York' as New York City, New York, rather than New York State.",
+    "Dates: 2027-10-05 to 2027-10-09; 4 night(s) of lodging. Flight prices are totals for all 2 traveler(s).",
+    "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
+  ]
+}

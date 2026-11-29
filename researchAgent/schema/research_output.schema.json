@@ -81,6 +81,45 @@
           "retrieved_at": {
             "type": "string",
             "format": "date-time"
+          },
+          "regions": {
+            "type": "array",
+            "description": "Areas inside the country that the advisory text singles out, copied from the advisory (parsed by research/advisory_regions.py). Empty when it names none. Names are free text, not geocoded.",
+            "items": {
+              "type": "object",
+              "required": [
+                "level",
+                "area",
+                "reason",
+                "mentions_destination"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "level": {
+                  "enum": [
+                    "caution",
+                    "reconsider",
+                    "do_not_travel"
+                  ],
+                  "description": "Level the advisory gives this area. May be stricter than the country level."
+                },
+                "area": {
+                  "type": "string",
+                  "description": "The area as written in the advisory, e.g. 'the Nairobi neighborhoods of Eastleigh and Kibera'."
+                },
+                "reason": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The 'due to ...' clause, or null."
+                },
+                "mentions_destination": {
+                  "type": "boolean",
+                  "description": "True when the area text names one of the trip's cities. It may cover only part of the city: show `area`, never only the flag."
+                }
+              }
+            }
           }
         }
       }
@@ -553,6 +592,11 @@
         },
         "confidence": {
           "$ref": "#/$defs/confidence"
+        },
+        "distance_to_center_km": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Straight-line distance in km from this place to the centre of its stop, rounded up to 0.1. NOT a travel distance: roads are longer (about 1.2 to 2 times, more for short hops). Use it to group places by area. For real distances call research.distances.distance_matrix."
         }
       }
     },
@@ -665,6 +709,11 @@
         "price_source": {
           "$ref": "#/$defs/source",
           "description": "Where the price came from (Wikivoyage page, official site, OSM). Omit for category estimates."
+        },
+        "distance_to_center_km": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Straight-line distance in km from this place to the centre of its stop, rounded up to 0.1. NOT a travel distance: roads are longer (about 1.2 to 2 times, more for short hops). Use it to group places by area. For real distances call research.distances.distance_matrix."
         }
       }
     },
