@@ -6,10 +6,10 @@ import { api } from "@/lib/api";
 import { useTripProgress } from "@/lib/api/use-trip-progress";
 import { categoryLabel, formatMoney, sortBreakdown } from "@/lib/format";
 import { indexOptions } from "@/lib/plan";
-import type { Money, Option, Plan, PlansResponse, TripProgress } from "@/lib/types";
+import type { Money, Option, Plan, PlansResponse, TripProgress, Warning } from "@/lib/types";
 import { Price } from "./Price";
 import { card, primaryButton, secondaryButton } from "./styles";
-import { uniqueWarnings, WarningList } from "./WarningList";
+import { splitPlanWarnings, WarningList } from "./WarningList";
 
 export function ProgressSteps({
   progress,
@@ -123,7 +123,16 @@ export function Infeasible({
   );
 }
 
-function PlanCard({ plan, options }: { plan: Plan; options: ReadonlyMap<string, Option> }) {
+function PlanCard({
+  plan,
+  options,
+  warnings,
+}: {
+  plan: Plan;
+  options: ReadonlyMap<string, Option>;
+  /** This plan's own warnings; the ones all plans share are shown above the cards. */
+  warnings: Warning[];
+}) {
   const flight = plan.flight_option_id ? options.get(plan.flight_option_id) : undefined;
   const hotel = plan.hotel_option_id ? options.get(plan.hotel_option_id) : undefined;
   const over = plan.total.amount > plan.budget.amount;
@@ -170,6 +179,7 @@ function PlanCard({ plan, options }: { plan: Plan; options: ReadonlyMap<string, 
         {plan.days.length} day{plan.days.length === 1 ? "" : "s"}, {itemCount} planned stop{itemCount === 1 ? "" : "s"}
       </p>
 
+      <WarningList warnings={warnings} compact />
       <Link
         href={`/plans/${encodeURIComponent(plan.id)}`}
         aria-label={`View and edit ${plan.title}`}
@@ -183,7 +193,8 @@ function PlanCard({ plan, options }: { plan: Plan; options: ReadonlyMap<string, 
 
 export function PlanComparison({ plans, options }: { plans: Plan[]; options: Option[] }) {
   const index = indexOptions(options);
-  const warnings = uniqueWarnings(plans.flatMap((p) => p.warnings).filter((w) => w.kind !== "over_budget"));
+  // Each card already says how far over or under budget it is.
+  const { shared, byPlan } = splitPlanWarnings(plans, (w) => w.kind === "over_budget");
   return (
     <section className="flex flex-col gap-6" aria-labelledby="plans-heading">
       <div className="flex flex-col gap-1">
@@ -192,14 +203,20 @@ export function PlanComparison({ plans, options }: { plans: Plan[]; options: Opt
         </h1>
         <p className="text-zinc-600 dark:text-zinc-400">Pick one to see the day-by-day plan and make it yours.</p>
       </div>
-      <WarningList warnings={warnings} />
+      <WarningList warnings={shared} />
       <div className="grid gap-4 md:grid-cols-3">
         {plans.map((plan) => (
-          <PlanCard key={plan.id} plan={plan} options={index} />
+          <PlanCard key={plan.id} plan={plan} options={index} warnings={byPlan.get(plan.id) ?? []} />
         ))}
       </div>
     </section>
   );
+}
+
+/** Why a failed trip failed. The backend puts the reason in the last step. */
+export function failureReason(progress: TripProgress | null): string | null {
+  if (progress?.status !== "failed") return null;
+  return progress.steps.at(-1)?.message.trim() || "Research failed for this trip.";
 }
 
 export function TripView({ tripId }: { tripId: string }) {
@@ -220,7 +237,7 @@ export function TripView({ tripId }: { tripId: string }) {
     };
   }, [done, tripId]);
 
-  const failure = plansError ?? (progress?.status === "failed" ? "Research failed for this trip." : null);
+  const failure = plansError ?? failureReason(progress);
   if (failure || (error && !progress)) {
     return (
       <section className={`${card} flex flex-col gap-3`} role="alert">
