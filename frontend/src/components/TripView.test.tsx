@@ -2,7 +2,7 @@ import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, test, vi } from "vitest";
 import type { Option, Plan } from "@/lib/types";
 import { Price } from "./Price";
-import { Infeasible, PlanComparison, ProgressSteps, TimedOut } from "./TripView";
+import { failureReason, Infeasible, PlanComparison, ProgressSteps, TimedOut } from "./TripView";
 
 const usd = (amount: number) => ({ amount, currency: "USD" });
 const flight: Option = {
@@ -73,6 +73,27 @@ describe("PlanComparison", () => {
     expect(within(a).queryByText("Advisory in effect.")).toBeNull();
     // Cards already show over/under budget.
     expect(screen.queryByText("Your locked items go over.")).toBeNull();
+  });
+});
+
+describe("failureReason", () => {
+  const at = "2026-11-29T00:00:00Z";
+
+  test("a failed trip shows the reason from its last step", () => {
+    const steps = [
+      { message: "Looking for flights", at },
+      { message: "No flights found from DEN.", at },
+    ];
+    expect(failureReason({ status: "failed", steps })).toBe("No flights found from DEN.");
+  });
+
+  test("a failed trip with no steps gets a generic message", () => {
+    expect(failureReason({ status: "failed", steps: [] })).toBe("Research failed for this trip.");
+  });
+
+  test("a trip that hasn't failed has no failure", () => {
+    expect(failureReason({ status: "researching", steps: [{ message: "Found 4 flights", at }] })).toBeNull();
+    expect(failureReason(null)).toBeNull();
   });
 });
 

@@ -213,6 +213,12 @@ export function PlanComparison({ plans, options }: { plans: Plan[]; options: Opt
   );
 }
 
+/** Why a failed trip failed. The backend puts the reason in the last step. */
+export function failureReason(progress: TripProgress | null): string | null {
+  if (progress?.status !== "failed") return null;
+  return progress.steps.at(-1)?.message.trim() || "Research failed for this trip.";
+}
+
 export function TripView({ tripId }: { tripId: string }) {
   const { progress, error, stalled, timedOut, retry } = useTripProgress(tripId);
   const [result, setResult] = useState<PlansResponse | null>(null);
@@ -231,7 +237,7 @@ export function TripView({ tripId }: { tripId: string }) {
     };
   }, [done, tripId]);
 
-  const failure = plansError ?? (progress?.status === "failed" ? "Research failed for this trip." : null);
+  const failure = plansError ?? failureReason(progress);
   if (failure || (error && !progress)) {
     return (
       <section className={`${card} flex flex-col gap-3`} role="alert">
