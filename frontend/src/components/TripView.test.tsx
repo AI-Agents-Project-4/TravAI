@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, test, vi } from "vitest";
 import type { Option, Plan } from "@/lib/types";
 import { Price } from "./Price";
@@ -42,6 +42,37 @@ describe("PlanComparison", () => {
     expect(screen.getByText("$100 over your $5,000 budget")).toBeDefined();
     expect(screen.getByRole("link", { name: /view and edit temples and history/i }).getAttribute("href")).toBe("/plans/a");
     expect(screen.getAllByText("Advisory in effect.")).toHaveLength(1);
+  });
+
+  test("warnings that differ by plan go on that plan's card, not repeated at the top", () => {
+    const withEstimate = (p: Plan, count: number): Plan => ({
+      ...p,
+      warnings: [
+        ...p.warnings,
+        { kind: "estimate", message: `${count} prices are estimates, rounded up.` },
+        { kind: "over_budget", message: "Your locked items go over." },
+      ],
+    });
+    render(
+      <PlanComparison
+        plans={[
+          withEstimate(plan("a", "Temples and history", 4200), 3),
+          withEstimate(plan("b", "Food and nightlife", 4500), 5),
+          plan("c", "Day trips", 4800),
+        ]}
+        options={[flight]}
+      />,
+    );
+    const [a, b, c] = screen.getAllByRole("article");
+    expect(within(a).getByText("3 prices are estimates, rounded up.")).toBeDefined();
+    expect(within(b).getByText("5 prices are estimates, rounded up.")).toBeDefined();
+    expect(within(c).queryByText(/prices are estimates/)).toBeNull();
+    expect(screen.getAllByText(/prices are estimates/)).toHaveLength(2);
+    // Shared by all three: once, above the cards.
+    expect(screen.getAllByText("Advisory in effect.")).toHaveLength(1);
+    expect(within(a).queryByText("Advisory in effect.")).toBeNull();
+    // Cards already show over/under budget.
+    expect(screen.queryByText("Your locked items go over.")).toBeNull();
   });
 });
 
