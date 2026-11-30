@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, Response, status
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.agents.planner.llm import LLM
@@ -12,6 +12,7 @@ from app.integration import research_agent
 from app.jobs import JobRunner, get_job_runner
 from app.models import Option, Plan, Trip
 from app.pipeline import get_llm, run_trip
+from app.ratelimit import limit_new_trips, too_many
 from app.routes.views import option_out, plan_out
 from app.schemas import (
     FeasiblePlans,
@@ -26,6 +27,9 @@ from app.schemas import (
 
 router = APIRouter(prefix="/trips", tags=["trips"])
 
+# Trips whose research or planning is running (they cost money until they finish).
+ACTIVE_STATUSES = ("researching", "planning")
+
 DbSession = Annotated[Session, Depends(get_db)]
 Factory = Annotated[SessionFactory, Depends(get_session_factory)]
 Jobs = Annotated[JobRunner, Depends(get_job_runner)]
@@ -39,7 +43,22 @@ def _get_trip(db: Session, trip_id: uuid.UUID) -> Trip:
     return trip
 
 
-@router.post("", status_code=status.HTTP_201_CREATED)
+BUSY = "TravAI is planning as many trips as it can right now. Please try again in a few minutes."
+
+
+def _check_capacity(db: Session) -> None:
+    """Refuse to start research when too many trips are already running (T6)."""
+    limit = get_settings().max_active_trips
+    if limit <= 0:
+        return
+    active = db.scalar(
+        select(func.count()).select_from(Trip).where(Trip.status.in_(ACTIVE_STATUSES))
+    )
+    if (active or 0) >= limit:
+        raise too_many(BUSY, 120)
+
+
+@router.post("", status_code=status.HTTP_201_CREATED, dependencies=[Depends(limit_new_trips)])
 def create_trip(
     body: TripCreate, db: DbSession, factory: Factory, jobs: Jobs, llm: Model
 ) -> TripCreated:
@@ -47,7 +66,9 @@ def create_trip(
 
     A destination under a State Dept Level 3/4 advisory gets a safety warning, and
     research waits until the user confirms with POST /trips/{id}/proceed (rule 4).
+    Too many trips from one client, in a day, or running at once gives a 429.
     """
+    _check_capacity(db)
     warnings = research_agent.safety_warnings(body.destination)
     if body.end_destination:
         warnings += research_agent.safety_warnings(body.end_destination)
@@ -76,9 +97,14 @@ def create_trip(
 def proceed(
     trip_id: uuid.UUID, db: DbSession, factory: Factory, jobs: Jobs, llm: Model
 ) -> Response:
-    """The user saw the safety warning and wants to go ahead. Safe to call twice."""
+    """The user saw the safety warning and wants to go ahead. Safe to call twice.
+
+    429 when too many trips are running at once; the trip keeps waiting, so the
+    user can try again.
+    """
     trip = _get_trip(db, trip_id)
     if trip.status == "awaiting_confirmation":
+        _check_capacity(db)
         trip.status = "researching"
         db.commit()
         jobs(run_trip, trip.id, factory, llm)

@@ -1,0 +1,110 @@
+name: Eval (calls real models, costs money)
+
+# The graded eval (see evals/README.md). It runs the real agents, so it is started by
+# hand only: never on push or pull requests. The regular CI stays free.
+#
+# Needs the repo secret ANTHROPIC_API_KEY (the planner through the SDK, and the research
+# agent's tools-off `claude -p` calls). GEOAPIFY_API_KEY is optional: without it, places
+# that aren't in the research cache come back as gaps.
+
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: "Case ids from evals/cases, comma-separated, or all"
+        default: all
+      trials:
+        description: "Runs per case and mode (agents are stochastic: use 3 or more)"
+        default: "3"
+      modes:
+        description: "two_agent, single, or both"
+        default: two_agent,single
+      redraft:
+        description: "Also run and grade the walkthrough's edit + redraft"
+        type: boolean
+        default: true
+      max_cost_usd:
+        description: "Stop starting new runs once this much is spent"
+        default: "10"
+      origin:
+        description: "Origin for cases that leave it empty (flights)"
+        default: DEN
+      start_date:
+        description: "Start date for cases that leave it empty (fixed, so runs compare)"
+        default: "2027-03-10"
+      label:
+        description: "Name for the results folder"
+        default: manual
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eval
+  cancel-in-progress: false
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEOAPIFY_API_KEY: ${{ secrets.GEOAPIFY_API_KEY }}
+      PLANNER_LLM: api
+      # Sandbox data mode (recorded flights and hotels); never TRAVAI_ALLOW_NETWORK.
+      RESEARCH_OFFLINE: "false"
+      RESEARCH_REUSE_HOURS: "0"
+      RECOVER_ON_STARTUP: "false"
+      # Inputs go through env, never straight into a shell line.
+      IN_CASES: ${{ inputs.cases }}
+      IN_TRIALS: ${{ inputs.trials }}
+      IN_MODES: ${{ inputs.modes }}
+      IN_REDRAFT: ${{ inputs.redraft }}
+      IN_MAX_COST: ${{ inputs.max_cost_usd }}
+      IN_ORIGIN: ${{ inputs.origin }}
+      IN_START: ${{ inputs.start_date }}
+      IN_LABEL: ${{ inputs.label }}
+    steps:
+      - name: Check the API key is set
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Add the ANTHROPIC_API_KEY repo secret first (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      # The research agent reasons through `claude -p` (tools off); here it uses the API key.
+      - run: npm install -g @anthropic-ai/claude-code
+      # Recorded flights and hotels, built from the committed HTTP cache (no network).
+      - run: python3 ../researchAgent/scripts/build_sandbox_index.py
+      - run: uv sync --locked
+      - name: Run the eval
+        run: |
+          redraft=""
+          if [ "$IN_REDRAFT" = "true" ]; then redraft="--redraft"; fi
+          uv run python -m app.eval \
+            --cases "$IN_CASES" --trials "$IN_TRIALS" --modes "$IN_MODES" $redraft \
+            --max-cost-usd "$IN_MAX_COST" --origin "$IN_ORIGIN" --start-date "$IN_START" \
+            --label "$IN_LABEL" --out "$GITHUB_WORKSPACE/eval-out"
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f "$GITHUB_WORKSPACE/eval-out/summary.md" ]; then
+            cat "$GITHUB_WORKSPACE/eval-out/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-${{ inputs.label }}-${{ github.run_number }}
+          path: eval-out/
+          if-no-files-found: warn
+          retention-days: 90

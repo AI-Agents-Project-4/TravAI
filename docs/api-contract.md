@@ -80,9 +80,11 @@ type Plan = {
 
 → `201 { "trip_id": "…", "warnings": Warning[] }`. If `warnings` contains a `safety` warning (a US State Dept Level 3 or 4 advisory for a country named in the destination), research **waits**: the UI shows the warning, and the user confirms with `POST /trips/{id}/proceed`. Otherwise research starts right away in the background.
 
+→ `429 { "detail": "…" }` with a `Retry-After` header (seconds) when a spending limit is hit: too many trips from this client in the last hour, too many trips today across everyone, or too many trips researching at once. The trip isn't stored. The UI shows `detail` and the user can try again later. Limits are backend settings (`TRIPS_PER_CLIENT_PER_HOUR`, `TRIPS_PER_DAY`, `MAX_ACTIVE_TRIPS`); see threat T6.
+
 ### `POST /trips/{trip_id}/proceed`
 
-The user saw the safety warning and wants to go ahead. Starts research. → `204`. Safe to call more than once; `404` for an unknown trip.
+The user saw the safety warning and wants to go ahead. Starts research. → `204`. Safe to call more than once; `404` for an unknown trip. `429` (with `Retry-After`) when too many trips are researching at once: the trip keeps waiting, so the user can confirm again later.
 
 ### `GET /trips/{trip_id}/progress`
 
@@ -121,7 +123,7 @@ Items the user added, moved or kept come with `locked: true`.
 
 → `{ "plan": Plan, "dropped_items": [{ "option_id": "…", "reason": "Over budget by $120" }] }`
 
-Locked items stay on their day; removed items never come back; `dropped_items` lists unlocked items the user kept that had to go. The planner model runs in this request, so it can take tens of seconds. `422` if a day is past the end of the trip or an option isn't from this trip.
+Locked items stay on their day; removed items never come back; `dropped_items` lists unlocked items the user kept that had to go. The planner model runs in this request, so it can take tens of seconds. `422` if a day is past the end of the trip or an option isn't from this trip. `429` (with `Retry-After`) after too many redrafts from this client in the last hour (`REDRAFTS_PER_CLIENT_PER_HOUR`). Saving (`PUT`) calls no model and isn't limited.
 
 ### `PUT /plans/{plan_id}`: save
 
@@ -133,8 +135,8 @@ The backend uses only `title`, `summary` and `days`, and saves the days exactly 
 
 → `Plan`, used to come back to a saved plan later.
 
-## Open questions
+## Former open questions (answered by what's built; Fernando to confirm)
 
-- Auth/users: do we need accounts to save plans, or is a shareable plan URL enough for the class demo?
-- Where currency conversion happens (backend, presumably).
-- How old a cached option can get before it's re-researched, per kind (flights go stale faster than museums). Today: an identical research request reuses a run from the last 24 hours (`RESEARCH_REUSE_HOURS`); the research agent refetches its own cached calls older than 24 hours (`RESEARCH_CACHE_TTL_HOURS`).
+- **Accounts:** none. A saved plan is reached by its URL (`/plans/{plan_id}`, a random UUID), which is enough for the class demo. Anyone with the link can view and edit it, so don't put anything private in a plan. Accounts would be new endpoints, out of scope for now.
+- **Currency conversion:** the research agent converts prices into the budget currency (`amount_normalized`), and the backend stores and sends that amount with the budget's `currency`. A price it couldn't convert keeps its own currency code.
+- **How old a cached option can get:** one rule for every kind today. An identical research request reuses a run from the last 24 hours (`RESEARCH_REUSE_HOURS`); the research agent refetches its own cached calls older than 24 hours (`RESEARCH_CACHE_TTL_HOURS`); a plan warns (`stale_data`) when its prices were recorded more than 48 hours ago. Per-kind ages (flights sooner than museums) are a possible later change.

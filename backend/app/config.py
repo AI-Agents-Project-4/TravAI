@@ -52,6 +52,14 @@ class Settings(BaseSettings):
     # "single": one model call sees the whole research output and plans (eval baseline).
     agent_mode: Literal["two_agent", "single"] = "two_agent"
 
+    # --- Spending limits (threat model T6, denial of wallet). 0 turns a limit off. ---
+    # Counted per server process, in memory (app/ratelimit.py).
+    trips_per_client_per_hour: int = 10
+    trips_per_day: int = 300  # all clients together
+    redrafts_per_client_per_hour: int = 30
+    # Trips researching or planning at the same moment (counted in Postgres).
+    max_active_trips: int = 5
+
     # On startup, mark trips left mid-research by a restart as failed. Tests turn it off.
     recover_on_startup: bool = True
 

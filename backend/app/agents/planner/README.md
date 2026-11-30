@@ -44,6 +44,8 @@ No database and no web framework in here: `app/pipeline.py` and `app/routes/plan
 
 Catalog text comes from websites and is treated as data (rule 6). Every system prompt says so, the mapper strips invisible characters and caps lengths, and the model can only answer with ids from the catalog. Anything else is ignored.
 
+The planner's model has no tools on either path (`claude -p --tools ""`, and an SDK call with no `tools`), so even an injection that got through has no way to fetch a URL or send data out (threat model T4). `tests/test_llm.py` fails if either path gains tools.
+
 ## Tests
 
 `backend/tests/test_planner.py` runs it on a small handmade catalog. `test_trip_flow.py` runs it on real research output (Kyle's offline cache) through the API, with a fake model (`tests/fakes.py`).

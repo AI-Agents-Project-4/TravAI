@@ -9,7 +9,7 @@ Group project (P4) for *Coding with AI Agents* at Colorado School of Mines ([cou
 - [Architecture](docs/architecture.md)
 - [API contract (draft)](docs/api-contract.md)
 - [Threat model (draft)](docs/threat-model.md)
-- [Evaluation: claim, numbers, cost](EVAL.md)
+- [Evaluation: claim, numbers, cost](EVAL.md) (harness and how to run it: [evals/README.md](evals/README.md))
 - [Decisions](DECISIONS.md)
 - Recorded demo: *coming before Demo Day*
 
@@ -19,7 +19,7 @@ Group project (P4) for *Coding with AI Agents* at Colorado School of Mines ([cou
 |------|-------|
 | Frontend (`frontend/`) | Fernando |
 | Backend + planner agent (`backend/`) | Jake |
-| Research agent (`backend/app/agents/research/`) | Kyle |
+| Research agent (`researchAgent/`, called from `backend/app/integration/`) | Kyle |
 
 ## Prerequisites
 
@@ -41,7 +41,15 @@ pnpm install
 pnpm dev            # http://localhost:3000
 ```
 
-Backend setup instructions will be in [backend/README.md](backend/README.md).
+```bash
+# Backend (needs the database running)
+cd backend
+uv sync
+uv run alembic upgrade head
+uv run uvicorn app.main:app --reload   # http://localhost:8000
+```
+
+The backend README has the rest: what a real trip needs (the research agent's setup and the `claude` CLI), settings, spending limits and running the eval: [backend/README.md](backend/README.md).
 
 ## Contributing
 

@@ -21,10 +21,10 @@ Read before non-trivial work:
 |------|------|-------|
 | `frontend/` | Next.js 16 web app (see [frontend/CLAUDE.md](frontend/CLAUDE.md)) | Fernando |
 | `backend/` | FastAPI app, DB, API routes (see [backend/CLAUDE.md](backend/CLAUDE.md)) | Jake |
-| `backend/app/agents/research/` | Research agent + tools | Kyle |
+| `researchAgent/` | Research agent + tools (the backend calls it through `backend/app/integration/`) | Kyle |
 | `backend/app/agents/planner/` | Planner agent | Jake |
 | `docs/` | Shared docs | everyone |
-| `evals/` | Eval cases, harness, results | team (owner TBD) |
+| `evals/` | Eval cases and results (the harness is `backend/app/eval.py`, workflow `.github/workflows/eval.yml`) | team (owner TBD) |
 | `docker-compose.yml` | Local Postgres | Jake |
 
 **Stay in the area of the task you were given.** If a change needs something from another area, don't change that area directly. Propose it in `docs/api-contract.md` (or describe it in the PR) and flag the owner. Contract changes go in the **same PR** as the code that needs them.
