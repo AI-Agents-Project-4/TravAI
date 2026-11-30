@@ -2,8 +2,9 @@
 
 - `ClaudeCLI` runs `claude -p` (Claude Code in headless mode), like the research
   agent, so it uses the team's Claude plan and needs no API key.
-- `AnthropicAPI` uses the Anthropic SDK with an API key held only in the backend
-  (for the eval in GitHub Actions, where `claude -p` can't log in).
+- `AnthropicAPI` uses the Anthropic SDK with an API key held only in the backend.
+  Optional: the app and the eval (GitHub Actions included, with a plan token) use
+  `claude -p`.
 
 Both return structured JSON checked against a schema, plus token use and cost.
 Tests use a fake that returns canned JSON; nothing here runs in CI.

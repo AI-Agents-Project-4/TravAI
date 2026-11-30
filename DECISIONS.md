@@ -31,7 +31,7 @@ Decisions already made that still need an entry:
 - Research agent: sandbox is the default for everyone, and live use is an explicit `--gather` (Kyle)
 - Planner: the model picks themes, options and days; code decides feasibility, every total, required transport and the budget fit (Jake)
 - Planner: when the model fails, rule-based plans are shown and labeled (`used_fallback`), and the eval counts them as failures (Jake)
-- Planner: `claude -p` (team plan) locally, Anthropic SDK with a key in GitHub Actions (Jake)
+- Planner and eval: `claude -p` on the team's Claude plan everywhere, GitHub Actions included (plan token, no API key) (Jake)
 - Planner: no tools at all on either path, so it has no way to send data out (Jake)
 - Backend: identical research requests reuse a run from the last 24 hours (the search cache) (Jake)
 - Backend: `PUT /plans` recomputes totals from stored prices instead of trusting the client (Jake)

@@ -42,7 +42,7 @@ class Settings(BaseSettings):
 
     # --- Planner agent ---
     # "cli": `claude -p` (Claude Code, the team's Claude plan; same as the research agent).
-    # "api": Anthropic SDK with ANTHROPIC_API_KEY (e.g. the eval in GitHub Actions).
+    # "api": Anthropic SDK with ANTHROPIC_API_KEY (optional; the eval uses "cli" too).
     # "none": no model; plans come from the rule-based fallback and say so.
     planner_llm: Literal["cli", "api", "none"] = "cli"
     planner_model: str = "claude-opus-5-5"

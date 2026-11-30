@@ -35,7 +35,7 @@ Locked items stay exactly where the user put them. Removed items never come back
 | `types.py` | Plain data: `Item` (an option), `TripFacts`, `ResearchFacts`, `PlanDraft`, results |
 | `rules.py` | `Catalog` (options indexed by kind and stop) and `Assembler` (checks, times, totals, budget, warnings) |
 | `prompts.py` | System prompts, output schemas, the compact catalog and aliases |
-| `llm.py` | `ClaudeCLI` (`claude -p`, the team's Claude plan) and `AnthropicAPI` (SDK, for GitHub Actions), with token and cost logging |
+| `llm.py` | `ClaudeCLI` (`claude -p`, the team's Claude plan) and `AnthropicAPI` (SDK with an API key, optional; the eval in GitHub Actions uses `claude -p` too), with token and cost logging |
 | `planner.py` | `Planner`: draft, redraft, the rule-based fallback, single-agent mode |
 
 No database and no web framework in here: `app/pipeline.py` and `app/routes/plans.py` turn rows into `Item`s and drafts back into rows, and `app/cli.py` runs it on in-memory options for the eval.
