@@ -95,4 +95,5 @@ Each member presents and answers for their own part at Demo Day, and **the commi
 | 11/26 | Thanksgiving, no class |
 | **11/29** | User test (Kyle) |
 | 11/29 – 12/2 | Run the eval, finish the threat model (security lecture 12/1) |
-| **12/3, 12/8** | Demo Day: live demo, each member presents their part |
+| **12/3, 12/8** | Demo Day: live demo on a real task from Kyle (with a recorded backup), claim + eval number, cost, threat model; each member explains their part. 8–12 min + ~3 min questions. Slides (PDF/PPTX) uploaded to Canvas before class |
+| **12/8, 11:59 pm** | Demo video (5–10 min, unlisted link) posted on Canvas. P4 due |
