@@ -124,3 +124,15 @@ def test_real_tokyo_fixtures_no_false_positive_for_kabuki_inari():
     for p in load_places():
         if "Kabuki Inari" in " ".join(place_names(p)):
             assert price_for(p, idx, fx=FX, local_currency="JPY") is None
+
+
+def test_a_free_price_is_in_the_request_currency_not_the_local_one():
+    from research.pricing import make_price
+    free = make_price(0, "JPY", "published_rate", "2026-11-29T00:00:00Z", target_currency="USD", fx=lambda a, b: 0.0063)
+    assert free["currency"] == "USD" and free["amount"] == 0 and "amount_normalized" not in free
+
+
+def test_a_paid_foreign_price_keeps_its_currency_and_gets_a_normalized_amount():
+    from research.pricing import make_price
+    p = make_price(20000, "JPY", "published_rate", "2026-11-29T00:00:00Z", target_currency="USD", fx=lambda a, b: 0.0063)
+    assert p["currency"] == "JPY" and p["amount_normalized"] == 126.0

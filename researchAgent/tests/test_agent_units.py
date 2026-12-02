@@ -108,3 +108,11 @@ def test_price_basis_phrase_never_calls_synthetic_or_snapshot_data_live():
     assert "estimates" in est and "live" not in est
     snap = _price_basis_phrase({"flights": [_item("ignav", "live_quote")], "lodging": [_item("serpapi", "live_quote")]})
     assert "recorded snapshots" in snap and "not live quotes" in snap
+
+
+def test_with_scheme_adds_http_only_when_missing():
+    from research.activities import with_scheme
+    assert with_scheme("www.marinerstemple.org") == "http://www.marinerstemple.org"
+    assert with_scheme("https://a.example") == "https://a.example"
+    assert with_scheme("http://a.example") == "http://a.example"
+    assert with_scheme("  ") is None and with_scheme(None) is None

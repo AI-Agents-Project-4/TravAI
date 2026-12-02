@@ -10,9 +10,10 @@ Owner: Kyle. Written 2026-11-24 after reading the README and `research/core.py`.
 - [ ] `research/security/fixtures.py` loads a `{collected_at, options: [...]}` JSON format that nothing in this repo produces yet (the real fixtures are HTTP caches and agent outputs). Either write the conversion from the agent output, or delete the loader.
 
 ### Match the contract (P1)
-- [ ] The output shape (`price.amt`, `basis`, `price_type`, `source.url`, `retrieved_at`) is not the `Option` type in `docs/api-contract.md` (`price`, `price_is_estimate`, `source_url`, `fetched_at`). Either write a mapper or propose a contract change in the same PR as the code, and tag Jake and Fernando.
-- [ ] Prices have mixed bases (flights = total for all travelers, hotels = per room per night, activities = per person). The contract says `price` is the total for the whole party. The mapper must do the multiplication, and round estimates up.
-- [ ] Tag snapshot data: `data_origin: "snapshot"` is not set anywhere yet. Cached prices date from 2026-11-22, and the UI has to show that age.
+- [x] **Jake already maps our output.** `backend/app/integration/options.py` (`map_research`) turns it into contract `Option`s, and `backend/app/integration/research_agent.py` runs the agent in sandbox mode. Compared against all 13 sample outputs on 2026-12-02: it handles every price basis correctly (including per-person trains and transfers), splits out `food`, and drops options with a bad link. Two data problems on our side were found and fixed: free items in a foreign currency kept that currency (now the request currency, `pricing.make_price`), and OSM websites without a scheme (now `activities.with_scheme`, http assumed). Samples regenerated.
+- [ ] Optional, for Jake: `map_research` has no price plausibility check (a wild price passes). `research/security/option_validation.py` has one.
+- [ ] Still open: tell Jake about `advisories[].regions` and `distance_to_center_km` (not in `docs/api-contract.md`); `data_origin` is only `details.synthetic` plus `confidence_notes` text, so a recorded snapshot isn't labelled as such.
+- [ ] `validate_option` is not applied to the agent's own output (the backend maps it instead). Decide whether to delete `research/security/fixtures.py` and the unused parts, or apply it in the backend.
 
 ### Sandbox (done) and what it leaves open
 - [x] **Demos and live runs use sandbox data.** Done: flights and hotels come from recordings (nearest match), everything else from the exact-request cache, and only Geoapify and `claude -p` with tools off may run live. Web price search never runs (those places get the category estimate). Full network access needs `TRAVAI_ALLOW_NETWORK=1`, which only `--gather` sets. `data_mode()` is always "sandbox" without it.
