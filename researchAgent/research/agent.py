@@ -18,6 +18,8 @@ from typing import Optional
 from jsonschema import Draft202012Validator
 
 from . import sources
+from .distances import annotate_center_distances
+from .advisory_regions import mentions_place, parse_regions
 from .activities import TIER_MULT, build_activities
 from . import sandbox
 from .core import ROOT, ApiError, CacheMiss, claude_json, data_mode, set_cache_ttl, set_data_mode
@@ -306,8 +308,18 @@ def advisories_step(ctx: Ctx, stops: list) -> list[dict]:
             continue
         conflict = bool(re.search(r"armed conflict|war|missile|military|drone|hostilit", hit["summary"], re.I))
         rel = "poor" if hit["level_num"] == 4 and conflict else "uncertain" if hit["level_num"] >= 3 else "good"
+        # Areas inside the country that the advisory text singles out (see research/advisory_regions.py). Each one says
+        # whether its text names the stop's city, so the UI can lead with it; the text can still mean only part of the city.
+        regions = parse_regions(hit.get("text", ""), hit["country"], extra_country_names=[s["advisory_country"], s["country"]])
+        city_names = [x["city"] for x in stops if x["advisory_country"].lower() == name]
+        for r in regions:
+            named = [c for c in city_names if mentions_place(r["area"], c)]
+            r["mentions_destination"] = bool(named)
+            if named:
+                ctx.notes.append(f"The State Dept advisory for {s['advisory_country']} names an area that mentions {named[0]}: "
+                                 f"{r['level'].replace('_', ' ')} for {r['area']}. Check the advisory before booking.")
         out.append({"level": hit["level"], "region": s["advisory_country"], "summary": hit["summary"][:400],
-                    "map_data_reliability": rel, "source_url": hit["link"], "retrieved_at": now_iso()})
+                    "regions": regions, "map_data_reliability": rel, "source_url": hit["link"], "retrieved_at": now_iso()})
     return out
 
 
@@ -404,6 +416,21 @@ def _norm(price: dict) -> float:
     return price.get("amount_normalized", price["amount"])
 
 
+def _price_basis_phrase(out: dict) -> str:
+    """Say what the flight and lodging prices behind a feasibility verdict really are (product rules 1 and 2).
+
+    The wording must follow the data: synthetic test data is never described as live or recorded, a recorded snapshot is
+    never called a live quote, and estimates are called estimates."""
+    items = [i for i in out["flights"] + out["lodging"] if i.get("price")]
+    if any((i.get("source") or {}).get("provider") == "synthetic" for i in items):
+        return "Flight and lodging prices are SYNTHETIC test data, not real quotes."
+    if any(i["price"].get("price_type") == "estimate" for i in items):
+        return "Some flight and lodging prices are estimates adapted from recorded snapshots and rounded up."
+    if data_mode() == "sandbox":
+        return "Flight and lodging prices are recorded snapshots, not live quotes."
+    return "Flight and lodging prices are quotes from when they were retrieved."
+
+
 def feasibility_step(ctx: Ctx, out: dict, stops: list, nights_total: int) -> dict:
     trav, days = int(ctx.req["travelers"]), int(ctx.req["duration_days"])
     budget = float(ctx.req["budget"])
@@ -461,8 +488,8 @@ def feasibility_step(ctx: Ctx, out: dict, stops: list, nights_total: int) -> dic
     verdict = ("comfortable" if ratio <= 0.65 else "tight" if ratio <= 0.85 else "very_tight" if ratio <= MARGIN else "likely_impossible")
     biggest = max(parts, key=parts.get)
     reasoning = (f"Cheapest realistic combination comes to about {total:,.0f} {ctx.cur} against a budget of {budget:,.0f} "
-                 f"({ratio:.0%}). Largest cost: {biggest.replace('_', ' ')} ({parts[biggest]:,.0f}). Flight and lodging use live prices; "
-                 "food and local transport are estimates set high. Activities are not included.")
+                 f"({ratio:.0%}). Largest cost: {biggest.replace('_', ' ')} ({parts[biggest]:,.0f}). {_price_basis_phrase(out)} "
+                 "Food and local transport are estimates set high. Activities are not included.")
     if 1.0 < ratio <= MARGIN:
         reasoning += (" The estimate is slightly over budget but within its margin of error; it may only work with the cheapest "
                       "flights, lodging and meals, and the planner should say so.")
@@ -594,6 +621,7 @@ def _run(req: dict, ctx: Ctx, rid: str, now: datetime, offline: bool) -> dict:
         f_ac = [submit_in_context(ex, build_activities, s, offline, ctx.cur, ctx.fx, ctx.notes, ctx.gaps) for s in stops]
         out["flights"], out["lodging"], out["advisories"] = (_result(f) for f in (f_fl, f_lo, f_ad))
         out["activities"] = [a for f in f_ac for a in _result(f)]
+    annotate_center_distances(out["lodging"] + out["activities"], stops)   # free, straight line; see research/distances.py
     ctx.say("flights", f"Found {len(out['flights'])} flights")
     ctx.say("lodging", f"Found {len(out['lodging'])} places to stay")
     ctx.say("activities", f"Found {len(out['activities'])} activities")

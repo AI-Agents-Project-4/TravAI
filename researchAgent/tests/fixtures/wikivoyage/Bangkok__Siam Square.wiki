@@ -1,0 +1,590 @@
+{{pagebanner|Siamsquare banner.jpg|pgname=Siam Square}}
+[[File:Bangkok Wikivoyage locator maps - Siam Square.png|150px|thumb|right|Location of the Siam Square area in Bangkok]]
+'''Siam Square area''' (Thai: สยามสแควร์) is Bangkok's main shopping drag and its BTS Skytrain station is often considered as the centre of the city. This article expands the area to include Ratchaprasong, Phloen Chit Road and Chulalongkorn University.
+
+==Understand==
+[[File:Siam Sqaure 23-2-2008 P2.JPG|thumb|300px|Sensory overload at Siam Square Soi 7]]
+While [[Bangkok/Rattanakosin|Rattanakosin]] represents Thailand's history and culture, '''Siam Square''' represents Thailand as a newly industrializing economy. Siam Square's first buildings were only constructed in the 1970s, on land of '''Chulalongkorn University''' which tried to get some extra rental income for the university. It started with ordinary shops, but has since expanded to a shopping and entertainment mecca that has everything upper-class teenagers and college students could possibly want — luxury shopping malls and glitzy department stores filled with designer labels and hip fashion boutiques.
+
+Despite the name, it is not a square in the traditional sense. It could better be described as a warren of small sois filled with hundreds of tiny boutiques, restaurants, cafés, record stores and bookshops, mostly catering to upper-class 20-something Thais, shopping-spree Malaysians, and working ex-pats. If you're not up for a trip to the Gap or a pink martini, it's still worth a visit just to see the Bangkok-of-the-future. The area north of Rama I Road does feature some kind of courtyard on the second floor, which functions as the entry point for the '''Siam Center''', '''Siam Discovery''' and '''Siam Paragon''' shopping malls.
+
+Going east on Rama I Road, the shopping experience continues at '''Ratchaprasong''', an area that received worldwide fame when red shirt-wearing political protesters set up their camp here in May 2010. It is home to '''CentralWorld''', the largest shopping mall in Thailand, which was set on fire during these protests, though it was restored within a few months. It gets more quiet as Rama I Road changes its name into '''Phloen Chit Road''' in the east. There are some shops and restaurants here, but the area is mostly home to foreign embassies and airline offices.
+
+==Get in==
+{{mapframe|13.744431|100.533139|zoom=14}}
+{{Mapmask|13.7357,100.5343|13.7351,100.5388|13.7344,100.5386|13.7340,100.5459|13.7339,100.5515|13.7483,100.5498|13.7483,100.5479|13.7487,100.5440|13.7489,100.5428|13.7493,100.5416|13.7496,100.5385|13.7496,100.5362|13.7493,100.5350|13.7491,100.5329|13.7492,100.5311|13.7493,100.5295|13.7496,100.5276|13.7495,100.5269|13.7492,100.5255|13.7492,100.5252|13.7494,100.5249|13.7499,100.5242|13.7523,100.5201|13.7526,100.5190|13.7531,100.5174|13.7516,100.5173|13.7488,100.5169|13.7456,100.5163|13.7424,100.5158|13.7412,100.5157|13.7406,100.5199|13.7402,100.5224|13.7390,100.5222|13.7386,100.5252|13.7356,100.5247|13.7342,100.5341|13.7357,100.5343}}
+{{mapshapes|Q806501}} <!-- BTS -->
+{{mapshapes|Q806485}} <!-- MRT -->
+{{mapshape|title=Airport Rail Link (ARL)|wikidata=Q1133704|type=geoline|stroke=#761f21|stroke-width=4|stroke-opacity=1}}
+{{infobox|Printable Maps|[[:File:Siamsquare-map.png|Map of the Siam Square area]]}}
+
+===By public transit===
+
+Siam Square is the most central neighbourhood of Bangkok and can be reached by both the Sukhumvit Line and the Silom Line of the BTS Skytrain system. The easiest entry point is '''Siam''' station, right on top of Siam Square and in the middle of the Siam area. It acts as the exchange station between the lines, so expect a lot of commuters during rush hour. The Sukhumvit Line continues east and passes '''Chit Lom''' station, which is close to Ratchaprasong, and '''Phloen Chit''' which serves the road of the same name. One stop west of Siam on the Silom Line is '''National Stadium''', a handy stop that's close to MBK Center, Siam Discovery, Jim Thompson's House and the cheap guest houses at Soi Kasemsan 1.
+
+The Sukhumvit Line and the Silom Line provide direct connections with the districts of the same name. There is also a direct connection with [[Bangkok/Phahonyothin|Phahonyothin]] and the Chatuchak Weekend Market if you take the Sukhimvit Line to the north. If you're coming from [[Bangkok/Rattanakosin|Rattanakosin]] or [[Bangkok/Khao San Road|Khao San Road]], you'll first need to take the Chao Phraya Express Boat to '''Sathorn''' pier. From there, continue your way along the Silom Line to Siam station. The whole ride takes around 40 minutes (but is easier than trying to find the right bus!)
+
+The quickest way to get to Siam from Suvarnabhumi Airport is by '''Airport Rail Link'''. Take the City Line to Phaya Thai station, a ride that takes 26 minutes. Then switch onto the BTS Sukhumvit Line towards Bearing and ride it to Siam station. As the systems are not integrated, you will have to buy a new ticket at Phaya Thai station.
+
+===By boat===
+
+If you're staying at [[Bangkok/Khao San Road|Khao San Road]], the '''Saen Saep Express Boat''' is your best bet to get to Siam Square. It is only a short walk to the Golden Mount in [[Bangkok/Rattanakosin|Rattanakosin]], where you can get on the boat. The service operates every day from 05:30 to 20:30. The Golden Mount Line brings you to '''Sapan Hua Chang''' pier for Siam Square, and terminates at '''Pratunam''' pier (for Ratchaprasong intersection). You can switch to the NIDA Line at Pratunam pier, which brings you to '''Chitlom''', '''Wireless''' and on to [[Bangkok/Sukhumvit|Sukhumvit]] and [[Bangkok/Ramkhamhaeng|Ramkhamhaeng]]. A single trip from '''Panfa Leelard''' pier at the Golden Mount to '''Sapan Hua Chang''' takes about 25 minutes and costs around 9 baht.
+
+===By bus===
+
+Siam Square is among the most congested districts of Bangkok. Combine that with the complexity of the bus system, and it's obvious that you're better off using other ways of transport. However, if you're coming from or going to the '''Grand Palace''' area in [[Bangkok/Rattanakosin|Rattanakosin]], the bus is the only way to get a direct connection. Bus '''15''' starts at Phra Athit Road and then drives over Ratchadamnoen Klang Road (for [[Bangkok/Khao San Road|Khao San Road]]), Lan Luang Road, Chakkaphatdi Phong Road and Bamrung Muang Road before arriving at MBK Center, Siam Square and Ratchaprasong intersection. This bus then continues to [[Bangkok/Silom|Silom Road]], so take it in the other direction if you're coming from there.
+
+An alternative is bus '''47''', which starts at Rama IV Road in Khlong Toei and then heads to Silom and over Phaya Thai Road. Get off at MBK Center. You can also take this bus from Tha Chang in [[Bangkok/Rattanakosin|Rattanakosin]] (near the Grand Palace) from which it goes through Ratchadamnoen Klang Road (for Khao San Road), Lan Luang Road, Chakkaphatdi Phong Road and Bamrung Muang Road. Get out at MBK Center as this bus won't continue its way further along Siam Square.
+
+There is no reasonable bus connection from Suvarnabhumi Airport. You can take bus '''552''' to On Nut BTS station in [[Bangkok/Sukhumvit|Sukhumvit]] and continue with the Skytrain. It's a long bus ride and depending on traffic it could take 1-2 hours.
+
+==See==
+
+*{{see
+| name=Bangkok Art and Culture Centre | alt=หอศิลปวัฒนธรรมแห่งกรุงเทพมหานคร | url=http://www.bacc.or.th/ | email=
+| address=939 Rama I Rd | lat=13.746701 | long=100.530224 | directions=BTS National Stadium
+| phone=+66 2 214-6630 | tollfree= | fax=
+| hours=Tue-Sun 10:00-22:00 | price=Free
+| wikipedia=Bangkok Art and Culture Centre | image=Bangkok Art and Culture Centre building.jpg | wikidata=Q1130188
+| content=Visitors can interact with different kinds of arts, such as performance arts, music, painting and film, in various ways. On display are more than 300 works by Thai and international artists. Some of the temporary exhibitions can be good.
+}}
+[[File:Erawan Shrine in Bangkok.jpg|thumb|upright|Erawan Shrine]]
+* {{see | name=Erawan Shrine | alt=ศาลพระพรหม | url=https://bangkok.grand.hyatt.com/ | email= | address=494 Ratchadamri Rd | lat=13.74429 | long=100.54043 | directions=BTS Chit Lom | phone=+66 2 254-1234 | tollfree= | fax= | hours=06:00-00:00 daily | price=Free | content=A Hindu shrine that houses a statue of Phra Phrom, the Thai representation of the Hindu creation god Brahma.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+[[File:Jim Thompson House Bangkok, Tahiland (14881436637).jpg|thumb|Jim Thompson House]]
+* {{see
+| name=Jim Thompson's House | alt=พิพิธภัณฑ์จิม ทอมป์สัน | url=http://www.jimthompsonhouse.com | email=
+| address=6 Soi Kasemsan 2 | lat=13.74924 | long=100.52838 | directions=BTS National Stadium
+| phone=+66 2 216-7368 | tollfree=
+| hours=09:00-17:00 daily | price=200 baht, 100 baht if under 25 years of age
+| lastedit=2024-08-29
+| content=The infamous CIA operative Jim Thompson revived the Thai silk industry after World War II and had this house assembled from six traditional Thai-style houses. You must take the guided tour through the buildings, which are given in plenty of foreign languages. Get there early to beat the heat – you may have to wait a half hour or so in the courtyard before a tour starts (not a maximum of 20 minutes as claimed). There are one seasonal opening cafe named Jim's Terrace, one restaurant named Swensen's and one shop selling silk products alongside.
+}}
+*{{see
+| name=Madame Tussaud's | alt=พิพิธภัณฑ์หุ่นขี้ผึ้งมาดามทุสโซ | url=http://www.madametussauds.com/bangkok/ | email=
+| address=6F, Siam Discovery, 989 Rama I Rd | lat=13.74649 | long=100.53173 | directions=BTS Siam
+| phone=+66 2 658-0060 | tollfree=
+| hours=10:00-22:00 daily | price=Foreigners have to pay a hefty 900 baht entrance fee; it's 350 baht for Thais
+| content=A branch of the popular museum displaying waxworks of famous people. It features life-sized statues of HRH Prince Mahitala Thibed Adulyadej Vikrom Phra Baroma Rajajanok (The Prince Father), HRH Princess Srinagarindra (The Princess Mother) and other famous Thais. But there are also plenty of Western figures, including US president Barack Obama in the Oval Office and the English football player Steven Gerrard.
+}}
+* {{see
+| name=Queen Savang Vadhana Museum | alt=มูลนิธิสมเด็จพระพันวัสสาอัยยิกาเจ้า | url=https://www.facebook.com/queensavangmuseum/ | email=
+| address=Sra Pathum Palace, 195 Phaya Thai Rd | lat=13.74804 | long=100.53378 | directions=BTS Siam, next to Siam Kempinski Hotel
+| phone=+66 2 252-1965 | tollfree=
+| hours=Fri Sat 10:00-16:00 | price=150 baht
+| wikidata=Q30715920
+| content=The Sra Pathum Palace is an oasis of silence right behind Siam Paragon. It has been the permanent residence of HM Queen Savang Vadhana from 1916 till 1955, and HRH Princess Sri Nagarindra has also lived here. When HRH Princess Sri Nagarindra passed away, it became the residence of HRH Princess Maha Chakri Sirindhorn. She turned one building into a museum that honours the Queen Grandmother and shows her contributions to Thai society. The museum starts in the exhibition hall, that shows HM Queen Savang Vadhana's biography, and then moves to her residence, the Phra Tamnak Yai building. Make a reservation in advance and request an English-speaking guide (at no extra cost).
+}}
+
+[[File:Siam Ocean World tunnel.jpg|thumb|Siam Ocean World underwater tunnel]]
+* {{see
+| name=Bangkok Sea Life Ocean World | alt=สยามโอเชี่ยนเวิลด์ | url=http://www.sealifebangkok.com/ | email=
+| address=1-2F, Siam Paragon, 991 Rama 1 Rd | lat=13.74599 | long=100.53515 | directions=BTS Siam
+| phone=+66 2 687-2000 | tollfree= | fax=
+| hours=09:00-22:00 daily | price=900 baht
+| content=The largest aquarium in Southeast Asia, exhibiting over 30,000 marine animals from all over the world and featuring a wide range of rare and exotic species. The area of the aquarium spans over 10,000 sq m, as wide as two football fields. The aquarium also offers a "dive with the sharks" package where you can scuba dive in the oceanarium side by side with sharks and rays, plus a "5D Cinema EXTREME" with specially rigged seats to add a kick to the typical 3D film experience.
+}}
+*{{see
+| name=Wat Pathum Wanaram | alt=วัดปทุมวนาราม | url= | email=
+| address=Rama I Rd | lat=13.74631 | long=100.53684 | directions=BTS Siam
+| phone=+66 2 251-6469 | tollfree= | fax=
+| hours=07:00-18:00 daily | price=Free
+| content=This temple is between the two largest shopping centres of Thailand and is still often overlooked. While it is not as remarkable as the temples found in Rattanakosin, it is a reminder of the spiritual history of Thailand. Wat Pathum was founded in 1857 by King Mongkut (Rama IV) when the area was surrounded by canals and rice fields. It was built to function as a place of worship close to the Sra Pathum Palace. At the temple is the Phra Meru Mas, a reconstruction of the crematorium of the Princess Mother, whose remains were transferred here after her cremation at Sanam Luang. During the May 2010 red shirt protests the temple was a safe haven for protesting women and children.
+}}
+
+==Do==
+[[File:Scalatheaterbangkoknight.jpg|thumb|upright|Scala cinema]]
+* {{do
+| name=Center Point Massage & Spa | url=http://www.centerpointmassage.com | email=
+| address=6F, Siam Square One, 388 Rama I Rd | lat=13.74532 | long=100.53397 | directions=BTS Siam exit 4
+| phone=+66 2 252-3014 | tollfree= | fax=
+| hours=10:00-23:30 daily | price=380-1,190 baht/hr
+| content=It has moved from the sois of Siam Square into the Siam Square One shopping centre. Worth seeking out as they do nice Thai, herbal, oil and foot massages, as well as aromatherapy. They also have branches in Silom and Sukhumvit.
+}}
+* {{do | name=I.Sawan Residential Spa & Club | url=https://bangkok.grand.hyatt.com/hyatt/pure/spas/ | email= | address=Grand Hyatt Erawan Hotel, 494 Ratchadamri Rd | lat=13.74372 | long=100.54060 | directions=BTS Ratchadamri | phone=+66 2 254-1234 | tollfree= | fax= | hours= | price=2,600-3,200 baht/hr | content=The luxury you'd expect at a five-star hotel, at five-star prices. Most of their treatments take at least three hours, but are famed as among the best of Thailand.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{do
+| name=Krungsri IMAX Theatre | alt=กรุงศรี ไอแมกซ์ พารากอน | url=http://www.majorcineplex.com/cinema/imax-paragon | email=
+| address=5F, Siam Paragon, 991/1 Rama I Rd | lat=13.74601 | long=100.53505 | directions=BTS Siam
+| phone=+66 2 129-4631 | tollfree=
+| hours=10:00-00:00 daily | price=160 baht
+| content=Going to see a film here is a great night out. You get a few hours in a plush theatre house, complete with air conditioning, assigned seats and the newest technology (including IMAX and 3D glasses). All the new Hollywood releases are featured nightly, but you can also pick most Thai films as they have English subtitles (inquire at the desk first to be sure this is the case). Don't forget the mandatory standing ovation to the King before the film starts.
+}}
+*{{do
+| name=Paragon Cineplex | alt=พารากอนซินีเพล็กซ์ | url=http://www.majorcineplex.com/en/cinema/paragon-cineplex/ | email=
+| address=5F, Siam Paragon, 991/1 Rama I Rd | lat=13.74594 | long=100.53538 | directions=BTS Siam
+| phone=+66 2 129-4635 | tollfree= | fax=
+| hours=10:00-00:00 daily | price=140 baht
+| content=With about 4,000 seats and 25 screens, this has got to be one of the largest cinemas in Asia. The complex includes three separately branded cinemas. The Siam Pavalai is a 1,200-seat theatre, the largest of the bunch and even concerts take place here. The six "Ultra Screen" cinemas are much more luxurious and have reclining seats. Enigma is a members-only cinema with lounge seats.
+}}
+*{{do
+| name=Royal Bangkok Sports Club | alt=ราชกรีฑาสโมสร | url=https://www.rbsc.org/ | email=
+| address=1 Henri Dunant Rd | lat=13.7372 | long=100.5354 | directions=BTS Ratchadamri
+| phone=+66 2 255-4158 | tollfree= | fax=
+| hours=Every two weeks on Sun 12:30-18:00 | price=50-100 baht
+| content=This is a venue for horse races under royal patronage. Races are held every two weeks on Sunday.
+}}
+
+==Buy==
+
+{{infobox|Tax-free shopping|It is a bit of a hassle, but if you want to save some bahts, you can claim back the VAT you paid for while buying large purchases. While buying a product, ask the sales assistant to fill in the '''VAT Refund Form''' (P.P10) and add the original tax invoice. The total value of the goods claimed for refund must exceed 5,000 baht with each individual product worth at least 2,000 baht. The goods must be taken out of Thailand by plane within 60 days. At the airport, and this is where most visitors go wrong, your goods must be checked at the Customs Office '''before check-in and passport control'''. You will get a receipt, which you have to show at the '''VAT Refund Office''' after passport control. If the refund amount is lower than 30,000 baht, you'll be paid in cash, otherwise you'll receive the money at your bank account or credit card. For more information, contact the '''[http://www.rd.go.th/vrt Revenue Department]''' (90 Phahonyothin Soi 7, Phahonyothin, {{phone|+66 2 272-9384}}).}}
+
+===Siam Square===
+
+Siam Square is ''the'' place to shop in Bangkok, especially if you're looking for big shopping malls and small designer boutiques. The obvious point of entry is Siam BTS station, which is surrounded by '''Siam Center''', '''Siam Discovery''' and '''Siam Paragon'''. At walking distance from Siam Square is '''MBK Center'''. With the exception of Siam Paragon, these malls are somewhat dated, but among the most popular as they are the most affordable. At least make a head for MBK, just to see where the local youth do their shopping.
+
+* {{buy
+| name=MBK Center | alt=มาบุญครอง | url=http://www.mbk-center.co.th/en | email=
+| address=444 Phaya Thai Rd | lat=13.74447 | long=100.52987 | directions=BTS National Stadium
+| phone=+66 2 620-9000 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=MBK is a vast and always packed shopping centre full of tiny stalls (2,500 of them, to be exact) selling, well, everything. There's a heavy emphasis on clothing, especially the cheap and trendy teen type, and the Super Sports Factory Outlet on the third floor sells discontinued sport wear and shoes at a discount, but the fourth floor devoted to electronics is Bangkok's best place to buy mobile phones, MP3 players and digital cameras. Before buying a phone you have to be sure which band supports and which ones your country has. The fifth floor focuses on furniture in the rear, and electronics in the front, including a very large Canon store. Stuff on sale include gold, furniture, food, and a part of the sixth floor has been dedicated to handicrafts and souvenirs. Don't miss the dried fruits and Chinese-style snacks (like pork floss) at Champ on the fourth floor, near the central escalator. The top floor has film theatres and restaurants, and there's a large Tokyu department store bolted on the north side. It is possible to bargain for cheaper prices on some items at some independent shop stalls, especially if you are with a Thai friend or family member.
+}}
+
+[[File:Siam Paragon square.jpg|thumb|350px|Plaza between Siam Center and Siam Paragon]]
+
+* {{buy
+| name=Siam Center | alt=สยามเซ็นเตอร์ | url=http://www.siamcenter.co.th/ | email=
+| address=Siam Tower, Rama I Rd | lat=13.74627 | long=100.53280 | directions=BTS Siam
+| phone=+66 2 687-5000 | tollfree= | fax=
+| hours=09:00-21:00 daily | price=
+| content=Constructed in 1976, this four-storey shopping centre is the first of the Siam area. It might feel a little dated compared to Siam Paragon, but extensive renovations keep it colourful, hip and modern. Most of the stores sell fashion, shoes and handbags for trendy teenagers and students. There's also a good range of eating options, including a food court at the fourth floor. A bridge at the fourth floor connects the shopping complex with Siam Discovery.
+}}
+* {{buy
+| name=Siam Discovery | alt=สยามดิสคัฟเวอรี่เซ็นเตอร์ | url=https://www.siamdiscovery.co.th/ | email=
+| address=Rama I Rd | lat=13.7467 | long=100.5315 | directions=BTS Siam
+| phone=+66 2 345-2345 | tollfree=
+| hours=10:00-21:00 daily | price=
+| content=A newer, more upmarket addition to Siam Center, catering to a slightly more mature audience. Just like its twin mall, most stores are for the fashion savvy, but prices are somewhat higher. This is the only shopping centre in Thailand that offers the official Diesel designer store at the ground floor. Worth a browse is Loft on the third floor, a large and quirky Japanese home decoration store. They have, among many other things, an array of bizarre plush toys on offer. The sixth floor has an EGV Grand Cinema.
+}}
+* {{buy
+| name=Siam Paragon | alt=สยามพารากอน | url=http://www.siamparagon.co.th/ | email=
+| address=991 Rama I Rd | lat=13.74686 | long=100.53500 | directions=BTS Siam
+| phone=+66 2 610-8000 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=An incredibly massive shopping mall with no less than ten floors. You could spend a full day here if you wish, as it is not just a shopping complex, but also includes Siam Ocean World, Paragon Cineplex and a floor of dining facilities. Paragon is one of the most upmarket shopping centres in Asia, so expect the usual designer brands (Louis Vuitton, Gucci, etc), but also BMW and Porsche showing off their newest models. The fourth floor has a very good (if pricey) selection of modern Thai arts and crafts, as well as the large Kinokuniya bookstore. There are some great eating options in the basement, including a gourmet supermarket, two food courts and a canal-lined strip of fancy restaurants.
+}}
+* {{buy
+| name=PARADAi | alt= | url= | email=
+| address=Bangkok Art and Culture Centre | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| lastedit=2024-08-29
+| content=Single-origin chocolate bar from different provinces of Thailand.
+}}
+
+===Ratchaprasong===
+
+Heading east is '''Ratchaprasong''', an intersection filled with luxurious malls that cater to a more upmarket audience. '''CentralWorld''', while built in 2002, was expanded in 2006 topping its nearby rival Siam Paragon as the largest shopping complex in Thailand (and among the largest in the world). Surrounding CentralWorld are the '''Gaysorn''', '''Isetan''', '''Narai Phand''', '''Peninsula Plaza''', '''ZEN''', and others, which together make the largest shopping promenade in Bangkok. Bring a well-filled wallet though.
+
+* {{buy | name=Amarin Plaza | alt=อัมรินทร์พลาซ่า | url=http://www.amarinplaza.com/ | email= | address=496-502 Phloen Chit Rd | lat=13.74353 | long=100.54131 | directions=BTS Chit Lom | phone=+66 2 256-9111 | tollfree= | fax= | hours=09:00-21:00 daily | price= | content=This impressive colonial-style shopping centre has five floors of high-end stores, selling fashion, furniture, jewellery, electronics, books and handicrafts. The fourth floor has a good food court, and even a spa, health centre and yoga studio.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{buy
+| name=Central Chidlom | alt=เซ็นทรัล ดีพาร์ทเม้นท์ สโตร์ - ชิดลม | url=http://www.central.co.th/ | email=
+| address=1027 Phloen Chit Rd | lat=13.74447 | long=100.54446 | directions=BTS Chit Lom
+| phone=+66 2 793-7777 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=The flagship store of the Central department stores and thus it is much more luxurious and prices are higher. Catering to affluent Thais and Western expats, it has good selections of pricey watches, cosmetics and clothes. There are also numerous eating options.
+}}
+
+[[File:CentralWorldInterior.jpg|250px|thumb|Interior of CentralWorld]]
+
+* {{buy
+| name=CentralWorld | alt=เซ็นทรัลเวิลด์ | url=http://www.centralworld.co.th | email=
+| address=999/9 Rama I Rd | lat=13.74668 | long=100.53910 | directions=BTS Chit Lom
+| phone=+66 2 635-1111 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=An enormous complex and the only shopping centre in Bangkok that can give the Paragon a run for the money in both style and size. It is the third largest shopping centre in the world by leasable floor space, and the second largest building in the world if you include the skyscraper on top of it. It's marketed as a middle-class shopping centre with prices cheaper than Siam Paragon. Lots of restaurants make this a good destination for lunch or dinner. The top floor has a supermarket and a multiplex. The large Isetan and ZEN department stores are also included in the complex, as are two book shops and plenty of photo and electronic stores.
+}}
+* {{buy
+| name=Erawan Bangkok | alt=เอราวัณกรุงเทพ | url=http://www.erawanbangkok.com/ | email=
+| address=494 Phloen Chit Rd | lat=13.74417 | long=100.54069 | directions=BTS Chit Lom
+| phone=+66 2 250-7777 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=Linked by skybridges with the Amarin Plaza and Gaysorn, this is another luxurious shopping centre with boutiques. Chic clothes stores are distributed at all four levels. The second level has an excellent tea room. Go to the lower lobby for food.
+}}
+* {{buy
+| name=Gaysorn | alt=เกษรพลาซ่า | url=http://www.gaysorn.com | email=
+| address=999 Phloen Chit Rd | lat=13.74519 | long=100.54074 | directions=BTS Chit Lom
+| phone=+66 2 656-1149 | tollfree= | fax=
+| hours=10:00-20:00 daily | price=
+| content=Gaysorn positions itself as Bangkok's premier luxury shopping mall: this is where you can get your fill of Armani, Gucci, Louis Vuitton and Tiffany. The top floors have a good selection of antiques and Thai handicrafts of high quality, but at fairly high prices too. Most Thais cannot afford these prices.
+}}
+* {{buy
+| name=Narai Phand | alt=นารายณ์ภัณฑ์ | url=http://www.naraiphand.com | email=
+| address=President Tower Arcade, 973 Phloen Chit Rd | lat=13.74533 | long=100.54137 | directions=BTS Chit Lom
+| phone=+66 2 656-0398 | tollfree= | fax=
+| hours=10:00-21:00 daily | price=
+| content=A Thai handicraft centre partly run by the government offering a wide array of traditional crafts, such as bronze objects, ceramics, lacquerware, silk and woodcarvings. Prices are fairly high and not negotiable, but clearly marked, so this is a good place to see what's on offer and find out baseline prices before hitting the markets. Narai Phand used to be on Ratchadamri Road, but this flagship store was unceremoniously demolished in 2008. Now it has relocated to a smaller location next to the Intercontinental Hotel.
+}}
+* {{buy
+| name=Peninsula Plaza | alt=เพนินซูล่าพลาซ่า | url= | email=
+| address=153 Ratchadamri Rd | lat=13.74193 | long=100.54033 | directions=BTS Ratchadamri
+| phone=+66 2 539-6723 | tollfree= | fax=
+| hours=10:00-21:00 daily | price=
+| content=Yep, another exclusive shopping centre that caters for moneyed Thais, rich expats and business travellers. The whole exterior has a European feeling. On sale are gems, diamonds, silverware, fabrics, antiques and art. The fourth floor is home to the International Dance Academy.
+}}
+* {{buy | name=ZEN | alt=เซ็น ดีพาร์ทเม้นท์ สโตร์ | url=http://www.zen.co.th/ | email= | address=CentralWorld, 4 Ratchadamri Rd | lat=13.74541 | long=100.53929 | directions=BTS Chit Lom | phone=+66 2 100-9999 | tollfree= | fax= | hours=10:00-22:00 daily | price= | content=ZEN is the hippest lifestyle department store of Bangkok. It is catering to affluent customers who care about design and don't mind to pay extra for it. The shop looks catchy, colourful and well-designed. Each of its six levels are based on a different theme and product category, such as cosmetics, fashion and sports wear.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+===Phloen Chit===
+
+* {{buy
+| name=All Seasons Place | alt=ออสซีซั่น เพลส | url=http://www.allseasonsplace.net | email=
+| address=87 Witthayu Rd (Wireless Rd) | lat=13.73905 | long=100.54827 | directions=BTS Phloen Chit
+| phone=+66 2 654-3888 | tollfree= | fax=
+| hours=09:00-18:00 daily | price=
+| content=Another elegant and large shopping centre. Four floors of the usual clothing boutiques, department stores, jewellers and antique shops. The food court on the second floor is good value
+}}
+* {{buy
+| name=The Promenade | alt=ศูนย์การค้านายเลิศ | url= | email=
+| address=11F, Nai Lert Tower, 2/4 Witthayu Rd | lat=13.74769 | long=100.54734 | directions=BTS Phloen Chit
+| phone=+66 2 267-8850 | tollfree= | fax=
+| hours=09:00-19:00 daily | price=
+| content=The Promenade is one of many shopping areas in Bangkok where you can buy just about everything from clothing to handicrafts. It is a three-story shopping mall with a modern and luxury decor. The second floor has a walkway to Swissotel Nai Lert Park Hotel.
+}}
+* {{buy
+| name=Central Embassy | alt= | url=http://centralembassy.com/ | email=
+| address=1031 Phloen Chit Rd | lat=13.743746650220755 | long=100.54658873580856 | directions=BTS Phleon Chit
+| phone=+66 2 119-7777 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=
+| content=The new flagship shopping mall of Thai retail giant Central Group, build on the site of the former British embassy, hence its name. Many of the big name luxury brands have branches here, and the basement is home to a food court. The Open House is a bookstore known for its pleasant interior design, with workspaces and coffee bars incorporated into the design.
+}}
+
+==Eat==
+
+{{eatpricerange|Under 100 baht|100-500 baht|Over 500 baht}}
+
+For Thai food with a twist, the hip district of Siam Square is the best place to go hunting. The shopping malls generally have a wide choice of chain stores where you can eat for mid-range prices. If you're on a budget, every mall that takes itself seriously at least has one food court. '''Soi Ton Son''', a sidestreet of Phloen Chit Road, is known as Bangkok's '''Little Italy''' with plenty of nice Italian restaurants. The best are both very good and reasonably priced (at least by Western standards).
+
+===Food courts===
+
+If you want cheap food ''and'' air conditioning, head into the upper-floor food court of any mall or department store. Food courts come in many varieties, from basic snack places to eclectic cuisine. Most food courts use some variation of a coupon system; unused coupons are always refunded. Some of the better ones include:
+
+* {{eat | name=Big C Food Court | url=http://www.bigc.co.th/en/stores/bigc/rajdamri/ | email= | address=5F, Big C, 97/11 Ratchadamri Rd | lat= | long= | directions=BTS Chit Lom | phone=+66 2 250-4888 | tollfree= | fax= | hours=09:00-23:00 daily | price=50 baht | content=New, bright, airy and very cheap with mostly Thai dishes as low as 20 baht. Payment with a stored-value card.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{eat | name=Central Food Hall | url=http://www.centralfoodhall.com/EN/ | email= | address=1F, Central Chidlom, 1027 Phloen Chit Rd | lat= | long= | directions=BTS Chit Lom, hidden behind the TOPS Supermarket in the same building as FoodLoft | phone=+66 2 655-7648(-52) | tollfree= | fax= | hours=09:00-22:00 daily | price=50 baht | content=It offers Thai fare (and English menus) at much cheaper prices than FoodLoft.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+[[File:Centralchitlomfoodcourt.jpg|300px|thumb|A luxurious food court]]
+
+* {{eat
+| name=FoodLoft | alt= | url=https://www.facebook.com/centralfoodloft | email=
+| address=7F, Central Chidlom, 1027 Phloen Chit Rd | lat= | long= | directions=BTS Chit Lom
+| phone=+66 2 793-7070 | tollfree=
+| hours=10:00-22:00 daily | price=150 baht
+| content=This chic dining venue with a hip and trendy black, metallic and red colour theme is large and popular among Central's visitors. This is one of the most upmarket food courts, and could even be described as a culinary experience on its own: eight cooking islands represent quality restaurants that serve different cuisines, including Thai, Japanese, Chinese, Korean, Italian, Malay and Vietnamese (dessert is also represented by one island). It is fairly expensive with most dishes close to 100 baht. Dinnertime at Fridays and Saturdays have live music. You receive a 1,000 baht voucher on entry and pay for what you've used on exiting.
+}}
+* {{eat
+| name=MBK Food Court | url=http://www.mbk-center.co.th/en | email=
+| address=5-6F, MBK Center, 444 Phaya Thai Rd | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 620-9000 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=50 baht
+| content=You might not expect it, but this is a really good find! Food court "The Fifth", as you might expect, is at the fifth floor, and has been refurbished. It has a couple of "cuisine islands" each featuring an assortment of food from a different country, including Indian, Indonesian, Italian, Japanese, Mexican and Thai food. Western, Asian, halal and vegetarian dishes from 50 baht up. Paying goes by an electronic card system, and you pay as you leave. The food court at the sixth floor is very cheap with less than 50 baht per serving. It is popular, but noisy, and serves tasty Thai food including some you have probably never heard of before. Payment is by chargeable card you buy first, and then get refunded with the unused amount when you leave.
+}}
+* {{eat
+| name=Siam Paragon Food Court | url=http://www.siamparagon.co.th/ | email=
+| address=1F, Siam Paragon, 991/1 Rama I Rd | lat= | long= | directions=BTS Siam
+| phone=+66 2 610-8000 | tollfree= | fax=
+| hours=10:00-22:00 daily | price=50-100 baht
+| content=Covers a large part of Siam Paragon's ground floor and it divided into three sections: general food court (pay by coupon), a more upmarket food court (pay by electronic card) and a take away counter. It is enormous with many stalls selling different kinds of food, such as Isaan, Thai, Vietnamese, Chinese and international.
+}}
+
+===Budget===
+
+* {{eat | name=Hongkong Noodle | url=http://www.hkn.co.th/ | email= | address=Siam Square Soi 10 | lat=13.74418 | long=100.53258 | directions=BTS Siam | phone=+66 2 115 1367 | tollfree= | fax= | hours=09:00-22:00 daily | price=50-100 baht | content=Serves up cheap and tasty ''wonton'' noodles, a selection of ''dim sum'' and more Cantonese favourites in modern, if utilitarian, surroundings complete with air conditioning and table service.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{eat
+| name=Ka-nom | url= | email=
+| address=266/8 Siam Square Soi 3 | lat=13.74509 | long=100.53298 | directions=BTS Siam
+| phone=+66 2 252-8520 | tollfree= | fax=
+| hours=10:00-20:00 daily | price=40 baht each
+| content=Macau/Portuguese-style egg tarts, also have cakes, pies, breads and croissants.
+}}
+
+===Mid-range===
+
+*{{eat
+| name=Greyhound Café | url=http://www.greyhoundcafe.co.th/ | email=
+| address=4F, Central Chidlom, 1027 Phloen Chit Rd | lat= | long= | directions=BTS Chit Lom
+| phone=+66 2 225-6964(-5) | tollfree= | fax=
+| hours=10:00-22:00 daily | price=300 baht
+| content=An minimalistic restaurant of concrete and brushed steel. On the menu is fusion, with food ranging from authentic Thai to Italian pasta to Elvis burgers. Mains are usually around 300 baht, although the lunch sets are cheaper. There's also a branch at Siam Center.
+}}
+* {{eat
+| name=Kabuki | url=http://www.kabukithailand.com | email=
+| address=1F, Siam Paragon, 99/1 Rama I Rd | lat= | long= | directions=BTS Siam
+| phone=+66 2 129-4351(-6) | tollfree= | fax=
+| hours=11:00-22:00 daily | price=450 baht
+| content=This Japanese restaurant chain, inspired by Japanese Kabuki theatre themes, was the first of its kind in Bangkok. It is more upmarket than its sister Uta-Andon, but still affordable if compared with luxury Japanese restaurants.
+}}
+*{{eat
+| name=La Monita Taqueria | url=http://www.lamonita.com/ | email=
+| address=Mahatun Plaza, 888/26 Phloen Chit Rd | lat= | long= | directions=BTS Phloen Chit
+| phone=+66 2 650-9581 | tollfree= | fax=
+| hours=Mon-Sat 11:30-22:00 | price=150 baht
+| content=This is one of the best Mexican restaurants in Bangkok, especially since Tacos and Salsa closed down. There salsas are delicious, as are the chips. Reservations are recommended as the place is very small and the tables are often booked. Also the tables and seats are small, so expect it to feel cramped although it does help the cozy atmosphere.
+}}
+* {{eat
+| name=No. 43 Italian Bistro | url= | email=
+| address=43 Soi Lang Suan | lat= | long= | directions=BTS Chit Lom
+| phone=+66 2 658-7444 | tollfree= | fax=
+| hours=06:00-00:00 | price=150-300 baht
+| content=A lovely Italian bistro that serves an à la carte breakfast, lunch and dinner. With quiet white wood floors, black and gold walls, and an illuminated open bar, the items are pleasantly affordable considering the restaurant's elegant ambiance. Quiet and reserved. Also offers great Thai food on request.
+}}
+* {{eat
+| name=Som Tam Nua | alt=Som Tam Paradise or Papaya Salad Restaurant | url= | email=
+| address=392/14 Siam Square Soi 5 | lat= | long= | directions=BTS Siam
+| phone=+66 2 251-4880 | tollfree= | fax=
+| hours=11:00-21:00 daily | price=200 baht
+| content=If Thai food isn't spicy enough or you have yet to sample ''som tam'' (raw papaya salad), then try this trendy yet friendly and very Thai restaurant specialising in northeastern [[Isaan]] food. For the full-on Isaan experience, order raw mango salad (ตำมะม่วง ''tam ma-muang''), spicy pork salad (ลาบหมู ''laap muu''), grilled chicken (ไก่ย่าง ''kai yang'') and sticky rice (ข้าวเหนียว ''khao niaw'') - which will cost less than 200 baht/head. English menu, two floors of seating. Warning: This is real Isaan food and hence is very spicy.
+}}
+* {{eat
+| name=Sunrise Tacos | url=http://www.sunrisetacos.com/ | email=
+| address=1F, Siam Paragon, 991 Rama I Rd | lat= | long= | directions=BTS Siam
+| phone=+66 2 229-4851 | tollfree= | fax=
+| hours=24 hours | price=200 baht
+| content=A Mexican grill restaurant with traditional favourites of nachos, tacos, burritos, enchiladas, fajitas and salads. The meals are fresh and there is 24 hour delivery available.
+}}
+
+===Splurge===
+
+* {{eat
+| name=Gianni | url=http://www.giannibkk.com/ | email=
+| address=34/1 Soi Ton Son | lat= | long= | directions=BTS Chit Lom, off Phloen Chit
+| phone=+66 2 252-1619 | tollfree= | fax=
+| hours=12:00-14:30, 18:00-22:30 daily | price=1,000-1,200 baht
+| content=One of Bangkok's best and most authentic Italian places. Formal but romantic atmosphere with shared couches, you'll want to dress up a little. The lunch sets cost 270/320 baht, with dinners considerably more.
+}}
+* {{eat | name=Gaggan | alt= | url=http://eatatgaggan.com | email=email-removed@example.invalid | address=68/1 Soi Lang Suan, Phloen Chit Rd | lat=13.7377 | long=100.5420 | directions=BTS Chit Lom | phone=+66 2 652-1700 | tollfree= | fax= | hours=18:00-23:00 daily | price=6,000 baht | wikipedia=Gaggan (restaurant) | wikidata=Q22080814 | lastedit=2017-08-19 | content=Opened in 2010 by Gaggan Anand, an Indian chef who wanted to refine Indian dining to the level of French cuisine. And he has succeeded. Gaggan was ranked as the best restaurant in Asia in 2015, 2016 and 2017 by Restaurant magazine. In 2017, it was even ranked as 7th in the entire world. Anand and his restaurant were featured in season 2 of the Netflix documentary series Chef's Table. A session in Gaggan takes three hours with 25 servings. The menu only gives pointers and icons to the servings, thus once served, you'll be surprised by the unique mix of tastes and shapes. Make a reservation at least one month in advance. If you want seats with a view of the kitchen, at least three months in advance.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+==Drink==
+
+===Coffee===
+
+Branches of '''Starbucks''' and the more local '''Black Canyon Coffee''' can be found in all the malls and even at the largest BTS stations.
+
+* {{drink
+| name=Kaldi | alt= | url=http://www.kaldi.co.th/ | email=email-removed@example.invalid
+| address=4F, MBK Center, 444 Phaya Thai Rd | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 626-0407 | tollfree=
+| hours=10:00-22:00 daily | price=50 baht
+| content=This popular Japanese coffee chain has a branch at MBK, and is an excellent way to refresh after all the shopping. They have the usual coffee, tea, smoothies, fruit juices and soft drinks, as well as small snacks. Have Wi-Fi.
+}}
+
+===Bars===
+
+Siam Square is not that well known for its nightlife, as shops tend to close about 22:00 and the area gets pretty silent afterwards. Most visitors head off to [[Bangkok/Sukhumvit|Sukhumvit]] or [[Bangkok/Silom|Silom]], but Siam Square does have some relaxing bars on offer.
+
+In the winter time (recursively defined in Thailand as "beer garden season"), popular beer gardens pop up in front of '''CentralWorld''', serving up cold beer, hot food and loud Thai pop.
+
+*{{drink
+| name=Brown Sugar | url= | email=
+| address=231/19-20 Sarasin Rd | lat= | long= | directions=BTS Ratchadamri
+| phone=+66 2 250-1826 | tollfree= | fax=
+| hours=Mon-Fri 11:00-14:00, 17:00-01:00, Sat-Sun 17:00-01:00 | price=
+| content=This place is known as one of Bangkok's better live jazz bars. The food and drinks are passable, but the people come here for the atmosphere, which is lively and relaxed. The interior is really chic, but expect to pay for it. Be careful to check the bill as the waiters are known to mess around with it.
+}}
+*{{drink | name=Hard Rock Cafe | url=http://www.hardrock.com/locations/cafes3/cafe.aspx?LocationID=4&MIBEnumID=3 | email= | address=424/3-6 Siam Square Soi 11 | lat= | long= | directions=BTS Siam | phone=+66 2 251-0797 | tollfree= | fax= | hours=Mon-Sat 09:00-19:00 | price= | content=Everyone knows the Hard Rock Cafe, and this is just like the other ones around the globe: rock 'n' roll music all night long, the typical Hard Rock Cafe merchandise and live bands every night. But this is the only one that has a beautiful tuktuk coming out of the exterior.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+===Nightclubs===
+
+There are a couple of after hours clubs in Rong Muang Soi 1, in the backstreets of Siam Square (access via Rong Muang Soi 5, off Rama I Road):
+
+==Sleep==
+
+{{sleeppricerange|Under 1,000 baht|1,000 baht to 4,000 baht|Over 4,500 baht}}
+Accommodation in almost all price ranges can be found within this area. Hotels in the Hualamphong Train Station area are covered in [[Bangkok/Yaowarat and Phahurat|Yaowarat and Phahurat]].
+
+===Budget===
+
+====Soi Kasemsan 1====
+
+Just at the foot of the National Stadium station, directly across from the stadium itself, is '''Soi Kasemsan 1''', a convenient and quiet lane filled with budget hotels. Most of the guest houses are along the left side of the street as you walk in from Rama I Road. The soi is close to Siam Square, and Jim Thompson's House is only one block away.
+
+[[Image:Whitelodge.jpg|350px|thumb|Typical room offered at Soi Kasemsan 1]]
+
+* {{sleep
+| name=Muangphol Mansion | url=http://www.muangpholmansion.com/ | email=
+| address=931/9 Soi Kasemsan 1 | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 219-4445 | tollfree= | fax=
+| hours= | price=800-1,100 baht
+| checkin= | checkout=
+| content=This guest house faces onto Rama I Road, but you have to enter from Soi Kasemsan 1. The ground floor has Internet terminals and a restaurant that is open 24 hours.
+}}
+* {{sleep
+| name=Reno Hotel | url= | email=
+| address=40 Soi Kasemsan 1 | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 215-0026-(7) | tollfree= | fax=
+| hours= | price=780-1,100 baht
+| checkin= | checkout=
+| content=A clean, remodelled hotel that has breakfast included. There is a nice pool in the nothing-fancy patio area. The rooms on the front are dark and a bit noisy. Rooms by the back or pool are very pleasant. The friendly staff provide laundry, checked luggage and a travel desk.
+}}
+*{{sleep
+| name=White Lodge | url= | email=
+| address=36/8 Soi Kasemsan 1 | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 216-8867 | tollfree= | fax=
+| hours= | price=600 baht
+| checkin= | checkout=
+| content=Probably one of the cheapest guest houses in the soi, and suitable for backpackers who just need a cheap room and no frills. It is clean though, and the rooms are fairly large in size. Also the staff are welcoming.
+}}
+
+===Mid-range===
+
+* {{sleep
+| name=A-One Inn | url=http://www.aoneinn.com/ | email=
+| address=25/13 Soi Kasemsan 1 | lat= | long= | directions=BTS National Stadium
+| phone=+66 2 215-3029 | tollfree= | fax=
+| hours= | price=1200-2000 baht
+| checkin= | checkout=
+| content=A decent guest house that is quite popular among backpackers that can afford a little more. A-One has a luggage room and Wi-Fi access for anyone toting their laptop (24 hours of access costs 100 baht for guests and 150 baht for walk-ins). The rooms are functional, if less than inspiring.
+}}
+* {{sleep
+| name=Bangkok City Inn | url=http://www.bangkokcityinnhotel.com/ | email=
+| address=43/5 Phetchaburi Soi 30 | lat= | long= | directions=Pratunam Pier or BTS Chit Lom
+| phone=+66 2 253-5373 | tollfree= | fax=
+| hours= | price=1,000-1,350 baht
+| checkin= | checkout=
+| content=A decent two-star hotel with air-conditioning, 24 hour reception and cable TV, but it lacks any internet service. The rooms are a little small and kind of dusty with old furniture. Also, some rooms barely have any view as the rooms face to a large building wall beside it. But the best is its location near Ratchaprasong. Breakfast is included.
+}}
+* {{sleep
+| name=Holiday Inn | url=http://www.holidayinn.com/hotels/us/en/bangkok/bkkpc/hoteldetail | email=
+| address=971 Phloen Chit Rd | lat= | long= | directions=BTS Chit Lom
+| phone=+66 2 656-1555 | tollfree= | fax=
+| hours= | price=3,730-6,700 baht
+| checkin= | checkout=
+| content=Contemporary Thai style, and surprisingly swanky for a Holiday Inn. It has a small but sufficient gym and pool.
+}}
+* {{sleep | name=Patumwan House | url=http://www.patumwanhouse.com/ | email= | address=22 Soi Kasemsan 1 | lat= | long= | directions=BTS National Stadium | phone=+66 2 612-3580(-99) | tollfree= | fax= | hours= | price=1,000-1,200 baht | checkin= | checkout= | content=This is mainly a residential apartment building with some studios or one-bedrooms for rent. There is a security card entry and elevator. It is definitely not a backpacker place.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Wendy House | url=http://www.wendyguesthouse.com/ | email=
+| address=36/2 Soi Kasemsan 1 | lat=13.748249 | long=100.529698 | directions=BTS National Stadium
+| phone=+66 2 214-1149 | tollfree= | fax=
+| hours= | price=1,100-1,650 baht
+| checkin= | checkout=
+| content=This hotel is very popular and seems to fill up quickly. International phones, phone cards and Internet are available in the lobby. The PCs are configured for English, Swedish and Japanese. Breakfast is included.
+}}
+* {{sleep
+| name=Holiday Inn Express | alt= | url= | email=
+| address= | lat=13.747294 | long=100.527678 | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=
+| lastedit=2022-10-12
+| content=
+}}
+
+===Splurge===
+
+* {{sleep | name=Grand Hyatt Erawan | url=https://bangkok.grand.hyatt.com | email= | address=494 Ratchadamri Rd | lat=13.743497 | long=100.540427 | directions=BTS Chit Lom | phone=+66 2 254-1234 | tollfree= | fax= | hours= | price=7,600-23,000 baht | checkin= | checkout= | content=A five-star hotel at five-star prices. If you are visiting the Erawan Shrine on the corner, you could take a look at the hotel. The lobby is very impressive. Spassos, a popular upscale lounge bar is located in the lower level. If there's more than one person per room, it is worth the extra 1,000 baht per night for the "club room" as you end up with a better concierge and free breakfast.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=InterContinental Hotel | url=http://bangkok.intercontinental.com | email=
+| address=973 Phloen Chit Rd | lat= | long= | directions=BTS Chit Lom
+| phone=+66 2 656-0444 | tollfree= | fax=
+| hours= | price=5,440-9,600 baht
+| checkin= | checkout=
+| content=The lobby of this hotel is among the most extravagant in Bangkok. Central location and all the facilities you'd expect at a hotel of this type.
+}}
+* {{sleep
+| name=Novotel | url=http://www.novotelbkk.com | email=
+| address=392/44 Siam Square Soi 6 | lat= | long= | directions=BTS Siam
+| phone=+66 2 209-8888 | tollfree= | fax=
+| hours= | price=3,500-12,000 baht
+| checkin= | checkout=
+| content=Novotel is a five-star hotel with 423 rooms and suites in the centre of Bangkok, conveniently next to the Siam stop on the BTS allowing for quick access to many destinations. As a five star-hotel, you can expect high comfort and a wide range of services and facilities, including room service and a pool. Wi-Fi available.
+}}
+* {{sleep
+| name=Anantara Siam Bangkok Hotel | alt= | url=http://siam-bangkok.anantara.com/ | email=email-removed@example.invalid
+| address=155 Rajadamri Road | lat=13.740948 | long=100.540271 | directions=
+| phone=+66 2 126 8866 | tollfree= | fax=
+| checkin= | checkout= | price=6,200-20,000 baht
+| lastedit=2017-02-02
+| content=Equipped with 354 rooms and suites, the hotel offers complimentary smart phones for guests. And Kasara Executive Lounge is pretty famous among business travelers.
+}}
+* {{sleep
+| name=Anantara Baan Rajprasong Bangkok Serviced Suites | alt= | url=http://rajprasong-bangkok.anantara.com/ | email=email-removed@example.invalid
+| address=3 Soi Mahardlekluang 3, Rajdamri Road Lumpinee, Pathumwan | lat=13.738854 | long=100.541213 | directions=Rajdamri BTS sky train station is 100 m from the Hotel.
+| phone=+66 2 264 6464 | tollfree= | fax=
+| checkin= | checkout= | price=5,300-7,400 baht
+| lastedit=2017-02-13
+| content=97 01 and 02 bedroom suites, A short walk away from Lumpini Park. offers an outdoor pool, a 24-hour front desk, free Wi-Fi and fitness center.
+}}
+* {{sleep
+| name=Conrad Bangkok | alt= | url=https://www.hilton.com/en/hotels/bkkcici-conrad-bangkok/ | email=
+| address=87 Wireless Road | lat=13.738668 | long=100.548340 | directions=
+| phone=+66 2 690 9999 | tollfree=
+| checkin= | checkout= | price=
+| wikipedia=Conrad Bangkok | wikidata=Q61897167
+| lastedit=2020-06-05
+| content=The hotel has 391 rooms and suites. There are also 6 restaurants and bars, a rooftop pool, spa and fitness center. The parking is free of charge.
+}}
+* {{listing
+   | type = sleep
+   | name = Sindhorn Midtown Hotel Bangkok
+   | url = https://www.sindhornmidtown.com/
+   | wikidata = Q111862981
+   | alt = 
+   | address = 68 Langsuan Road, Lumpini, Pathum Wan
+   | directions = 5-min walk from BTS Chit Lom (Exit 4) or BTS Ratchadamri (Exit 4)
+   | phone = +66 02 796 8888
+   | tollfree = 
+   | fax = 
+   | email = email-removed@example.invalid
+   | hours = 
+   | checkin = 15:00
+   | checkout = 12:00
+   | content = 5-star luxury hotel with 393 rooms and suites. Features an 18th-floor infinity pool, 5 dining outlets including Bangkok'78 Thai restaurant and ANJU Korean rooftop bar on the 31st floor. 
+   | price = THB 3,500+
+}}
+
+==Connect==
+
+* {{listing
+| name=True Urban Park | alt= | url= | email=
+| address=3F, Siam Paragon, 991 Rama I Rd | lat= | long= | directions=BTS Siam
+| phone=+66 2 610-8888 | tollfree=
+| hours=10:00-22:00 daily | price=50 baht/hr
+| content=Built by communication conglomerate TRUE at a cost of 30 million baht, this is not just an internet café, but a hip "lifestyle experience" that is also a flower shop and bookstore. It is complete with funky chairs, music listening stations, sonic bubbles hanging over your head and a live DJ playing.
+}}
+* {{listing
+| name=UCC Cafe City 21 | alt= | url=http://siamcenter.co.th/ | email=
+| address=1F, Siam Center, 989 Rama I Rd | lat= | long= | directions=BTS Siam
+| phone=+66 2 658-1716 | tollfree=
+| hours=09:00-21:00 daily | price=Free
+| content=Easily accessible at the ground floor of the Siam Center, this trendy and open café has free internet terminals available. On the menu are different varieties of coffee (including Japanese coffee) and desserts.
+}}
+
+==Go next==
+
+* '''[[Bangkok/Pratunam|Pratunam]]''' is 600 metres north of Ratchaprasong intersection with plenty of shopping centres, malls and markets.
+* The shopping spree also continues east, when Phloen Chit Road changes its name into '''[[Bangkok/Sukhumvit|Sukhumvit Road]]'''.
+
+{{routebox
+| image1=
+| imagesize1=22
+| directionl1=N
+| majorl1=[[Bangkok/Phahonyothin|Phahonyothin]]
+| minorl1=[[Bangkok/Pratunam|Pratunam]]
+| directionr1=S
+| majorr1=[[Bangkok/Sukhumvit|Sukhumvit]]
+| minorr1=
+
+| image2=
+| imagesize2=22
+| directionl2=W
+| majorl2=END
+| minorl2=
+| directionr2=E
+| majorr2=[[Bangkok/Thonburi|Thonburi]]
+| minorr2=[[Bangkok/Silom|Silom]]
+}}
+
+{{guidedistrict}}
+{{geo|13.744431|100.533139}}
+{{IsPartOf|Bangkok}}
+
+{{RelatedWikipedia|Siam Square|rel=y}}
+{{RelatedCommonsCat|Siam Square|rel=y}}

@@ -1,0 +1,434 @@
+{{pagebanner|Phahonyothin banner.jpg|pgname=Phahonyothin|caption=Chatuchak Park}}
+[[Image:Weekend market bangkok.jpg|thumb|350px|Souvenir stores at Chatuchak]]
+'''Phahonyothin''' ([[Thai phrasebook|Thai]]: พหลโยธิน) is centred around Phahonyothin Road, a major arterial road that starts at Victory Monument and runs parallel to and eventually merges with Viphavadi Rangsit Road in the north of [[Bangkok]]. Also spelled ''Phaholyothin'', ''Pahol Yothin'', and many other variations, it stretches northward all the way past the old Don Mueang Airport towards [[Rangsit]], [[Ayutthaya]], and (if you drive long enough) [[Chiang Rai]]. There are few sights that are actually worth it to come all the way up here for, but most tourists make a beeline for the Chatuchak Weekend Market.
+
+==Understand==
+
+Originally, Phahonyothin Road was named Prachathipatai Road (ถนนประชาธิปไตย) and it was just 22 kilometres, stretching from Victory Monument to Don Mueang Airport. Field Marshal Plaek Phibunsonhkhram extended the road north all the way north to [[Sing Buri]], and renamed it Phahonyothin Road in honor of General Phraya Pholphayuhasena, the second Prime Minister of Thailand (commonly known as Phot Phahonyothin). Later it was extended even further, all the way to the Burmese border for a length of 1,005 kilometres! This article doesn't stretch that long, as it only covers that part of Phahonyothin Road that is actually within the Bangkok Metropolitan Administration. But even then, Phahonyothin is a vast district by any means, stretching 30 kilometres from north to south.
+
+Until 2006, nearly all visitors to Thailand landed here at '''Don Mueang Airport'''. Don Mueang has been an important airline hub, and for a long time held the title of second busiest airport in Asia by passenger volume. The first commercial flights in Don Mueang Airport started in 1924; since then, the airport has been a commercial motor for the whole district, attracting many hotels and businesses. Because of this commercial activity, Bangkok mostly expanded northwards and Phahonyothin turned into one of the most developed suburbs of Bangkok. Many of Bangkok's residents live here and commute to downtown every day. Getting from the fringes to the southern part of Phahonyothin might take two hours or more, depending on traffic.
+
+While the northern part is barely attended by foreign visitors, the southern part has some major highlights. Shopping is ''the'' main activity here; a visitor hasn't been to Bangkok without visiting the huge '''Chatuchak Weekend Market''', the largest market in Southeast Asia with over 8,000 stalls. And while still off the beaten track to foreigners, '''Soi Ari''' turned into a hip artist-y neighbourhood with plenty of cheap dining options.
+
+With the opening of Suvarnabhumi Airport in 2006, Don Mueang Airport closed down completely for one year. After a big renovation, it was reopened in 2007 for non-connecting domestic flights, but still few airlines make use of it. The economic engine that Don Mueang used to be suddenly stopped working. In a snap, five-star hotels turned into two-star hotels and airport-related businesses moved out of the far north. Luckily, 30 kilometres south, commercial activity is still alive and kicking.
+
+==Get in==
+{{mapframe|staticmap=Phahonyothin-map.png}}
+{{Mapmask|13.7706,100.5477|13.7688,100.5507|13.7839,100.5591|13.7877,100.5611|13.7898,100.5614|13.7927,100.5616|13.7950,100.5612|13.7945,100.5657|13.7948,100.5670|13.7972,100.5670|13.7994,100.5674|13.7994,100.5697|13.7997,100.5720|13.8002,100.5728|13.8002,100.5737|13.8014,100.5755|13.8012,100.5772|13.8019,100.5807|13.8026,100.5816|13.8029,100.5831|13.8029,100.5849|13.8030,100.5882|13.8028,100.5908|13.8013,100.5966|13.8005,100.5981|13.8008,100.6003|13.8002,100.6019|13.8002,100.6088|13.7998,100.6147|13.8107,100.6198|13.8199,100.6252|13.8240,100.6275|13.8342,100.6312|13.8443,100.6368|13.8459,100.6389|13.8465,100.6402|13.8469,100.6427|13.8476,100.6476|13.8476,100.6482|13.8468,100.6479|13.8462,100.6490|13.8464,100.6500|13.8470,100.6522|13.8468,100.6530|13.8474,100.6554|13.8478,100.6568|13.8478,100.6573|13.8481,100.6574|13.8481,100.6577|13.8478,100.6578|13.8477,100.6586|13.8485,100.6589|13.8499,100.6582|13.8512,100.6581|13.8522,100.6584|13.8525,100.6613|13.8561,100.6631|13.8550,100.6642|13.8547,100.6648|13.8563,100.6671|13.8569,100.6693|13.8572,100.6719|13.8567,100.6751|13.8579,100.6770|13.8586,100.6803|13.8602,100.6814|13.8608,100.6824|13.8626,100.6835|13.8667,100.6842|13.8690,100.6857|13.8701,100.6856|13.8722,100.6847|13.8743,100.6845|13.8754,100.6850|13.8762,100.6863|13.8782,100.6877|13.8791,100.6886|13.8795,100.6897|13.8800,100.6900|13.8816,100.6895|13.8854,100.6903|13.8867,100.6922|13.8874,100.6914|13.8924,100.6916|13.8940,100.6920|13.8968,100.6923|13.8979,100.6924|13.9005,100.6906|13.9020,100.6902|13.9045,100.6885|13.9061,100.6876|13.9081,100.6871|13.9095,100.6870|13.9105,100.6857|13.9116,100.6837|13.9138,100.6839|13.9146,100.6854|13.9163,100.6868|13.9171,100.6875|13.9200,100.6871|13.9216,100.6873|13.9230,100.6879|13.9238,100.6884|13.9251,100.6886|13.9259,100.6893|13.9278,100.6894|13.9290,100.6898|13.9310,100.6897|13.9303,100.6674|13.9312,100.6410|13.9322,100.6397|13.9374,100.6398|13.9381,100.6249|13.9475,100.6250|13.9490,100.6245|13.9504,100.6224|13.9528,100.6172|13.9552,100.6128|13.9551,100.6067|13.9536,100.6067|13.9536,100.6043|13.9440,100.6057|13.9469,100.5993|13.9502,100.5917|13.9511,100.5891|13.9543,100.5751|13.9543,100.5732|13.9516,100.5678|13.8498,100.5438|13.8472,100.5381|13.8467,100.5376|13.8462,100.5362|13.8442,100.5339|13.8421,100.5317|13.8417,100.5311|13.8336,100.5220|13.8306,100.5188|13.8298,100.5175|13.8290,100.5168|13.8285,100.5158|13.8274,100.5157|13.8269,100.5153|13.8267,100.5144|13.8262,100.5135|13.8261,100.5132|13.8247,100.5132|13.8247,100.5127|13.8252,100.5125|13.8260,100.5120|13.8262,100.5110|13.8252,100.5106|13.8256,100.5095|13.8254,100.5092|13.8247,100.5092|13.8245,100.5101|13.8240,100.5101|13.8236,100.5094|13.8234,100.5088|13.8230,100.5082|13.8228,100.5076|13.8217,100.5076|13.8209,100.5070|13.8202,100.5068|13.8194,100.5063|13.8189,100.5064|13.8176,100.5068|13.8164,100.5063|13.8151,100.5121|13.8133,100.5153|13.8119,100.5165|13.8092,100.5173|13.8046,100.5176|13.8003,100.5166|13.7998,100.5220|13.7992,100.5250|13.7992,100.5259|13.7985,100.5269|13.7989,100.5288|13.7981,100.5323|13.7996,100.5332|13.7977,100.5371|13.7967,100.5367|13.7743,100.5277|13.7728,100.5297|13.7725,100.5305|13.7710,100.5325|13.7703,100.5333|13.7698,100.5342|13.7686,100.5354|13.7681,100.5362|13.7677,100.5366|13.7674,100.5372|13.7668,100.5375|13.7645,100.5410|13.7641,100.5413|13.7672,100.5432|13.7708,100.5476|13.7706,100.5477}}
+
+Phahonyothin is a major arterial road, and as many Bangkokians that live here work in downtown, there are plenty of ways to get in.  It is also the location of Bang Sue Grand Station, Bangkok's new central train station.
+
+===By train===
+{{marker|type=go|name=Bang Sue Train Station|lat=13.805|long=100.541667}} (สถานีกลางบางซื่อ ''Sathani Klang Bang Sue''; pronounced "bahng soo") is Bangkok's shiny new central station and the terminus of almost all long-distance train services in the country, although a few still trundle onward to the much more centrally located old central station at [[Hualamphong]].  It can be reached with the MRT Blue Line.
+
+Bang Sue is also the current terminus/starting point of SRT's commuter lines north towards [[Rangsit]] and west to [[Taling Chan]], although the intention is for these to eventually continue south towards the city core.
+
+===By public transit===
+
+====Skytrain====
+
+The Skytrain is an excellent way to get in and around Phahonyothin. The BTS '''Sukhumvit Line''' runs over Phahonyothin Road with the most important areas of the district covered. The line comes directly from [[Bangkok/Siam Square|Siam Square]] and [[Bangkok/Sukhumvit|Sukhumvit]]. If you're coming from [[Bangkok/Silom|Silom]], you must transfer from the Silom Line onto the Sukhumvit Line at Siam BTS station.
+
+The line passes '''Sanam Pao''', '''Ari''' and '''Saphan Khwai''', and stops at '''Mo Chit''', which is nearby the Chatuchak Weekend Market and the Northern Bus Terminal. At Mo Chit, the Skytrain intersects with MRT metro system Chatuchak Park, so you can easily continue your way from there to [[Bangkok/Ratchadaphisek|Ratchadaphisek]]. After '''Mo Chit''', the line goes further north along Phahonyothin Road to '''Wat Phra Sri Mahathat'''. In the near future, the line will be extended to Khu Khot station, outside the Bangkok city limits.
+
+====Metro====
+
+The metro is the most convenient way of getting to the Chatuchak Weekend Market or Bang Sue Grand Station. MRT station '''Kamphaeng Phet''' drops you right in front of the main entrance of Chatuchak, arguably the most interesting part of the market. '''Chatuchak Park''' MRT station also gets you there, but you still have to walk to the eastern entrance.
+
+===By bus===
+Bus travel in Phahonyothin is very troublesome. Getting from north to south can take you two hours or more, depending on traffic. The most important line is ordinary and air-conditioned '''Bus 59''', which runs 24 hours a day. It starts at Sanam Luang in [[Bangkok/Rattanakosin|Rattanakosin]] and passes by Ratchdamnoen Klang Road (for [[Bangkok/Khao San Road|Khao San Road]]) and Panfa Leelard pier, the western terminus of the Saen Saep Express Boat. It then continues through Lan Luang Road, Phetchaburi Road, and heads north along Phaya Thai Road, passing Victory Monument. From there, it goes all the way north along Phahonyothin Road passing the Chatuchak Weekend Market, Don Mueang Airport, and finally the Thammasat University campus in [[Rangsit]].
+
+===By taxi===
+
+Going by metered taxi is the most comfortable (and expensive) way to get in and around the district. It can be used for both short and long distances. Always insist on the meter. If the driver refuses, get out and get another taxi, as there is always another one waiting for you. A ride from Sukhumvit or Silom to Chatuchak Weekend Market shouldn't cost you more than 100 baht. If you're heading up north to Don Mueang Airport, expect a price in the 200-300 baht range, depending on traffic.
+
+==See==
+
+===Architecture===
+
+* {{see
+| name=Elephant Building |alt=| url= | email=
+| address=369/38 Phahonyothin Soi 26 | lat= | long= | directions=BTS Phahonyothin 24
+| phone=+66 2 937-3300 | tollfree= | fax=
+| hours= | price=
+|lastedit=2020-07-21| content=The Elephant Building is one of the quirkiest buildings of the world, and has even won awards for being one of the ugliest. This 32-floor high-rise is composed of three towers that are connected to each other on the upper floors. The shape clearly resembles a grey elephant, Thailand's national animal. It even has eyes, ears and tusks, so nothing is left to the imagination. The building is used for residential and commercial purposes, with a bank, a post office, an EFL school and various shops on the first couple of floors.
+}}
+
+===Museums===
+
+* {{see
+| name=Bangkok Butterfly Garden and Insectarium | alt=อุทยานผีเสื้อและแมลงกรุงเทพฯ | url= | email=
+| address=Kamphaeng Phet 3 Rd | lat= | long= | directions=MRT Chatuchak Park or BTS Mo Chit
+| phone=+66 2 272-4359(-60) | tollfree= | fax=
+| hours=Tue-Sun, hols 08:30-16:30 | price=Free
+| content=This insect garden is split in four main sections. The first section is an area with touch-screen computers that give an introduction to the garden. The second is a mini-theatre where a presentation is given on insects and the ecological system they are a part of. The third section is an exhibition room that shows the breeding of insects and butterfly embryos. And finally, the last section is a large cage that displays more than 500 butterflies of 20 different kinds. The garden simulates the insects' natural habitat with rocks, shady ferns, wild flowers and a waterfall.
+}}
+* {{see
+| name=Children's Discovery Museum | alt=พิพิธภัณฑ์เด็ก | url= | email=
+| address=810 Kamphaeng Phet 4 Rd | lat=13.803163 | long=100.551362 | directions=across the road from Chatuchak Weekend Market
+| phone=+66 2 615-7333(-102) | tollfree=
+| hours=Tue-Fri 09:00-18:00, Sat-Sun 10:00-19:00 | price=50-70 baht
+| wikidata=Q5098070
+| content=Discovery and interactive museums are the new hype in Bangkok, and this Children's Museum is no exception. The construction was completed in 2001 and completed in time to celebrate the 60th birthday anniversary of HM Queen Sirikit. It is a large complex with eight galleries with 123 exhibits and activities, spread over three buildings and one outdoor space. The goal is to learn children in a fun way about human life, science, culture, society, nature and the environment, and there is an exhibition in honor of HM Queen Sirikit. While mostly catering to Thai families, foreigners can bring their children as well.
+}}
+* {{see
+| name=Museum of Contemporary Art | alt=พิพิฒภัณฑ์ศิลปะไทยร่วมสมัย | url=http://www.mocabangkok.com | email=
+| address=499/50 Viphavadi Rangsit Rd | lat=13.8517 | long=100.5628 | directions=Taxi from BTS Mo Chit
+| phone=+66 2 953-1005(-7) | tollfree= | fax=
+| hours=Tue-Sun 10:00-18:00 | price=180 baht
+| content=Five floors house a collection of hundreds of pieces of painting and sculpture illustrating the development of Thai art since Western art concepts were introduced. There are also special collections on European Victorian era painters as well as Chinese and Japanese artwork.
+}}
+* {{see
+| name=Philatelic Museum | alt=พิพิธภัณฑ์และห้องสมุดตราไปรษณียากร | url= | email=
+| address=2F, Metropolitan Postal Bureau, 2 Phahonyothin Rd | lat=13.7939 | long=100.5491 | directions=BTS Saphan Khwai, behind Samsen Nai Post Office
+| phone=+66 2 271-2439 | tollfree= | fax=
+| hours=Wed–Sun 08:30-16:30 | price=Free
+| content=This museum displays the history of the Thai postal service and the development of Thai stamps throughout history. The first Thai stamps were issued during the reign of King Rama V in the late nineteenth-century. Also on display are stamps from other countries that are a member of the Universal Postal Union. There is a library with books about stamps, and you can buy stamps at the ground floor of the building. Next to the museum is a room that looks and acts like a post office of the past. In front of the building you'll find Thai and foreign postal boxes from various periods.
+}}
+* {{see
+| name=Royal Thai Air Force Museum | alt=พิพิธภัณฑ์กองทัพอากาศ | url= | email=
+| address=171 Phahonyothin Rd | lat=13.9196 | long=100.6220 | directions=Taxi from BTS Wat Phra Sri Mahathat
+| phone=+66 2 534-1853 | tollfree= | fax=
+| hours=Daily 09:00-16:00 | price=Free
+|lastedit=2020-07-21| content=An oddball collection of planes and helicopters ranging from WW1 era biplanes to a JAS Gripen jet fighter with some being the last of their kind. You can get inside some exhibits. English signage has improved over the years and now narrates also RTAF history. There is a gift shop and a canteen serving very cheap Thai food.
+}}
+* {{see
+| name=The State Railway Hall of Fame | alt=หอเกียรติภูมิรถไฟ | url= | email=
+| address=Kamphaeng Phet 3 Rd | lat= | long= | directions=MRT Chatuchak Park or BTS Mo Chit; it is on the W side of Chatuchak Park
+| phone=+66 8 1615-5776 | tollfree= | fax=
+| hours=Tue-Fri, 06:00-12:00; Sat-Sun, 06:00-14:00 | price=
+| content=This is a privately-run railway museum with steam engines, train models and miniature trains on display that show the history of Thai railways since the late nineteenth-century. The museum has been established by Sanpasiri Viryasiri in 1990, and is now managed by his son, Chulsiri Viryasiri. He runs it with full dedication and on purpose the whole project is solely paid for with donations. The future of the museum hangs in the balance, as the State Railway of Thailand is trying to reclaim the land in order to turn it into a public dog park.
+}}
+
+===Parks===
+
+[[Image:Chatuchak park.jpg|350px|thumb|Chatuchak Park]]
+
+* {{see
+| name=Chatuchak Park | alt=สวนจตุจักร | url= | email=
+| address=Phahonyothin Rd | lat= | long= | directions=MRT Chatuchak Park or BTS Mo Chit
+| phone=+66 2 272-4575 | tollfree= | fax=
+| hours=05:00-08:00 daily | price=Free
+| content=Chatuchak Park is one of the older public parks in Bangkok, located on land that was donated by the State Railway of Thailand in 1975. The construction of the park took five years and was completed in 1980. The park basically is a long strip of green land right beside Phahonyothin Road. It is surrounded by an artificial lake that runs along the park with many bridges crossing it. There are nine pieces of ASEAN sculptures that enhance the character of the park.
+}}
+* {{see
+| name=Queen Sirikit Park | alt=สวนสมเด็จพระนางเจ้าสิริกิติ์ | url= | email=
+| address=Kamphaeng Phet 2 Rd | lat= | long= | directions=MRT Kamphaeng Phet or BTS Mo Chit
+| phone= | tollfree= | fax=
+| hours=05:00-20:00 daily | price=Free
+| content=This park was built to commemorate the 60th birthday anniversary of HM Queen Sirikit in 1992. A big pool in the park contains three fountains and a fine collection of both Thai and foreign lotuses.
+}}
+* {{do
+| name=Wachirabenchatat Park | alt=สวนวชิรเบญจทัศ | url= | email=
+| address=Kamphaeng Phet 3 Rd | lat= | long= | directions=north of Queen Sirikit Park and Chatuchak Park
+| phone= | tollfree= | fax=
+| hours=05:00-21:00 daily | price=Free
+| content=This large park used to be the golf course of the State Railway of Thailand. Bicycle rental, paid parking and eating possibilities are outside the northern entrance of the park. It has a large kids playgrounds in the middle, as well as a kids pool and sports facilities.
+}}
+
+==Do==
+
+*{{do
+| name=Major Cineplex Ratchayothin |alt=| url=http://www.majorcineplex.com/ | email=
+| address=234/2 Phahonyothin Rd | lat= | long= | directions=BTS Ratchayothin; at the intersection of Phahonyothin Road and Ratchadaphisek Road
+| phone=+66 2 421-6606 | tollfree= | fax=
+| hours=Mon-Wed 10:30-00:00, Thu-Sun 10:00-00:00 | price=150 baht
+|lastedit=2020-07-21| content=Another branch of the Major Cineplex line of cinemas. The ticket office is on the second floor, the movies play at the fifth and sixth floors. It is a large cinema with all the new Hollywood releases. Thai movies are also showed and are subtitled in English.
+}}
+
+==Learn==
+
+* {{listing
+| name=BaiPai Cooking School | alt=โรงเรียนสอนทำอาหารไทยใบพาย | url=http://www.baipai.com | email=
+| address=8/91 Ngam Wongwan Rd | lat= | long= | directions=BTS Sena Nikhom, then taxi
+| phone=+66 2 561-1404 | tollfree= | fax=
+| hours=Mon-Sat 09:30-13:30, 13:30-17:30 | price=2,200 baht
+|wikidata=|lastedit=2020-07-21| content=Participants will get to learn and enjoy the cooking lessons with genuine and traditional Thai recipes which are properly and accurately transferred together with secrets, tips and tricks. Their van will pick you up from your hotel or location in Bangkok, because it's not easy to find. Instructors are fun and informative, and you get a souvenir printed photo (and one is even emailed to you). If you take the morning class, you still have the rest of the day for sightseeing.
+}}
+
+==Buy==
+===Chatuchak Weekend Market===
+
+[[Image:Chatuchak-map.png|600px|thumb|Map of Chatuchak]]
+
+Northern Bangkok's biggest draw is the '''Chatuchak Weekend Market''' (จตุจักร, also "Jatujak" or even "JJ", Sa-Su 09:00-18:00, +66 2 272-4441), an incredibly vast, 35-acre indoor and outdoor market that has more than 8,000 vendors selling anything and everything under the sun. To put that number in perspective, if you browsed every stall one minute each, non-stop for eight hours on every Saturday and Sunday, it would take you around two months to visit them all! A good rule of thumb is to buy immediately if you spot something interesting, as you will never find that same stall again.
+
+After World War II, the market was established around '''Sanam Luang''' in [[Bangkok/Rattanakosin|Rattanakosin]], but when it got out of hand, it was moved to the north of Bangkok in 1978. Now it has 200,000 visitors a day who together spend around 30 million baht! Chatuchak has a fairly good mix of local residents and foreign tourists. It started out as a market for cheap bargains, but over the years has also become a haven for specialist shops that charge a little more.
+
+Getting there is easy, just go to '''Mo Chit''' station by Skytrain or get off at '''Kamphaeng Phet''' station by metro (Chatuchak Park MRT station is also an option, but Kamphaeng Phet station immediately drops you off at the southwestern most interesting part of the market). The market is only opened on Saturdays and Sundays, and opens at 09:00, so get there early to beat the crowds and the heat. The market officially closes at 18:00, but slowly becomes less interesting after 16:00. Keep an eye on your belongings here as pickpockets work in the crowds, and avoid Chatuchak on rainy days as the roofs and drains here aren't quite up to a tropical downpour.
+
+You can imagine that orientation here is a world of it its own; the only recognisable landmark is the '''Clock Tower''' in the middle of the complex, so you might want to meet there in case you get lost. In theory, the market is divided into 26 numbered sections depending on types of goods sold, but in practice you'll quickly get lost in its maze of 69 sois and dozens of other roads. For an extra detailed map of Chatuchak you can buy ''Nancy Chandler's Map of Bangkok'' at '''Teak House Art''' in section 2 to help you better navigate around the area.
+
+Just describing what's on sale could fill a whole page. Giving an extensive description of all sections is nearly impossible, but a rough grouping into 10 categories can be made. These groupings should only be used as a rough guideline, as the goods sold overlap between sections and some sections are hard to even characterise at all; especially section 2 is a mixed bag with products as diverse as home decoration, used clothing, furniture, handicrafts and plants. The following grouping can be made:
+
+* Antiques (section 26)
+* Arts (section 7)
+* Books (section 1 and 27)
+* Ceramics (section 17 and 19)
+* Clothing (section 10, 12, 14, 16, 18, 20, 21 and 23)
+* Handicrafts (section 8, 22, 24 and 25)
+* Home decoration (section 2)
+* Pets (section 9, 11, 13 and 15)
+* Plants (section 3 and 4)
+* Used clothing (sections 5 and 6)
+
+The '''pets section''' has a cute appearance with lots of puppies and bunnies on sale, but is particularly controversial, as many of these shops are a front for the trade of protected (and even endangered) animals under the counter. Most of these animals are smuggled in from other countries in the region, and Chatuchak serves as a hub for private animal collectors and others interested in exotic hornbills, snakes, turtles or anything else you could think of. These practices are not as visible as they used to be, following a number of crackdowns. A single crackdown in 2003 found 5,000 illegal exotic animals on sale at the market, though often only the deal is negotiated here with the handover done elsewhere. If you don't want to see crocodiles on sale in small cages or see live cockfights take place, you might want to skip the pets section.
+
+[[Image:Material Sale.jpg|thumb|350px|Many different kinds of fabrics and silk]]
+
+Chatuchak is especially a good place for buying all kinds of traditional Thai handicrafts, silk and antiques. A lot of these stores are congregated in the southwestern part with prices are much lower than in [[Bangkok/Silom|Silom]]. [[Haggling]] is expected for every small item you buy, but generally you won't get more than 150 baht off the price. Antiques shopping is fun, but pretty much all on sale are fakes, as genuine antiques require a permit to be taken out of the country.
+
+The area around section 27 is good for daily necessities. There are toilets, a smoking area, several ATMs and you can change money there. Food stalls are abound, they are lined up along the western, southern and eastern side of the main road. Expect the usual Thai dishes such as pad thai and Isaan food.
+
+Meanwhile, other entrepreneurs have tried to cash in on the hype and opened their own markets surrounding the Chatuchak Weekend Market:
+Other markets in the area include:
+
+* {{buy
+| name=Bon Marché Market Park | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=
+| lastedit=2020-06-07
+| content=A center for Thai sweets]], fresh and dried food, fruits and vegetables, including ready-to-eat meals.}}
+
+* {{buy
+| name=Chatuchak Plaza | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The two big downsides of the Chatuchak Weekend Market is that the heat is unbearable at times and that it's only opened in weekends. Chatuchak Plaza seeks to combat these complaints: it gives a similar experience as the Chatuchak Weekend Market, but is open every day of the week and is fully air-conditioned. It does a fairly good job, but when walking here you start to miss the chaos of the real thing.}}
+
+* {{buy
+| name=JJ Day & Night | url= | email=
+| address=Kamphaeng Phet 2 Rd | lat= | long= | directions=opposite Kamphaeng Phet 2 Road from Chatuchak Weekend Market
+| phone=+66 2 618-4442 | tollfree= | fax=
+| hours=Mon-Thu 10:00-20:00, Fri-Sun 10:00-21:00 | price=
+| content=A fairly large shopping mall, JJ Day and Night really lacks character. The corridors are fairly small and there's a lot of budget clothing shopping to be done. A large share of the action happens outside.}}
+
+* {{buy
+| name=JJ Mall | alt= | url= | email=
+| address=588 Kamphaeng Phet 2 Rd | lat= | long= | directions=north of Chatuchak Weekend Market, past the Chatuchak Plaza
+| phone=+66 2 618-3333 | tollfree=
+| hours=10:00-21:00 daily | price=
+| content=This large air-conditioned shopping mall is well-developed and looks professional. Each floor has different goods on sale: the ground floor has handicrafts, paintings and home decorations; the first floor has clothing, accessories and jewellery; and the second floor has health products and a large food court.
+}}
+
+* {{buy
+| name=Or Tor Kor Market | alt=ตลาด อ.ต.ก., also known as Aw Taw Kaw Market or Marketing Organisation for Farmers (MOF) Market | url= | email=
+| address=Kamphaeng Phet Rd | lat= | long= | directions=MRT Kamphaeng Phet exit 3
+| phone= | tollfree= | fax=
+| hours=06:00-20:00 daily | price=
+| content=Right next to Chatuchak, far fewer tourists make it to the best place in Bangkok to buy high-quality plants and food produce straight off the farm. Prices are a bit higher than at small neighbourhood markets, because Or Tor Kor is cleaner and its products are better quality. There's also a food market that is definitely worth a visit.}}
+
+* {{buy
+| name=Prachaniwet 1 Market | alt= | url= | email=
+| address= | lat= | long= | directions=On Thetsaban Songkhro Road, not far from Bon Marché Market Park
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=
+| lastedit=2020-06-07
+| content=A wet market, operated by the Bangkok Metropolitan Administration (BMA).}}
+
+* {{buy
+| name=Ratchadaphisek night market | alt= | url= | email=
+| address= | lat= | long= | directions=At the Ratchada-Lat Phrao intersection.
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=
+| lastedit=2020-06-07
+| content=A large night market. }}
+
+* {{buy
+| name=Ratchayothin Market | alt= | url= | email=
+| address= | lat= | long= | directions=Next to Major Cineplex Ratchayothin
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=
+| lastedit=2020-06-07
+| content=A night market.}}
+
+===Other shopping===
+* {{buy | name=Central Plaza Ladprao | alt= | url=http://www.centralplaza.co.th/index.php | email= | address=1693 Phahonyothin Rd, Chatuchak | lat=13.81625 | long=100.56116 | directions=Ha Yaek Lat Phrao BTS station | phone= | tollfree= | hours= | price= | image=Cosmetics shops at Central Plaza Ladprao.jpg | wikidata=Q5060214 | lastedit=2020-03-01 | content=Huge mall with a good food court on the basement level and a phenomenal selection of cosmetics on the first floor.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+==Eat==
+
+{{eatpricerange|Under 100 baht|100-500 baht|Over 500 baht}}
+
+Northern Bangkok's hippest place to eat is the area around Phahonyothin Soi 7, better known as '''Soi Ari''' (or ''Aree''). More restaurants can be found in the nearby Rama VI Soi 30, which is also known as '''Soi Ari Samphan'''. Many musicians and artists migrated into this neighbourhood and the bars and restaurants cater to this audience. Just off Ari BTS station, these busy streets are divided into their own sois, with Ari Soi 1 featuring a bustling market packed with food stalls and the trendier/more expensive joints around Soi 2 and 3.
+
+===Budget===
+
+There are a variety of street food vendors at Phahonyothin Soi 7 (Soi Ari). Just off the BTS and around the corner on Soi Ari are a multitude of street stalls selling some of Bangkok's best street food, from Chinese-style wonton noodles, Isaan specialities such as som tam, larb, gai yaang, as well as pad thai, Thai desserts and stands that can whip up basically the entire repertoire of Thai cuisine, all for around 20-30 baht per dish.
+
+* {{eat
+| name=Delicious Beef Noodles, Soi Ratchakru | alt=ก๋วยเตี๋ยวเนื้อรสเด็ด ซอยราชครู | url= | email=
+| address=1159 Phahonyothin Rd | lat= | long= | directions=BTS Ari, just N of Soi 5
+| phone=+66 93 463 6646 | tollfree=
+| hours=Daily | price=50 baht
+| content=Two neighbouring, simple and locally very popular eateries. They have dedicated lunch customers seven days a week. Mains just under 50 baht, they have very simple but delicious menus, but only in Thai. Pointing will do.
+}}
+* {{eat
+| name=Pad Thai Aree | alt=ผัดไทย อารีย์ | url= | email=
+| address= | lat= | long= | directions=Soi between Phahonyothin Soi 6 and 8
+| phone=+66 2 270-1654 | tollfree= | fax=
+| hours=Daily, 10:00-20:00 | price=45-95 baht
+| content=This small, unassuming shophouse is owned by a friend of the royal family (note the picture of the princess on the wall), and serves up some delectable pad Thai (and many variations) at slightly more than street stall prices.}}
+* {{eat
+| name=Pathe | url= | email=
+| address=1130/6-7 Phahonyothin Rd | lat= | long= | directions=MRT Phahon Yothin, corner of Phahonyothin Rd, Lat Phrao Rd, & Viphavadi Rangsit Rd
+| phone=+66 2 938-4995 | tollfree= | fax=
+| hours=Daily, 10:00-01:00 | price=50-120 baht
+| content=Pathe is the Thai equivalent of a 1950s-era American-style diner. The atmosphere is great with a classic record player providing the music. There are pictures on the wall of music stars and performers of the 1950-70s. Serves up some tasty food as well.}}
+* {{eat
+| name=Thanee Khao Moo Daeng | alt=ร้านข้าวหมูแดง-หมูกรอบธานี | url= | email=
+| address= 1161-3 Soi Phahonyothin 5 Alley Phahonyothin Rd | lat=13.777368 | long=100.543622 | directions=BTS Ari
+| phone=+66 2 278-3987 | tollfree= | fax=
+| hours=Daily, 08:00-17:00 | price=50 baht
+| content=A no-frills eatery serving the classic Thai-Chinese dish Khao Moo Daeng, with some of the crispiest pork belly in Bangkok. A popular lunch spot for the local office workers, but does not see many tourists, so don't expect any English from the staff. That being said, their menu has pictures you can point to so staff know what you want.}}
+
+===Mid-range===
+* {{eat
+| name=Baan Puengchom | alt=บ้านพึงชม | url= | email=
+| address=38/1 Phahonyothin Soi 7 | lat= | long= | directions=Small soi opposite Ari Soi 2 and Ari Soi 3
+| phone=+66 2 279-4204 | tollfree= | fax=
+| hours=Daily, 12:00-22:00  | price=150 baht
+| content=In a big garden with some rabbits, it is possible to eat inside (with air-conditioning) or outside. It is often full, so if you don't make a reservation, you'll probably be eating outdoors. The surroundings couldn't be better, the food is fine, and prices are decent.}}
+* {{eat
+| name=Basilico | alt=Formerly Arancini | url= | email=
+| address=Baan Yosawadi Bldg, 34 Phahonyothin Soi 7 | lat= | long= | directions=BTS Ari
+| phone=+66 2 619-8188 | tollfree= | fax=
+| hours=Daily, 11:30-14:30, 18:00-23:00 | price=300 baht
+| content=The third branch of this Italian food franchise. It has especially enticing pizzas and a good selection of decently priced wines (glass and bottle) to help you get rid of that leftover Chang taste from the afternoon. Try the Rianata.}}
+* {{eat
+| name=Lao Lao | alt=เหลา เหลา | url= | email=
+| address=1271/6-7 Phahonyothin Rd | lat= | long= | directions=Between Soi 7 and 9
+| phone=+66 2 271-4260 | tollfree= | fax=
+| hours= | price=
+| content=Chinese-style seafood restaurant that is always bustling well into the wee hours of night. Not much on atmosphere or service, but the crowds can attest that the food is terrific and the price is right. English menus are available, but as it is a very local restaurant, it may be helpful to go with a Thai friend.}}
+* {{eat
+| name=Pladib Restaurant | alt=ร้านอาหารปลาดิบ | url=https://www.pladibrestaurant.com/ | email=
+| address=1/1 Areesampan Soi 7, Rama VI Rd | lat= | long= | directions=At the corner of Ari Samphan Soi 7, a 20 min walk from BTS Ari or a short motorbike/tuk-tuk ride
+| phone=+66 2 279 8185 | tollfree= | fax=
+| hours=Daily, 18:00-00:00 | price=300 baht
+| content= Surprisingly chic setting and menu, drawing in a constant crowd of Bangkok hipsters and "Indie" music fanatics, this restaurant cum bar features live bands on weekends. It is a happening bar with a creative menu focusing on fresh fish prepared in some creative fusion styles. A bit more of a splurge for this neighbourhood, with dishes running far into the triple digits.}}
+* {{eat
+| name=Suan Kularb | alt=สวนกุหลาบ | url= | email=
+| address=162 Rama VI Soi 30 | lat= | long= | directions=10-15 minute walk from BTS Ari or a short motorbike/tuk-tuk ride
+| phone=+66 2 617-0425 | tollfree= | fax=
+| hours=Daily, 11:00-23:00  | price=80-300 baht
+| content=An Ari neighbourhood institution, hugely popular with both neighbourhood locals and downtown dwellers in the know. Features a surprisingly vast menu of Thai and Chinese dishes, priced at approximately 80-150 baht per dish (though seafood is remarkably more expensive). The staff is not always efficient, and speaks little English, but the menu is translated and has pictures.}}
+* {{eat
+| name=T-House | url= | email=
+| address=33 Phahonyothin Soi 5 | lat= | long= | directions=BTS Ari, 50m down the soi on the left
+| phone=+66 2 270-1309 | tollfree= | fax=
+| hours=Mon-Fri, 11:00-14:00, 17:00-22:00; Sat-Sun, 11:00-22:00 | price=250 baht
+| content=This is a nice Vietnamese restaurant. It shares an inside courtyard with Dragon Palace, the Chinese mid-range restaurant next-door. There are parking facilities, it is clean and has a good service. Try the Saigon crab soup.}}
+
+==Drink==
+Several bars aimed at young Thais have sprung up at the '''Or Tor Kor''' farmer's market area, near Chatuchak. A stone's throw from the Kamphaeng Phet MRT station (exit 1) are at least 20 small pubs, bars and restaurants that operate every day of the week.
+
+*{{drink
+| name=Ari Bar | alt=Aree Babar | url= | email=
+| address=36/6 Phahonyothin Soi 7 | lat= | long= | directions=BTS Ari
+| phone=+66 2 279-7560 | tollfree= | fax=
+| hours= | price=
+| content=This is a simple bar that caters to those living in the area. It is a bit quirky with eclectic music and drinks. The sign actually says "Aaari babar".}}
+*{{drink
+| name=Lesla | url=http://www.lesla.com/ | email=
+| address=Chit Chat Club, Chok Chai 4 Soi 58 | lat= | long= | directions=MRT Lat Phrao
+| phone=+66 2 618-7191 | tollfree= | fax=
+| hours=Sat, 19:00-01:00 | price=150 baht
+| content=Lesla is a growing community of lesbians in Bangkok that organises events to meet each other. Every Saturday night, a weekly get-together is held in the Chit Chat Club in the Lat Phrao neighbourhood.}}
+* {{drink
+| name=Tawandang German Brewery Ramintra | alt=Rong Beer Yereman, German Beer Hall | url=http://www.tawandang.com/ | email=
+| address=645 647 Pradit Manutham Road | lat= | long= | directions=
+| phone=+66 2 944-5131(-2) | tollfree=
+| hours=Daily, 17:00-01:00 | price=
+| content=This is the second branch of this popular German microbrewery (the first branch is at Rama III Road near Silom). It is mostly popular among upper middle-class Thais. There's good food at reasonable prices, and a good stage show with many acts and fun music. It is a stretch to find it, as it is far off from Phahonyothin Road, but the trip is worth it. Most taxis will know this place, just ask for the "Rong Beer Yereman" (German Beer Hall) and they should understand. Reservations are recommended, especially on weekends.
+}}
+
+==Sleep==
+
+{{sleeppricerange|Under 1,000 baht|1,000 baht to 2,500 baht|Over 2,500 baht}}
+
+There are many accommodation options within a fifteen minute drive off the old Don Mueang airport.
+
+===Budget===
+* {{sleep
+| name=Bansabai Hostel | url=http://www.bansabaihostel.com | email=
+| address=8/137 Moo 3, Soi Sahakon 15, Lat Phrao Soi 71 | lat= | long= | directions=
+| phone=+66 2 932-9200 | tollfree= | fax=
+| hours= | price=700-800 baht
+| checkin= | checkout=
+| content=This "hostel" is not really a hostel, more like a three-star hotel. It is unbelievably hard to find as it is deep in the sois of Lat Phrao, and about 16km from Victory Monument! So budget in some money for long taxi rides. The English skills of the staff are not that good, but no wonder, as this is far off in a quiet residential neighbourhood. At least they try all they can, and are very responsible and hospitable. You get a lot of service for your money: a huge room, that is very clean, a balcony, air-con, pool, fridge, cable TV, room service, and a cheap mini bar.}}
+
+* {{sleep
+| name=Matini Hostel Grand Station |alt=มาที่นี่โฮสเทล | url= | email=
+| address=6 31-32 แขวงพญาไท Phaya Thai | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=Dorm 350-400
+| checkin= | checkout=
+| lastedit=2024-03-04 | content=New building. Bed light, international power plug, 2 hooks, curtain (lower and upper beds), giant locker (easy 80L, need padlock), shower (soap, real hot water), water fountain, fridge, coffee machine, free luggage storage. Laundry wash 40, dry 30 (2F).}}
+
+===Mid-range===
+* {{sleep
+| name=Amari Don Muang Airport | url=http://www.amari.com/donmuang/ | email=
+| address=333 Chert Wudthakas Rd | lat= | long= | directions=
+| phone=+66 2 566-1020 | tollfree= | fax=
+| hours= | price=1,100-6,725 baht
+| checkin= | checkout=
+| content=This luxury hotel is beside Don Mueang Airport and even connected to its terminal buildings by an enclosed overhead walkway. Since the opening of Suvarnabhumi Airport, the quality has gone down steadily though. While still a good hotel, breakfast, service, and rooms are less impressive than before. Three restaurants closed down and there's only one left now, and breakfast is not included by default. There's still a good pool though.}}
+* {{sleep
+| name=Rama Gardens | url=http://www.ramagardenshotel.com | email=
+| address=9/9 Viphavadi Rangsit Rd | lat= | long= | directions=
+| phone=+66 2 561-0022 | tollfree= | fax=
+| hours= | price=1,600-4,400 baht
+| checkin= | checkout=
+| content=A large and pleasant hotel. Rooms are spacious, comfortable and clean. Also has an elegant lobby, nice front gardens, and a large breakfast. It is mostly useful if you're taking off from Don Mueang Airport (or maybe if you want to stay closer to Ko Kret).}}
+
+===Splurge===
+
+* {{sleep
+| name=Centara Grand at Central Plaza Ladprao Bangkok | alt=Formerly Sofitel Centara Grand | url=http://www.centarahotelsresorts.com/centaragrand/cglb/ | email=
+| address=1695 Phahonyothin Rd | lat=13.8178 | long=100.5600 | directions=MRT Phahon Yothin
+| phone=+66 2 541-1234 | tollfree= | fax=
+| checkin= | checkout= | price=3,500-8,000 baht
+| content=Far from downtown, but at least close to a convention centre, shopping centre, and easily accessed from the expressway and metro. It is probably the best digs in this part of town.
+}}
+
+==Connect==
+
+Getting online in Phahonyothin is not as easy as in other districts. Luckily, there is a free Wi-Fi hotspot available near '''S&P''' at the ground floor of the '''Shinawatra Tower III''' (1011 Viphavadi Rangsit Rd, at Phahon Yothin MRT station).
+
+==Go next==
+
+* Just follow Phahonyothin Road to the north as the concrete jungle continues in [[Rangsit]]. It has huge shopping malls and a hypermodern temple complex.
+* Phahonyothin is already a pretty exotic part of Bangkok, but if you want a more serene experience, try [[Ko Kret]].
+* In the weekdays, when Chatuchak Weekend Market is closed, more cheap shopping is to be had in [[Bangkok/Pratunam|Pratunam]].
+* [[Bangkok/Siam Square|Siam Square]], Bangkok's modern commercial core, full of glitzy malls
+
+{{routebox
+| image1=
+| imagesize1=22
+| directionl1=N
+| majorl1=END
+| minorl1=
+| directionr1=S
+| majorr1=[[Bangkok/Sukhumvit|Sukhumvit]]
+| minorr1=[[Bangkok/Pratunam|Pratunam]]
+
+| image2=
+| imagesize2=22
+| directionl2=N
+| majorl2=END
+| minorl2=
+| directionr2=S
+| majorr2=[[Bangkok/Yaowarat and Phahurat|Yaowarat and Phahurat]]
+| minorr2=[[Bangkok/Ratchadaphisek|Ratchadaphisek]]
+}}
+
+{{guidedistrict}}
+{{IsPartOf|Bangkok}}
+{{geo|13.84441|100.57915|zoom=12}}

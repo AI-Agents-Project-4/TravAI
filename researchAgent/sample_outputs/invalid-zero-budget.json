@@ -1,0 +1,27 @@
+{
+  "request_id": "invalid-zero-budget",
+  "status": "error",
+  "generated_at": "2026-12-02T21:09:08Z",
+  "currency": "USD",
+  "advisories": [],
+  "flights": [],
+  "lodging": [],
+  "activities": [],
+  "ground_transport": [],
+  "feasibility": {
+    "budget": 0.0,
+    "estimated_minimum_total": null,
+    "verdict": "unknown",
+    "reasoning": "Not computed."
+  },
+  "gaps": [
+    {
+      "category": "other",
+      "reason": "Request rejected before any search: budget must be greater than zero"
+    }
+  ],
+  "notes": [
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Invalid request: budget must be greater than zero"
+  ]
+}

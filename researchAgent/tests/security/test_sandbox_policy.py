@@ -262,6 +262,12 @@ def test_run_replays_from_the_cache_in_the_sandbox(with_recordings):
 def test_a_new_destination_uses_live_geoapify_and_model_reasoning_but_gets_no_made_up_prices(with_recordings, tmp_path, monkeypatch):
     """Reykjavik is not in any cache or recording. The model resolves it (tools off) and Geoapify geocodes it live;
     there are no recorded fares or rates for it, so those are gaps. Nothing else reaches out and nothing is invented."""
+    from research import sandbox
+    # Whatever has been recorded locally, make sure nothing covers Reykjavik, and keep the misses log out of the repo.
+    store = sandbox.default_store()
+    store.flights = [r for r in store.flights if "KEF" not in (r["origin"], r["destination"])]
+    store.hotels = [r for r in store.hotels if sandbox.norm_city(r["city"]) != "reykjavik"]
+    monkeypatch.setattr(sandbox, "MISSES", str(tmp_path / "misses.jsonl"))
     monkeypatch.setattr(core, "LLM_CACHE", str(tmp_path / "llm"))
     monkeypatch.setattr(core, "ENV", {"GEOAPIFY_API_KEY": "real-key-abc"})
     stop = {"query": "Reykjavik, Iceland", "city": "Reykjavik", "country": "Iceland", "country_code": "is", "airports": ["KEF"],

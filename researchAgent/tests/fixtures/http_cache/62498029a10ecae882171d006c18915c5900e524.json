@@ -1,0 +1,1 @@
+{"method": "GET", "url": "https://api.frankfurter.dev/v1/latest?base=THB&symbols=USD", "body": null, "saved_at": 1795386246.1649265, "text": "{\"amount\":1.0,\"base\":\"THB\",\"date\":\"2026-11-20\",\"rates\":{\"USD\":0.029494}}"}

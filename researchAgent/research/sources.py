@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 import html
+import os
 import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 from typing import Optional
 
-from . import sandbox
+from . import core as _core, sandbox
 from .core import ApiError, CacheMiss, data_mode, http, secret
 from .security.network_policy import host_is_live
 
@@ -112,6 +113,47 @@ def route(a: tuple, b: tuple, mode: str, offline: bool) -> Optional[dict]:
     return {"distance_km": round(pr["distance"] / 1000, 1), "duration_minutes": round(pr["time"] / 60)}
 
 
+def matrix_request_credits(n_src: int, n_tgt: int) -> int:
+    """Geoapify's published credit cost for one Route Matrix request: max(s, t) x min(s, t, 10). Ignores the small
+    surcharge for very long distances. A formula, not a number Geoapify reports."""
+    return max(n_src, n_tgt) * min(n_src, n_tgt, 10)
+
+
+def _matrix_request(src: list, tgt: list, mode: str) -> tuple:
+    body = {"mode": mode, "sources": [{"location": [lon, lat]} for lat, lon in src],
+            "targets": [{"location": [lon, lat]} for lat, lon in tgt]}
+    return "https://api.geoapify.com/v1/routematrix", body
+
+
+def matrix_is_cached(src: list, tgt: list, mode: str) -> bool:
+    """True when this exact matrix request is already on disk, so asking again costs no credits."""
+    url, body = _matrix_request(src, tgt, mode)
+    return os.path.exists(os.path.join(_core.HTTP_CACHE, _core._key("POST", url, body) + ".json"))
+
+
+def route_matrix(src: list, tgt: list, mode: str, offline: bool) -> list:
+    """Geoapify Route Matrix: distance and time from every source to every target in one request.
+
+    `src` and `tgt` are lists of (lat, lon); at most 1,000 cells (len(src) * len(tgt)) per request. Returns
+    cells[i][j] = {"distance": metres, "time": seconds}, or None where no route exists (and for i, j that are the same point).
+    Costs about max(s, t) * min(s, t, 10) Geoapify credits. Cached by request, so a repeat is free."""
+    if len(src) * len(tgt) > 1000:
+        raise ValueError(f"route matrix of {len(src)} x {len(tgt)} cells is over Geoapify's 1,000-cell limit")
+    url, body = _matrix_request(src, tgt, mode)
+    q = urllib.parse.urlencode({"apiKey": secret("GEOAPIFY_API_KEY", offline)})
+    d = http("POST", f"{url}?{q}", body, offline=offline)
+    grid = d.get("sources_to_targets") or []
+    out = []
+    for i in range(len(src)):
+        row = []
+        for j in range(len(tgt)):
+            c = grid[i][j] if i < len(grid) and j < len(grid[i]) else None
+            row.append({"distance": float(c["distance"]), "time": float(c["time"])}
+                       if c and c.get("distance") is not None and c.get("time") is not None else None)
+        out.append(row)
+    return out
+
+
 # ---------- State Dept advisories ----------
 
 LEVELS = {1: "normal", 2: "caution", 3: "reconsider", 4: "do_not_travel"}
@@ -127,7 +169,9 @@ def advisories(offline: bool) -> list[dict]:
             continue
         desc = re.sub(r"<[^>]+>", " ", html.unescape(item.findtext("description") or ""))
         out.append({"country": m.group(1).strip(), "level": LEVELS[int(m.group(2))], "level_num": int(m.group(2)),
-                    "summary": re.sub(r"\s+", " ", desc).strip()[:500], "link": item.findtext("link") or "",
+                    "summary": re.sub(r"\s+", " ", desc).strip()[:500],
+                    "text": re.sub(r"\s+", " ", desc).strip()[:20000],   # full advisory, for advisory_regions.parse_regions
+                    "link": item.findtext("link") or "",
                     "title": title})
     return out
 
