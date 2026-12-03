@@ -33,7 +33,6 @@ export type ScheduledItem = {
    * Estimated minutes to get here from the previous item, or from the hotel
    * for the day's first item. Rounded up by the planner. Absent when there's
    * no travel before it, or the day was edited since the planner timed it.
-   * (Proposed in the contract; the backend doesn't send it yet.)
    */
   travel_minutes?: number;
   /** "unknown_location": a place has no coordinates, so it's a long default. */
