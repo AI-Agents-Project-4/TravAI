@@ -129,6 +129,21 @@ Synthetic data is **never a silent fallback**: with no recordings and no choice,
 - **Use it for:** unit tests, CI, checking the pipeline and the schema end to end. **Do not** use it for the live demo or for
   any claim about real prices or agent accuracy.
 
+### Sample outputs for the rest of the team (`sample_outputs/`)
+
+Committed, ready-made research outputs for all 13 cases in `tests/test_cases.json`, so the backend and frontend can build
+against the agent with no keys, CLI, network or recordings. Flights and hotels are synthetic (visibly fake); places,
+advisories and transport are replayed from the committed cache. **See `sample_outputs/README.md`** for the case list, what
+each case tests, how to read prices (`basis` differs by category) and known caveats. Regenerate with:
+
+```bash
+python3 scripts/make_sample_outputs.py [case-id ...] [--out DIR]    # offline, free, about 15 s for all cases
+```
+
+The script (`scripts/make_sample_outputs.py`) forces `TRAVAI_SANDBOX_DATA=synthetic`, clears `TRAVAI_ALLOW_NETWORK`, runs
+`run(..., offline=True)` per case, drops `_`-prefixed keys, and writes `index.json`. A case the cache cannot answer is
+reported as SKIPPED. It never uses `sandbox_data/`, so nothing recorded from Ignav or SerpApi can leak into the files.
+
 ### Recording and refilling data
 
 ```bash
@@ -227,6 +242,86 @@ US State Dept RSS feed, matched by country name. Levels map to `normal`, `cautio
 `map_data_reliability` is set to `poor` for Level 4 with conflict language, `uncertain` for Level 3 or 4, else `good`.
 A destination with no matching entry is recorded as a gap, never assumed safe.
 
+**Areas inside a country** (`research/advisory_regions.py`). The advisory text often singles out places that are worse than
+the country level, for example "Do Not Travel to the Nairobi neighborhoods of Eastleigh and Kibera due to risk of crime".
+The parser finds sentences that start with "Do not travel to", "Reconsider travel to" or "Exercise increased caution in/near"
+and copies the area and the "due to" reason into `advisories[].regions[]`:
+
+```json
+{"level": "do_not_travel", "area": "the Nairobi neighborhoods of Eastleigh and Kibera",
+ "reason": "risk of crime and kidnapping", "mentions_destination": true}
+```
+
+- Plain regular expressions, no model, so nothing is invented: `area` is text copied from the advisory (cleaned of hidden
+  characters, capped at 200 characters, at most 12 per country). The advisory text is untrusted web content and is only
+  matched, never obeyed (product rule 6).
+- A sentence about the whole country (its area is the country name, or the advisory's own headline) is not an area.
+  "Do not travel to these areas" names nothing and is skipped.
+- `mentions_destination` is true when the area text names one of the trip's cities. When it is, the run also adds a note.
+  It can still mean only part of the city, so the UI must show `area`, never only a flag.
+- `level` is the advisory's wording for that area, so it can be stricter than the country level (a `caution` country with
+  a `do_not_travel` area). The UI should warn on the strictest level it shows, then let the user proceed (product rule 4).
+- Limits: names are free text and are not geocoded, so there is no map layer. Only the State Department feed is read.
+  In the cached feed, 54 of 218 countries have at least one area (73 areas in all). A country whose advisory lists areas
+  in a form the patterns do not know (for example bullet lists after a bare heading) returns fewer areas than the page shows;
+  `source_url` always points to the full text.
+
+### Distances between places (`research/distances.py`)
+Every activity and lodging option has a `location` (`lat`, `lng`). Two tools turn that into distances:
+
+1. **`distance_to_center_km`, on every item, free.** Straight-line km to the centre of the nearest stop, rounded up to 0.1.
+   Computed in every run with no API call. Use it to group activities by area and to spot a far-out hotel. It is **not** a
+   travel distance: roads are about 1.2 to 2 times longer (more for short hops).
+2. **`distance_matrix`, on demand, spends Geoapify credits.** Distance (km) and time (minutes) between every pair of points.
+   For the planner, on the shortlist it is actually considering, not on every candidate.
+
+```python
+from research.distances import matrix_for_items, distance_matrix, estimate_credits
+
+day = [a for a in output["activities"] if a["id"] in todays_ids]       # items need an `id` and a `location`
+m = matrix_for_items(day, mode="walk")                                  # modes: walk, drive, bicycle (road) or transit (estimate only)
+m["ids"]          # row and column order
+m["km"][i][j]     # from ids[i] to ids[j]; None when there is no road route
+m["minutes"][i][j]
+m["method"]       # "road" (Geoapify) or "estimate" (see below). Show "about" for estimates.
+m["credits_used"], m["note"]
+estimate_credits(40, 40)   # what a road matrix of this size would cost, before you spend it
+```
+
+- **Road method:** Geoapify Route Matrix, one POST per block of up to 31 x 31 points (the API's limit is 1,000 cells per
+  request). Cost is about `max(s, t) x min(s, t, 10)` credits per request: 30 x 30 is about 300 credits, 40 x 40 is about
+  730, 90 x 90 is about 2,900. The free plan has **3,000 credits a day shared by every run, test and teammate**, so keep the
+  list to a day's shortlist. Answers are cached on disk by request, so asking again is free.
+- **Credit cap:** `max_credits` (default 1000) limits one call. Over the cap it makes no request and returns the estimate,
+  saying why. Only requests that are not already cached count, and `credits_used` is what was really spent (0 for a replay).
+- **Daily ledger** (`research/credit_ledger.py`, `scripts/credits.py`). Every real matrix request is appended to
+  `credit_ledger.jsonl` (gitignored, this machine only) at its formula cost, so we know where we stand before Geoapify's
+  dashboard updates. A matrix is refused (estimate returned, reason in `note`) when it would eat into the daily limit
+  minus a reserve. Defaults: `GEOAPIFY_DAILY_CREDITS=3000`, `GEOAPIFY_CREDIT_RESERVE=500` (held back for places, geocoding
+  and routing, which are not counted). "Today" is the UTC day.
+
+  ```bash
+  python3 scripts/credits.py show                       # recorded today, what is left for matrices
+  python3 scripts/credits.py add 120 --note "Fernando's run"   # credits spent elsewhere (teammates share the key)
+  python3 scripts/credits.py add -40 --note "dashboard says less"   # correct drift once the dashboard updates
+  python3 scripts/credits.py history 7
+  ```
+
+  It counts matrices only, one machine only, and the formula's cost, not Geoapify's reported charge: read it as a floor and
+  reconcile with the dashboard.
+- **Never raises on Geoapify trouble.** No key, a cache miss while offline, a quota error or the per-trip budget all return
+  the estimate with the reason in `note`. Check `method`.
+- **Estimate method:** straight line x a detour factor, at 4 km/h walking and 25 km/h driving, rounded up (product rule 1).
+  The factor is 2.1 under 0.5 km, 2.0 under 1 km, 1.7 under 2 km and 1.5 beyond, because short hops detour far more than long ones.
+  It is set above the worst case in a live Geoapify walking matrix of 992 pairs across central Paris (2026-11-29; the real
+  matrix is kept in `tests/fixtures/geoapify_matrix_paris_walk.json` and a test checks the estimate never undercuts it). One
+  city, walking only: expect the estimate to run about 40% above the road distance on average, and recheck it before relying
+  on it elsewhere. Free, offline
+  and instant, and the only option for `transit`, since Geoapify has no transit routing for most cities.
+- Each request counts against the per-trip HTTP limit (`Limits.max_http_calls`) when called inside a `run()`.
+- Not in the default output: a full matrix for 90 activities would be 8,100 cells and the whole day's credits. The planner
+  (`backend/app/agents/planner/`, Jake) decides which places to measure.
+
 ### Feasibility
 `estimated_minimum_total` = cheapest flights + a lodging baseline + food/local transport + driving/rental where relevant.
 - Lodging uses the median of the 6 cheapest nightly prices per city, times nights, times rooms.
@@ -300,6 +395,9 @@ source, and offline mode handles that explicitly.
 ```
 schema/research_output.schema.json   output contract for the planner
 research/
+  credit_ledger.py  local tally of Geoapify credits spent on matrices (see scripts/credits.py)
+  distances.py    distance_to_center_km on every item, plus the on-demand distance matrix
+  advisory_regions.py  sub-country areas parsed from advisory text
   agent.py        pipeline: resolve, flights, lodging, advisories, transport, feasibility
   activities.py   places, enrichment, day trips, pricing layers 3-4, opening hours
   pricing.py      pricing layers 1-2, price parsing, Wikivoyage index and matching

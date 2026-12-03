@@ -13,6 +13,14 @@ from .security.fetch_guard import BlockedURL, check_link_shape
 from .security.network_policy import network_allowed
 import hashlib
 
+
+def with_scheme(url: Optional[str]) -> Optional[str]:
+    """OSM `website` tags often lack a scheme ('www.example.org'). Assume http (sites redirect to https); blank becomes None."""
+    url = (url or "").strip()
+    if not url:
+        return None
+    return url if re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", url) else "http://" + url
+
 from .pricing import WikivoyageIndex, haversine_m, make_price, name_score, now_iso, price_for, parse_price_text
 
 CATEGORIES = ["culture", "history", "food", "nightlife", "nature", "outdoors", "shopping", "museum", "tour",
@@ -366,7 +374,7 @@ def build_activities(stop: dict, offline: bool, target_cur: str, fx: Callable, n
             layer, ambiguous, pnote = "category_estimate", False, "no published price found"
         raw = (p.get("datasource") or {}).get("raw") or {}
         osm_type = {"n": "node", "w": "way", "r": "relation"}.get(raw.get("osm_type"))
-        link = p.get("website") or (f"https://www.openstreetmap.org/{osm_type}/{raw['osm_id']}" if osm_type and raw.get("osm_id") else None)
+        link = with_scheme(p.get("website")) or (f"https://www.openstreetmap.org/{osm_type}/{raw['osm_id']}" if osm_type and raw.get("osm_id") else None)
         if not link and p.get("_wv_page"):
             link = "https://en.wikivoyage.org/wiki/" + urllib.parse.quote(p["_wv_page"].replace(" ", "_"))
         provider = "wikivoyage" if p.get("_wv_page") else "geoapify_osm"

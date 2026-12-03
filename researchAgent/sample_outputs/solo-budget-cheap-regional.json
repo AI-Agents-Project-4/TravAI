@@ -1,0 +1,4034 @@
+{
+  "request_id": "solo-budget-cheap-regional",
+  "status": "ok",
+  "generated_at": "2026-12-02T21:09:06Z",
+  "currency": "USD",
+  "advisories": [],
+  "flights": [
+    {
+      "id": "fl-synthetic-c204",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "CDG",
+          "depart_at": "2027-02-12T05:00:00",
+          "arrive_at": "2027-02-12T12:38:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB3245"
+        },
+        {
+          "from": "CDG",
+          "to": "DOH",
+          "depart_at": "2027-02-12T14:52:00",
+          "arrive_at": "2027-02-12T18:51:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB7846"
+        },
+        {
+          "from": "DOH",
+          "to": "MEX",
+          "depart_at": "2027-02-12T20:54:00",
+          "arrive_at": "2027-02-12T12:04:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB7913"
+        },
+        {
+          "from": "MEX",
+          "to": "MIA",
+          "depart_at": "2027-02-16T17:20:00",
+          "arrive_at": "2027-02-16T20:48:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA3011"
+        },
+        {
+          "from": "MIA",
+          "to": "LAX",
+          "depart_at": "2027-02-16T23:39:00",
+          "arrive_at": "2027-02-16T21:50:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA223"
+        },
+        {
+          "from": "LAX",
+          "to": "ORD",
+          "depart_at": "2027-02-16T23:33:00",
+          "arrive_at": "2027-02-17T02:42:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA2222"
+        }
+      ],
+      "duration_minutes": 986,
+      "stops": 4,
+      "cabin": "economy",
+      "price": {
+        "amount": 290.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-c204f126071586f4de05c4e7",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 3
+    },
+    {
+      "id": "fl-synthetic-d82c",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "LAX",
+          "depart_at": "2027-02-12T09:30:00",
+          "arrive_at": "2027-02-12T09:15:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD1770"
+        },
+        {
+          "from": "LAX",
+          "to": "MEX",
+          "depart_at": "2027-02-12T10:36:00",
+          "arrive_at": "2027-02-12T13:38:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD9363"
+        },
+        {
+          "from": "MEX",
+          "to": "AMS",
+          "depart_at": "2027-02-16T08:10:00",
+          "arrive_at": "2027-02-16T16:46:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD428"
+        },
+        {
+          "from": "AMS",
+          "to": "ORD",
+          "depart_at": "2027-02-16T18:03:00",
+          "arrive_at": "2027-02-16T14:14:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD8826"
+        }
+      ],
+      "duration_minutes": 612,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 367.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-d82cfaa92dfa78825719827f",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-1e84",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "MEX",
+          "depart_at": "2027-02-12T05:30:00",
+          "arrive_at": "2027-02-12T08:17:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD4511"
+        },
+        {
+          "from": "MEX",
+          "to": "ORD",
+          "depart_at": "2027-02-16T11:40:00",
+          "arrive_at": "2027-02-16T16:27:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA6562"
+        }
+      ],
+      "duration_minutes": 454,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 422.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-1e8417e6b52b4a152d21c32f",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    },
+    {
+      "id": "fl-synthetic-ea6e",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "DOH",
+          "depart_at": "2027-02-12T20:10:00",
+          "arrive_at": "2027-02-13T07:08:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD8250"
+        },
+        {
+          "from": "DOH",
+          "to": "NLU",
+          "depart_at": "2027-02-13T09:03:00",
+          "arrive_at": "2027-02-13T00:49:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD6324"
+        },
+        {
+          "from": "NLU",
+          "to": "MIA",
+          "depart_at": "2027-02-16T12:40:00",
+          "arrive_at": "2027-02-16T16:25:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA2920"
+        },
+        {
+          "from": "MIA",
+          "to": "ORD",
+          "depart_at": "2027-02-16T17:39:00",
+          "arrive_at": "2027-02-16T18:39:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA7032"
+        }
+      ],
+      "duration_minutes": 638,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 211.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-ea6ed4199d76e587a4fd3c03",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-8dc0",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "MAD",
+          "depart_at": "2027-02-12T17:10:00",
+          "arrive_at": "2027-02-13T01:12:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9105"
+        },
+        {
+          "from": "MAD",
+          "to": "NLU",
+          "depart_at": "2027-02-13T03:26:00",
+          "arrive_at": "2027-02-12T22:09:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA3183"
+        },
+        {
+          "from": "NLU",
+          "to": "DFW",
+          "depart_at": "2027-02-16T17:20:00",
+          "arrive_at": "2027-02-16T20:08:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD3000"
+        },
+        {
+          "from": "DFW",
+          "to": "ORD",
+          "depart_at": "2027-02-16T22:44:00",
+          "arrive_at": "2027-02-17T00:41:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD9063"
+        }
+      ],
+      "duration_minutes": 740,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 236.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-8dc0bd090482e62eab7d608d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-c6c9",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "ORD",
+          "to": "NLU",
+          "depart_at": "2027-02-12T19:10:00",
+          "arrive_at": "2027-02-12T21:54:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD443"
+        },
+        {
+          "from": "NLU",
+          "to": "ORD",
+          "depart_at": "2027-02-16T19:00:00",
+          "arrive_at": "2027-02-16T23:44:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC3172"
+        }
+      ],
+      "duration_minutes": 448,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 301.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-c6c9d5f06a0775183e34ec3c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 1
+    }
+  ],
+  "lodging": [
+    {
+      "id": "ho-synthetic-04ef",
+      "name": "Synthetic Hotel 5297",
+      "type": "hotel",
+      "location": {
+        "lat": 19.4117,
+        "lng": -99.15871
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.4,
+      "review_count": 1496,
+      "price": {
+        "amount": 38.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 152.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-04ef07cce9c9136f82d9",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.6
+    },
+    {
+      "id": "ho-synthetic-350b",
+      "name": "Synthetic Hotel 4094",
+      "type": "hotel",
+      "location": {
+        "lat": 19.43765,
+        "lng": -99.16465
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.8,
+      "review_count": 4527,
+      "price": {
+        "amount": 123.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 492.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-350b133194a50d278d7d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.4
+    },
+    {
+      "id": "ho-synthetic-cc60",
+      "name": "Synthetic Hotel 9590",
+      "type": "hotel",
+      "location": {
+        "lat": 19.45393,
+        "lng": -99.1721
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.0,
+      "review_count": 754,
+      "price": {
+        "amount": 188.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 752.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-cc60df00e04fb1b751a4",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.8
+    },
+    {
+      "id": "ho-synthetic-f5e8",
+      "name": "Synthetic Hotel 4956",
+      "type": "hotel",
+      "location": {
+        "lat": 19.41033,
+        "lng": -99.20487
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.3,
+      "review_count": 833,
+      "price": {
+        "amount": 100.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 400.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-f5e8185ba2ceea13b769",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 8.0
+    },
+    {
+      "id": "ho-synthetic-b73a",
+      "name": "Synthetic Hotel 7843",
+      "type": "hotel",
+      "location": {
+        "lat": 19.40987,
+        "lng": -99.16271
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.6,
+      "review_count": 1350,
+      "price": {
+        "amount": 100.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 400.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-b73a133fce8d9a1d04d7",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.0
+    },
+    {
+      "id": "ho-synthetic-06cd",
+      "name": "Synthetic Hotel 5190",
+      "type": "hotel",
+      "location": {
+        "lat": 19.43047,
+        "lng": -99.14376
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.7,
+      "review_count": 1751,
+      "price": {
+        "amount": 172.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 688.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-06cd426dac7e428bf7bb",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "ho-synthetic-caed",
+      "name": "Synthetic Hotel 7699",
+      "type": "hotel",
+      "location": {
+        "lat": 19.40048,
+        "lng": -99.159
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 5.0,
+      "review_count": 794,
+      "price": {
+        "amount": 98.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 392.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-caed51a65f60352ce8ac",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.5
+    },
+    {
+      "id": "ho-synthetic-5b3f",
+      "name": "Synthetic Hotel 6408",
+      "type": "apartment",
+      "location": {
+        "lat": 19.41227,
+        "lng": -99.16306
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 3.9,
+      "review_count": 1209,
+      "price": {
+        "amount": 67.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 268.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-5b3fbf37780741b8853d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.9
+    },
+    {
+      "id": "ho-synthetic-5866",
+      "name": "Synthetic Hotel 9427",
+      "type": "hotel",
+      "location": {
+        "lat": 19.42087,
+        "lng": -99.1273
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 3.7,
+      "review_count": 2676,
+      "price": {
+        "amount": 31.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 124.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-5866eec7908975b629f4",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "ho-synthetic-e2f1",
+      "name": "Synthetic Hotel 8288",
+      "type": "hotel",
+      "location": {
+        "lat": 19.46561,
+        "lng": -99.13236
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.3,
+      "review_count": 5569,
+      "price": {
+        "amount": 167.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 668.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-e2f1ee3727a68c2077fa",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.7
+    },
+    {
+      "id": "ho-synthetic-1e56",
+      "name": "Synthetic Hotel 8399",
+      "type": "hotel",
+      "location": {
+        "lat": 19.40455,
+        "lng": -99.08809
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.2,
+      "review_count": 4899,
+      "price": {
+        "amount": 42.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 168.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-1e567e70ea1c4ddfc6ad",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 5.7
+    },
+    {
+      "id": "ho-synthetic-84fb",
+      "name": "Synthetic Hotel 2555",
+      "type": "hotel",
+      "location": {
+        "lat": 19.42157,
+        "lng": -99.17634
+      },
+      "area": "Mexico City",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-16",
+      "rating": 4.3,
+      "review_count": 4495,
+      "price": {
+        "amount": 269.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1076.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-84fb307c6d6241f60718",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.7
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-wv67515b7a15",
+      "name": "Tezozómoc Park",
+      "name_source": "osm_name_en",
+      "category": "outdoors",
+      "description": "Public park in Azcapotzalco with a lake and a replica of an Aztec-style structure.",
+      "location": {
+        "lat": 19.5000516373174,
+        "lng": -99.21076473403497
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Azcapotzalco",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Parque Tezozómoc': \"Free\""
+      },
+      "name_local": "Parque Tezozómoc",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Azcapotzalco",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 11.1
+    },
+    {
+      "id": "act-wv08c6f525e5",
+      "name": "Templo Mayor",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Ruins of the main Aztec temple of Tenochtitlan, with an adjacent museum of excavated artifacts.",
+      "location": {
+        "lat": 19.43483,
+        "lng": -99.13104
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 59.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.templomayor.inah.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Templo Mayor': \"M$59, free for children under 12 and students with valid ID\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-wv99ce693bf4",
+      "name": "National Palace",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Government palace on the Zócalo, known for Diego Rivera's murals of Mexican history.",
+      "location": {
+        "lat": 19.43254,
+        "lng": -99.13158
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Palacio Nacional': \"Free admission with photo ID (national driver's license is acceptable)\""
+      },
+      "name_local": "Palacio Nacional",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-wvab36b45a71",
+      "name": "House of the First Printing Press in America",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Historic building in the city center associated with the first printing press in the Americas.",
+      "location": {
+        "lat": 19.43367,
+        "lng": -99.13079
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.facebook.com/pages/Casa-de-la-Primera-Imprenta-de-Am%C3%A9rica/144480592260073?sk=timeline&ref=page_internal",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Casa de la Primera Imprenta de América': \"Free\""
+      },
+      "name_local": "Casa de la Primera Imprenta de América",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-wv6909b677b8",
+      "name": "Metropolitan Cathedral of Mexico City",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Large colonial-era cathedral on the Zócalo, one of the largest in the Americas.",
+      "location": {
+        "lat": 19.43434,
+        "lng": -99.13307
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://catedralmetropolitana.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Catedral Metropolitana de México': \"Free\""
+      },
+      "name_local": "Catedral Metropolitana de México",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-wv92d2016061",
+      "name": "Temple of La Enseñanza",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Baroque colonial church in the historic center.",
+      "location": {
+        "lat": 19.43602,
+        "lng": -99.13224
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Templo de la Enseñanza': \"Free\""
+      },
+      "name_local": "Templo de la Enseñanza",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-wv3d24bdb04e",
+      "name": "Museum of Mexican Medicine",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum about the history of medicine in Mexico, housed in a historic building in the center.",
+      "location": {
+        "lat": 19.43795,
+        "lng": -99.13307
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://pem.facmed.unam.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de la Medicina Mexicana': \"Free\""
+      },
+      "name_local": "Museo de la Medicina Mexicana",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-wv1e7cdd3611",
+      "name": "National Museum of Art (MUNAL)",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum of Mexican art from the colonial era to the early 20th century, in a grand palace near Bellas Artes.",
+      "location": {
+        "lat": 19.43646,
+        "lng": -99.13942
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 95.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "https://munal.mx/en/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Nacional de Arte': \"Adult M$95; children under 13, people with disabilities, students with a valid ID: free; photography permit (no flash or tripod) M$5, video permit (no tripod or lighting) M$30\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Nacional de Arte",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-wva07cd2b1de",
+      "name": "Palace of Mining",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Neoclassical building in the historic center, used as a cultural venue.",
+      "location": {
+        "lat": 19.43546,
+        "lng": -99.13959
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.palaciomineria.unam.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Palacio de Minería': \"M$30\""
+      },
+      "name_local": "Palacio de Minería",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-wva7a91b5216",
+      "name": "Tlatelolco Archaeological Zone",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Ruins of the Aztec city of Tlatelolco next to the Plaza of the Three Cultures.",
+      "location": {
+        "lat": 19.45141,
+        "lng": -99.13755
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Zona Arquelógica Tlatelolco': \"Free\""
+      },
+      "name_local": "Zona Arquelógica Tlatelolco",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 2.2
+    },
+    {
+      "id": "act-wv5db7749ea4",
+      "name": "Franz Mayer Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum of decorative arts and design near the Alameda Central.",
+      "location": {
+        "lat": 19.43727,
+        "lng": -99.14331
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 45.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://franzmayer.org.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Franz Mayer': \"M$45 (adults), M$25 (students/teachers), free (seniors/children under 12/museum members)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Franz Mayer",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "act-wve6e3a994c1",
+      "name": "José Luis Cuevas Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Art museum dedicated to the work of artist José Luis Cuevas, in the historic center.",
+      "location": {
+        "lat": 19.43365,
+        "lng": -99.12914
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 16.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.museojoseluiscuevas.com.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Museo José Luis Cuevas",
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-wvbd0c51c59b",
+      "name": "Diego Rivera Mural Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Small museum housing Diego Rivera's mural 'Dream of a Sunday Afternoon in Alameda Central'.",
+      "location": {
+        "lat": 19.43614,
+        "lng": -99.1468
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 35.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://inba.gob.mx/recinto/46/museo-mural-diego-rivera",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Mural Diego Rivera': \"M$35 (adults), free (students/teachers), photo permit M$5\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Mural Diego Rivera",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "act-wvce0e1fde09",
+      "name": "National Museum of Prints",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum devoted to printmaking and graphic arts, near the Alameda Central.",
+      "location": {
+        "lat": 19.43703,
+        "lng": -99.14272
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 45.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.museonacionaldelaestampa.bellasartes.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Nacional de la Estampa': \"M$45 (adults), free (students/teachers/INAPAM members); free admission on Sundays\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Nacional de la Estampa",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.2
+    },
+    {
+      "id": "act-wvb0d6ae0d8c",
+      "name": "Kaluz Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Art museum in the historic center, run by a private foundation.",
+      "location": {
+        "lat": 19.4383,
+        "lng": -99.145847
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 90.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:06Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://museokaluz.org",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Kaluz': \"M$90 (foreigners), M$60 (Mexican citizens)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Kaluz",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.5
+    },
+    {
+      "id": "act-wvc8e6189ed2",
+      "name": "SHCP Art Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Art museum associated with Mexico's Ministry of Finance (SHCP), in the historic center.",
+      "location": {
+        "lat": 19.43378189835445,
+        "lng": -99.13129303366622
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=968",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de la Arte de SHCP': \"Free\""
+      },
+      "name_local": "Museo de la Arte de SHCP",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-wv87a5b0cc2a",
+      "name": "Living Museum of Muralism",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Cultural space focused on Mexican muralism in the historic center.",
+      "location": {
+        "lat": 19.4371,
+        "lng": -99.1322
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://museovivodelmuralismo.sep.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Vivo del Muralismo': \"Free\""
+      },
+      "name_local": "Museo Vivo del Muralismo",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-wve44f59921e",
+      "name": "Museum of Mexico City",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum on the history of Mexico City, housed in a colonial palace in the historic center.",
+      "location": {
+        "lat": 19.42926,
+        "lng": -99.13214
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 29.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.facebook.com/museodelaciudadmx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de la Ciudad de México': \"M$29 (adults), M$14.50 (students/teachers/INAPAM members); free on W\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo de la Ciudad de México",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-wv924f94e2ad",
+      "name": "Memorial of 1968",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Memorial museum about the 1968 student movement, located at Tlatelolco.",
+      "location": {
+        "lat": 19.44978,
+        "lng": -99.13664
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://sic.gob.mx/ficha.php?table=museo&table_id=1600",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Memorial del 68': \"M$30 (adults), M$15 (students), free (children under 6); free admission on Su\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Memorial del 68",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 2.0
+    },
+    {
+      "id": "act-wvf303b82866",
+      "name": "Museum of Memory and Tolerance",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum on genocide, human rights and tolerance, near the Alameda Central.",
+      "location": {
+        "lat": 19.43418,
+        "lng": -99.14462
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 75.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 120,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.myt.org.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Memoria y Tolerancia': \"M$75 (adults), M$60 (students/teachers/seniors); temporary exhibits: M$30 (adults), M$15 (concessions)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Memoria y Tolerancia",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.3
+    },
+    {
+      "id": "act-wv3a133533fe",
+      "name": "El Borceguí Shoe Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Small museum about footwear history, associated with a shoe business in the center.",
+      "location": {
+        "lat": 19.433111,
+        "lng": -99.138501
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo del Calzado El Borceguí': \"Free\""
+      },
+      "name_local": "Museo del Calzado El Borceguí",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-wv4e46554a95",
+      "name": "National Museum of Cultures",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum presenting the cultures of the world, located near the Zócalo.",
+      "location": {
+        "lat": 19.43305,
+        "lng": -99.1304
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.museodelasculturas.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Nacional de las Culturas': \"Free\""
+      },
+      "name_local": "Museo Nacional de las Culturas",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-wv4d0d1744dd",
+      "name": "Cultural Center of Spain in Mexico",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Spanish cultural center in the historic center hosting exhibitions and events.",
+      "location": {
+        "lat": 19.43517,
+        "lng": -99.13291
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://ccemx.aecid.es/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Centro Cultural de España en México': \"Free\""
+      },
+      "name_local": "Centro Cultural de España en México",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-wv0603b8c8aa",
+      "name": "San Ildefonso Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum in a former colonial college, known for early muralist works and temporary exhibitions.",
+      "location": {
+        "lat": 19.43605,
+        "lng": -99.13066
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 50.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.sanildefonso.org.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de San Ildefonso': \"M$50 (adults), M$25 (students/teachers), free (children under 12); free admission on Tu\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo de San Ildefonso",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-wv4476dabf9a",
+      "name": "Caricature Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum dedicated to Mexican caricature and political cartoons, in the historic center.",
+      "location": {
+        "lat": 19.43565,
+        "lng": -99.13266
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 20.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "http://museodelacaricatura.org/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de la Caricatura': \"M$20 (adults), M$10 (students/teachers)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo de la Caricatura",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-wvf59c5dcd94",
+      "name": "Museum of Light",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Science museum about light, housed in a former church in the historic center.",
+      "location": {
+        "lat": 19.43656,
+        "lng": -99.12933
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 35.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.museodelaluz.unam.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo de la Luz': \"M$35 (adults), M$25 (concessions), free (children under 2)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo de la Luz",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-wvb12fb3a2c3",
+      "name": "Legislative Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum about Mexico's legislative history, associated with the Chamber of Deputies.",
+      "location": {
+        "lat": 19.43024,
+        "lng": -99.117393
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "http://museolegislativo.diputados.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Legislativo': \"Free\""
+      },
+      "name_local": "Museo Legislativo",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.7
+    },
+    {
+      "id": "act-wvaeaef9b878",
+      "name": "Center of the Image",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Photography and visual arts center in the Mexico City area.",
+      "location": {
+        "lat": 19.4292,
+        "lng": -99.1488
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://centrodelaimagen.cultura.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Centro de la Imagen': \"Free\""
+      },
+      "name_local": "Centro de la Imagen",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.7
+    },
+    {
+      "id": "act-wv83ae87f1fa",
+      "name": "Iturbide Palace",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "18th-century baroque palace on Madero Street, now a cultural venue.",
+      "location": {
+        "lat": 19.43361,
+        "lng": -99.13897
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "http://fomentoculturalbanamex.org/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Palacio de Iturbide': \"Free\""
+      },
+      "name_local": "Palacio de Iturbide",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "act-wvb025ba52d2",
+      "name": "Palace of Fine Arts",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Landmark cultural center with a theater and museum, featuring murals by Mexican artists.",
+      "location": {
+        "lat": 19.4355,
+        "lng": -99.14126
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 60.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.palacio.bellasartes.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Palacio de Bellas Artes': \"Free (lobby), M$60 for mezzanine with murals and galleries; $M30 photography permit; free admission on Sundays\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Palacio de Bellas Artes",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.0
+    },
+    {
+      "id": "act-wv8cc1ac248d",
+      "name": "Palacio Postal (Postal Palace)",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Early 20th-century post office building in the historic center, noted for its ornate architecture and interior staircase.",
+      "location": {
+        "lat": 19.43562,
+        "lng": -99.14028
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Palacio Postal': \"Free\""
+      },
+      "name_local": "Palacio Postal",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.9
+    },
+    {
+      "id": "act-wv3daea4b172",
+      "name": "Casa Rivas Mercado",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Historic house museum that was the home of architect Antonio Rivas Mercado, designer of the Angel of Independence.",
+      "location": {
+        "lat": 19.441239,
+        "lng": -99.146738
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 200.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://casarivasmercado.com/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Casa Rivas Mercado': \"M$200\""
+      },
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.8
+    },
+    {
+      "id": "act-wvfd763d12e6",
+      "name": "Torre Latinoamericana (Latin American Tower)",
+      "name_source": "osm_name_en",
+      "category": "entertainment",
+      "description": "Landmark skyscraper in the city center with an observation deck offering views over Mexico City.",
+      "location": {
+        "lat": 19.43389,
+        "lng": -99.14061
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 120.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://torrelatinoamericana.com.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Torre Latinoamericana': \"M$120 (observatory)\""
+      },
+      "name_local": "Torre Latinoamericana",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-wv5bec770569",
+      "name": "Miguel Lerdo de Tejada Library",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Public library named after Miguel Lerdo de Tejada, located in the historic center.",
+      "location": {
+        "lat": 19.42969,
+        "lng": -99.1378
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.hacienda.gob.mx/cultura/museo_virtual_biblioteca_lerdo/index.htm",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Biblioteca Miguel Lerdo de Tejada': \"Free\""
+      },
+      "name_local": "Biblioteca Miguel Lerdo de Tejada",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-wv3e2633f63c",
+      "name": "José Vasconcelos Library (Biblioteca Vasconcelos)",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Large public library in Colonia Buenavista, known for its striking modern architecture and botanical garden.",
+      "location": {
+        "lat": 19.42865,
+        "lng": -99.14967
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 0.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.facebook.com/bibliotecademexico.ciudadela",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Biblioteca de México José Vasconcelos': \"Free\""
+      },
+      "name_local": "Biblioteca de México José Vasconcelos",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 1.8
+    },
+    {
+      "id": "act-wv76521b4161",
+      "name": "Museum of the Institute of Geology (UNAM)",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Geology museum run by the National Autonomous University of Mexico's Institute of Geology.",
+      "location": {
+        "lat": 19.4502,
+        "lng": -99.1576
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.geologia.unam.mx/igl/museo",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo del Instituto de Geología de la UNAM': \"M$30 (general), M$25 (students, teachers, seniors)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo del Instituto de Geología de la UNAM",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 3.3
+    },
+    {
+      "id": "act-wv51764f8d99",
+      "name": "Chopo University Museum",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "UNAM contemporary art and culture museum housed in a historic iron-and-glass building.",
+      "location": {
+        "lat": 19.4421,
+        "lng": -99.1567
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 40.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.chopo.unam.mx",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Museo Universitario del Chopo': \"M$40 (general), M$20 (students, teachers, seniors)\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Museo Universitario del Chopo",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 2.7
+    },
+    {
+      "id": "act-wv9962345b7f",
+      "name": "Chapultepec Castle and National Museum of History",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Hilltop castle in Chapultepec Park housing the National Museum of History.",
+      "location": {
+        "lat": 19.4205,
+        "lng": -99.1819
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 210.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:07Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 150,
+      "requires_booking": null,
+      "source": {
+        "url": "https://mnh.inah.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Castillo de Chapultepec y Museo Nacional de Historia (MNH)': \"Adult M$210, Mexican citizens and residents M$105 (ID required); seniors over 60, children under 13, teachers: free; free on Sundays for Mexican citizens and residents; video camera and flash photography is not permitted\" (multiple amounts or unclear currency; highest amount used)"
+      },
+      "name_local": "Castillo de Chapultepec y Museo Nacional de Historia (MNH)",
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Chapultepec",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 5.3
+    },
+    {
+      "id": "act-wv644c6da962",
+      "name": "National Museum of Modern Art",
+      "name_source": "osm_name_en",
+      "category": "museum",
+      "description": "Museum of Mexican modern art located near Chapultepec Park.",
+      "location": {
+        "lat": 19.4229,
+        "lng": -99.1799
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 95,
+        "currency": "MXN",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.052446,
+        "amount_normalized": 4.98
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://mam.inba.gob.mx/",
+        "provider": "wikivoyage"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The Chapultepec official page lists \"General Admission: $95.00\". It doesn't say \"adults\", so I treated general admission as the standard adult ticket."
+      },
+      "name_local": "Museo Nacional de Arte Moderno",
+      "price_source": {
+        "url": "https://www.chapultepec.org.mx/en/espacio/museo-de-arte-moderno",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 5.1
+    },
+    {
+      "id": "act-511caf6a4486",
+      "name": "Constitution Square (Zócalo)",
+      "name_source": "osm_name_en",
+      "category": "culture",
+      "description": "Main public square of Mexico City's historic center, surrounded by major historic buildings.",
+      "location": {
+        "lat": 19.4326468,
+        "lng": -99.1331985
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/relation/19430125",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Plaza de la Constitución",
+      "distance_to_center_km": 0.1
+    },
+    {
+      "id": "act-51f80190ae7c",
+      "name": "Metropolitan Tabernacle",
+      "name_source": "osm_name_en",
+      "category": "history",
+      "description": "Baroque church next to the Metropolitan Cathedral on the Zócalo.",
+      "location": {
+        "lat": 19.433929,
+        "lng": -99.1326122
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/862420735",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Parroquia de la Asunción - Sagrario Metropolitano",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51c3c1d9c95a",
+      "name": "Palace of Autonomy",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Historic building in the center, associated with the former Hospital del Amor de Dios and later UNAM.",
+      "location": {
+        "lat": 19.4344129,
+        "lng": -99.1306914
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.fundacionunam.org.mx/palacio-de-autonomia/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Palacio de la Autonomía",
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "18:00"
+        }
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-5126b4f48239",
+      "name": "Old San Carlos Academy",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Historic building that housed the Academy of San Carlos, a former art school, in the historic center.",
+      "location": {
+        "lat": 19.4329311,
+        "lng": -99.1284891
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://academiasancarlos.unam.mx/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Antigua Academia de San Carlos",
+      "hours": {
+        "mon": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "18:00"
+        }
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-51e910381268",
+      "name": "Museum of the Ministry of Finance and Public Credit",
+      "name_source": "llm_translation",
+      "category": "museum",
+      "description": "Museum run by Mexico's finance ministry, located in a historic building.",
+      "location": {
+        "lat": 19.4336654,
+        "lng": -99.131352
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 16.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/13086077147",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Museo de la Secretaría de Hacienda y Crédito Público",
+      "hours": {
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-5151ff06dfbc",
+      "name": "La Profesa Church",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Historic church in the city center.",
+      "location": {
+        "lat": 19.4338434,
+        "lng": -99.1365054
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/158032448",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Iglesia de la Profesa",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-510d1e3f9c76",
+      "name": "Our Lady of the Pillar Church",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Church dedicated to Nuestra Señora del Pilar.",
+      "location": {
+        "lat": 19.4360568,
+        "lng": -99.1322324
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 20,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/217316689",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Nuestra Señora del Pilar",
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-5175e1c97783",
+      "name": "Church of Jesús Nazareno",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Historic church in the city center, associated with the Hospital de Jesús.",
+      "location": {
+        "lat": 19.4289502,
+        "lng": -99.1330368
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/217434884",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Iglesia de Jesús Nazareno",
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-5131de6b04f4",
+      "name": "Expiatory Temple of San Felipe de Jesús",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Church dedicated to San Felipe de Jesús.",
+      "location": {
+        "lat": 19.4338062,
+        "lng": -99.1398804
+      },
+      "area": "Roma",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/276669466",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Templo Expiatorio de San Felipe de Jesús",
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-51ded65d6cf6",
+      "name": "San Francisco Church",
+      "name_source": "llm_translation",
+      "category": "history",
+      "description": "Historic church dedicated to Saint Francis.",
+      "location": {
+        "lat": 19.4334493,
+        "lng": -99.1399932
+      },
+      "area": "Roma",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 30,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/158032446",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Iglesia de San Francisco",
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-51c2d77c1581",
+      "name": "Plaza Primo de Verdad",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "Small public plaza in the historic center.",
+      "location": {
+        "lat": 19.4293013,
+        "lng": -99.1328801
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://mexicocity.cdmx.gob.mx/venues/primo-de-verdad/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.4
+    },
+    {
+      "id": "act-51ee8e3bf4bc",
+      "name": "San Agustín Atrium",
+      "name_source": "llm_translation",
+      "category": "outdoors",
+      "description": "Small public atrium/park area in the historic center.",
+      "location": {
+        "lat": 19.430173,
+        "lng": -99.136602
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/217435789",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Atrio de San Agustín",
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-5173f473c22e",
+      "name": "La Merced Plaza",
+      "name_source": "llm_translation",
+      "category": "outdoors",
+      "description": "Public plaza in the La Merced neighborhood.",
+      "location": {
+        "lat": 19.4299699,
+        "lng": -99.1278539
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/217325452",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Plaza de la Merced",
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "act-51c184b0c122",
+      "name": "Plaza de la Santísima",
+      "name_source": "original",
+      "category": "outdoors",
+      "description": "Public plaza near the Santísima Trinidad church in the historic center.",
+      "location": {
+        "lat": 19.4340982,
+        "lng": -99.1271151
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 15,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/217325205",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.7
+    },
+    {
+      "id": "act-519918a9f558",
+      "name": "San Juan de Aragón Zoo",
+      "name_source": "llm_translation",
+      "category": "entertainment",
+      "description": "A large public zoo in northeastern Mexico City, within the Aragón Forest area.",
+      "location": {
+        "lat": 19.4611727,
+        "lng": -99.0838347
+      },
+      "area": "Aragón",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:08Z",
+        "price_layer": "osm_fee"
+      },
+      "duration_minutes": 180,
+      "requires_booking": null,
+      "source": {
+        "url": "http://data.sedema.cdmx.gob.mx/zoo_aragon/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "OSM fee=no; name translated by LLM"
+      },
+      "name_local": "Zoológico de San Juan de Aragón",
+      "price_source": {
+        "url": "https://www.openstreetmap.org/way/105572810",
+        "provider": "osm"
+      },
+      "hours": {
+        "tue": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "16:30"
+        }
+      },
+      "distance_to_center_km": 6.1
+    },
+    {
+      "id": "act-51b0cd934585",
+      "name": "Aztlán Urban Park",
+      "name_source": "llm_translation",
+      "category": "outdoors",
+      "description": "An urban park in the Chapultepec area with recreational areas and attractions.",
+      "location": {
+        "lat": 19.4160926,
+        "lng": -99.1954824
+      },
+      "area": "Polanco",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:08Z",
+        "price_layer": "osm_fee"
+      },
+      "duration_minutes": 150,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.aztlanparqueurbano.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "OSM fee=no; name translated by LLM"
+      },
+      "name_local": "Aztlán Parque Urbano",
+      "price_source": {
+        "url": "https://www.openstreetmap.org/way/154596800",
+        "provider": "osm"
+      },
+      "hours": {
+        "tue": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "23:00"
+        }
+      },
+      "distance_to_center_km": 6.8
+    },
+    {
+      "id": "act-5157485403a8",
+      "name": "Sanborns Condes de Xala",
+      "name_source": "osm_name_en",
+      "category": "food",
+      "description": "A branch of the Sanborns restaurant and store chain.",
+      "location": {
+        "lat": 19.4310808,
+        "lng": -99.1352547
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/8677141617",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "name_local": "Sanborns",
+      "hours": {
+        "mon": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "19:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51399105f1a6",
+      "name": "El Rey del Pavo",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant known for turkey-based dishes such as sandwiches.",
+      "location": {
+        "lat": 19.4327789,
+        "lng": -99.1351893
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "http://elreydelpavo.com.mx/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "11:00",
+          "close": "18:45"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "18:45"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "18:45"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "18:45"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "18:45"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "18:45"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-516a5a18d899",
+      "name": "Cocina Central 1812",
+      "name_source": "llm_translation",
+      "category": "food",
+      "description": "A restaurant in Mexico City.",
+      "location": {
+        "lat": 19.4323632,
+        "lng": -99.1343899
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "http://www.cocinacentral1812.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Cocina central 1812",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51cfd7d1dd9a",
+      "name": "Gran Hotel Terrace",
+      "name_source": "llm_translation",
+      "category": "food",
+      "description": "A restaurant terrace at the Gran Hotel in Mexico City's historic center.",
+      "location": {
+        "lat": 19.432194,
+        "lng": -99.1344523
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://terrazagranhotelcdmx.mx/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Terraza Gran Hotel",
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-51dc69c6fda2",
+      "name": "Vips",
+      "name_source": "original",
+      "category": "food",
+      "description": "A branch of the Vips casual restaurant chain.",
+      "location": {
+        "lat": 19.4318304,
+        "lng": -99.1349482
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/8663618918",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "20:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51eb4c463aa8",
+      "name": "El Cardenal",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant serving traditional Mexican cuisine in Mexico City.",
+      "location": {
+        "lat": 19.4336983,
+        "lng": -99.1352678
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.restauranteelcardenal.com/",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51a926d247aa",
+      "name": "La Parroquia de Veracruz",
+      "name_source": "original",
+      "category": "food",
+      "description": "A restaurant serving Veracruz-style food and coffee.",
+      "location": {
+        "lat": 19.4313274,
+        "lng": -99.1353931
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/8677152117",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "07:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51715d8cdcae",
+      "name": "Los Vegetarianos",
+      "name_source": "original",
+      "category": "food",
+      "description": "A vegetarian restaurant in Mexico City.",
+      "location": {
+        "lat": 19.4335249,
+        "lng": -99.1356727
+      },
+      "area": "Roma",
+      "price": {
+        "amount": 28.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/7715974485",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "20:00"
+        }
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-5189aaa97697",
+      "name": "El Balcón del Zócalo",
+      "name_source": "osm_name_en",
+      "category": "nightlife",
+      "description": "A bar near the Zócalo, Mexico City's main square.",
+      "location": {
+        "lat": 19.4338636,
+        "lng": -99.1342446
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 300.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:08Z",
+        "price_layer": "wikivoyage"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/6935391086",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "Wikivoyage 'Balcon del Zocalo': \"M$300\""
+      },
+      "price_source": {
+        "url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro",
+        "provider": "wikivoyage"
+      },
+      "distance_to_center_km": 0.2
+    },
+    {
+      "id": "act-511ba9adc7b3",
+      "name": "La Cueva",
+      "name_source": "osm_name_en",
+      "category": "nightlife",
+      "description": "A bar in Mexico City.",
+      "location": {
+        "lat": 19.4281285,
+        "lng": -99.1359729
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/5018456921",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "act-5162307f85cc",
+      "name": "Nonsolo",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A bar in Mexico City.",
+      "location": {
+        "lat": 19.4327968,
+        "lng": -99.137483
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/5264926321",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "22:00"
+        }
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-518a3265f1ac",
+      "name": "UTA",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A bar in Mexico City.",
+      "location": {
+        "lat": 19.4363153,
+        "lng": -99.1355556
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/4181864725",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "hours": {
+        "mon": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "tue": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "wed": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "thu": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "fri": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "sat": {
+          "open": "21:00",
+          "close": "03:00"
+        },
+        "sun": {
+          "open": "21:00",
+          "close": "03:00"
+        }
+      },
+      "distance_to_center_km": 0.5
+    },
+    {
+      "id": "act-5106dbe3e0ad",
+      "name": "Hilaria Gastrobar",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A gastrobar serving food and drinks in Mexico City.",
+      "location": {
+        "lat": 19.4332544,
+        "lng": -99.1356127
+      },
+      "area": "Roma",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 75,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/5329453821",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-51495d7c1bac",
+      "name": "Pata Negra",
+      "name_source": "original",
+      "category": "nightlife",
+      "description": "A bar in Mexico City.",
+      "location": {
+        "lat": 19.4340038,
+        "lng": -99.1355046
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 30.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 90,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/node/5618803121",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found"
+      },
+      "distance_to_center_km": 0.3
+    },
+    {
+      "id": "act-515a6959272d",
+      "name": "Abelardo Rodríguez Market",
+      "name_source": "llm_translation",
+      "category": "shopping",
+      "description": "A public market in Mexico City's historic center, known for its murals inside.",
+      "location": {
+        "lat": 19.4371732,
+        "lng": -99.127754
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/1164605687",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Mercado Abelardo Rodríguez",
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "act-5189619f4506",
+      "name": "Pokémon Center",
+      "name_source": "llm_translation",
+      "category": "shopping",
+      "description": "A shop selling Pokémon-themed merchandise.",
+      "location": {
+        "lat": 19.4383077,
+        "lng": -99.1410488
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 45,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/1429692626",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Centro Pokémon",
+      "hours": {
+        "sat": {
+          "open": "11:00",
+          "close": "16:00"
+        }
+      },
+      "distance_to_center_km": 1.1
+    },
+    {
+      "id": "act-5116a9fb7f02",
+      "name": "Mixcalco Market",
+      "name_source": "llm_translation",
+      "category": "shopping",
+      "description": "A traditional public market in Mexico City's historic center.",
+      "location": {
+        "lat": 19.4344203,
+        "lng": -99.1251526
+      },
+      "area": "Cuauhtémoc",
+      "price": {
+        "amount": 10.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 60,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.openstreetmap.org/way/425206701",
+        "provider": "geoapify_osm"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; name translated by LLM"
+      },
+      "name_local": "Mercado Mixcalco",
+      "distance_to_center_km": 0.9
+    },
+    {
+      "id": "act-dta32894961b",
+      "name": "Teotihuacán Pyramids",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Walk the Avenue of the Dead and climb the Pyramids of the Sun and Moon at one of Mesoamerica's greatest ancient cities, reached by direct bus from Terminal Central del Norte.",
+      "location": {
+        "lat": 19.69315,
+        "lng": -98.84286
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 105,
+        "currency": "MXN",
+        "basis": "per_person",
+        "price_type": "published_rate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "price_layer": "web_search",
+        "fx_rate": 0.052446,
+        "amount_normalized": 5.51
+      },
+      "duration_minutes": 240,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Teotihuac%C3%A1n%20Pyramids%20Mexico%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "medium",
+        "verified": false,
+        "notes": "The INAH page lists Categoría I at $105.00 for domestic visitors and $210.00 for foreign visitors. I report $105 as the cheapest standard adult ticket. Foreign visitors pay $210. The Museo de la Grandeza Teotihuacana is included in the zone ticket according to a secondary source, not the INAH page.; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 180,
+      "price_source": {
+        "url": "https://lugares.inah.gob.mx/en/node/5617",
+        "provider": "web_search"
+      },
+      "distance_to_center_km": 42.1
+    },
+    {
+      "id": "act-dtb2c86cf800",
+      "name": "Puebla",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Explore the UNESCO-listed colonial centre, its Talavera-tiled churches, the Zócalo and the Rosary Chapel, and try mole poblano and cemitas, via frequent ADO buses from TAPO.",
+      "location": {
+        "lat": 19.050037,
+        "lng": -98.190329
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 70.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 360,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Puebla%20Mexico%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 300,
+      "distance_to_center_km": 107.8
+    },
+    {
+      "id": "act-dt36668a3197",
+      "name": "Taxco",
+      "name_source": "osm_name_en",
+      "category": "day_trip",
+      "description": "Wander the steep cobbled streets of this whitewashed silver-mining town, visit Santa Prisca church and shop for silver jewellery, reached by direct bus from Terminal Central del Sur.",
+      "location": {
+        "lat": 18.5565446,
+        "lng": -99.6052838
+      },
+      "area": "Mexico City",
+      "price": {
+        "amount": 70.0,
+        "currency": "USD",
+        "basis": "per_person",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
+        "price_layer": "category_estimate"
+      },
+      "duration_minutes": 300,
+      "requires_booking": null,
+      "source": {
+        "url": "https://www.google.com/maps/search/?api=1&query=Taxco%20Mexico%20City",
+        "provider": "google_maps_search"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "no published price found; travel time is an LLM estimate"
+      },
+      "round_trip_from_base_minutes": 420,
+      "distance_to_center_km": 109.4
+    }
+  ],
+  "ground_transport": [
+    {
+      "id": "gt-apt-MEX",
+      "mode": "taxi",
+      "from": "MEX airport",
+      "to": "Mexico City",
+      "from_geo": {
+        "lat": 19.5130229,
+        "lng": -99.2096212
+      },
+      "to_geo": {
+        "lat": 19.4326296,
+        "lng": -99.1331785
+      },
+      "distance_km": 15.1,
+      "duration_minutes": 20,
+      "price": {
+        "amount": 31.18,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-12-02T21:09:05Z",
+        "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
+        "price_layer": "category_estimate"
+      },
+      "source": {
+        "url": "https://www.rome2rio.com/map/MEX%20airport/Mexico%20City",
+        "provider": "geoapify_routing"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Road route from Geoapify (may be inaccurate where map data is uncertain, and border waits are not included); fare is an estimate."
+      }
+    }
+  ],
+  "feasibility": {
+    "budget": 1200.0,
+    "estimated_minimum_total": 719.0,
+    "verdict": "comfortable",
+    "reasoning": "Cheapest realistic combination comes to about 719 USD against a budget of 1,200 (60%). Largest cost: lodging (268). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
+    "breakdown": {
+      "flights": 211.0,
+      "lodging": 268.0,
+      "food_and_local_transport": 240.0
+    }
+  },
+  "gaps": [
+    {
+      "category": "advisories",
+      "reason": "No US State Dept advisory entry found for Mexico",
+      "source_attempted": "travel.state.gov"
+    }
+  ],
+  "notes": [
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "MEX (Benito Juárez International) is the main airport; NLU (Felipe Ángeles International) is the secondary airport north of the city with commercial service.",
+    "Dates: 2027-02-12 to 2027-02-16; 4 night(s) of lodging. Flight prices are totals for all 1 traveler(s).",
+    "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
+  ]
+}

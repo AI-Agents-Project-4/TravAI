@@ -1,0 +1,672 @@
+{{pagebanner|Khaosan_banner.jpg|pgname=Khao San Road|caption=Khao San Road at night|box=black|dotm=yes|star=yes}}
+[[File:Bangkok Wikivoyage locator maps - Khao San Road area.png|thumb|right|Location of the Khao San Road area in Bangkok]]
+'''Khao San Road''' (Thai: ถนนข้าวสาร) is a small road about a block from the Chao Phraya River at the northern side of [[Bangkok/Rattanakosin|Rattanakosin]]. Backpackers and budget travellers are drawn here by some of the cheapest accommodation and travel deals in Thailand. This article also deals with the wider '''Banglamphu''' area that hosts a few interesting temples, and lots more places to stay and eat.
+
+==Understand==
+{{infobox|Pronunciation tip|The syllable "khao" is pronounced similarly to the English word "cow", but since the late 1990s, backpackers have often been mispronouncing it as "coe" (perhaps confusing it with "koh", meaning "island", which itself is incorrect and should be an abrupt "goh"; perhaps influenced by the book/movie ''The Beach''). Please help re-introduce the correct pronunciation into the backpacker community by pronouncing it properly. Khào Sán, Khào with the falling tone, and then Sán with the rising tone.}}
+The word ''khao san'' means milled rice and is an attribution to the historical role of this street in the rice trade. The first business to open on Khao San Road was a small hotel aimed at serving civil servants from the provinces who came to Bangkok on business. The hotel was followed by Sor Thambhakdi, a shop selling monks' accessories. Four similar businesses moved in after, and Khao San became known as a "religious road".
+
+Word soon spread about the easy lifestyle and friendliness of the locals. Friends told friends, and before long, the owner of the house started to charge 20 baht for food and lodging. The first commercial guest house, called Bonny, opened in 1982 with six small bedrooms.
+
+Today, there's a lot more than six small bedrooms on offer. The hippy, laid-back, and budget Khao San Road of the past has long given away to its now highly commercial and tourist-centric atmosphere. This is the epicentre of the [[Banana Pancake Trail]]. In the span of just a couple of blocks, there are bars, food stalls, restaurants, convenience stores, pharmacies, internet cafes, money changing booths, ATMs, shoe stores, massage parlours, tailors, travel agencies, laundromats, boxing gyms, optometrists, endless warrens of suspiciously discounted designer clothes and, oh, rooms for the night.
+
+The chaos has spilled over to the entire area, including '''Soi Rambuttri''' with its little bars and restaurants that are starting to spill out onto the road; '''Phra Athit Road''' with its colonial-style mansions and riverside hotels; and '''Samsen Road''', a quiet neighbourhood with cosy guest houses and vegetarian restaurants. It is indeed a tourist destination and can be a little unsafe at night as instances of mugging and pick-pocketing do occur.
+
+==Get in==
+{{mapframe|13.7619|100.4973|zoom=16|height=600|width=500}}
+{{mapshapes|Q806501}} <!-- BTS -->
+{{mapshapes|Q806485}} <!-- MRT -->
+{{mapshape|wikidata=Q1133704|type=geoline|stroke=#761f21|stroke-width=4|stroke-opacity=1}} <!-- ARL -->
+{{Mapmask|13.7626,100.5043|13.7663,100.5021|13.7689,100.4972|13.7676,100.4962|13.7652,100.4943|13.7618,100.4910|13.7579,100.4943|13.7575,100.4948|13.7566,100.4952|13.7549,100.5014|13.7563,100.5018|13.7564,100.5021|13.7566,100.5022|13.7569,100.5022|13.7571,100.5019|13.7595,100.5025|13.7626,100.5043}}
+Khao San Road is fairly easy to get to from anywhere in Bangkok. '''Express boats''', '''buses''' and '''taxis''' are your main options. While the Skytrain and the metro are convenient ways of getting to many places in Bangkok, there is no connection to Khao San Road (or to anywhere else in Rattanakosin, for that matter). While Khao San Road is easy to get into and out of, it is quite far (30–60 minutes) from most other areas tourists will travel to in Bangkok, such as Sukhumvit or Silom.
+
+===By boat===
+
+The '''Chao Phraya Express Boat''' is the cheapest and most scenic way of getting to Khao San Road. If you're coming from the city centre, take the Skytrain to '''Saphan Taksin''' station, where you can transfer onto the express boat at '''Sathorn''' pier. Then ride the express boat all the way north to '''Phra Athit''' pier, which takes about 35 minutes and costs 13 to 18 baht. Make sure to get either the orange flag line or the blue flag tourist boat, as the yellow flag line skips Phra Athit pier completely.
+
+If you're staying in Khao San Road, the express boat is the easiest way to get to [[Bangkok/Rattanakosin|Rattanakosin]] and [[Bangkok/Silom|Silom]]. It's only a short (but confusing) walk from Khao San Road to Phra Athit pier. First walk to the police station side of Khao San Road, then take a right onto Chakrabongse Road and immediately a left into Soi Rambuttri. Walk until you have to take a left and then take a right into Soi Chana Songkhram. At the end, take a right into Phra Athit Road, cross the road, and look for the small sign to the express boat pier (it is near Navalai River Resort). Bring a good map, have a good sense of direction, or ask help from a local if you get lost. The main idea is to head west until you hit the river.
+
+The most important piers are '''Tha Chang''' (for the Grand Palace), '''Tha Tien''' (for Wat Pho) and '''Rachawongse''' (for [[Bangkok/Yaowarat and Phahurat|Yaowarat]]). All lines attend '''Sathorn''' pier, where you can transfer onto the Skytrain. From here, you can go to [[Bangkok/Silom|Silom]], [[Bangkok/Siam Square|Siam Square]], [[Bangkok/Sukhumvit|Sukhumvit]] and [[Bangkok/Phahonyothin|Phahonyothin]]. The Chao Phraya Express Boat stops running around 18:00 or 19:00 depending on the day, so you'll have to rely on other forms of transport in the evening.
+
+The quickest (though not the most comfortable) way to get from Khao San Road to [[Bangkok/Siam Square|Siam Square]], [[Bangkok/Sukhumvit|Sukhumvit]] and [[Bangkok/Ramkhamhaeng|Ramkhamhaeng]] is by '''Saen Saep Express Boat'''. The closest pier to Khao San Road is '''Panfa Leelard''', which is near the Golden Mount and Wat Ratchanadda. There you can get on the Golden Mount Line, which is a direct boat service from Panfa Leelard to '''Pratunam'''. At that pier you can switch onto the NIDA Line, that runs from Pratunam all the way northeast to '''Wat Sriboonreung''' in Ramkhamhaeng. A single trip from Panfa Leelard to Pratunam takes about 20 minutes and costs 11 baht. On the trip, you will pass the stops '''Talat Bobae''' (for the garment market of the same name), '''Sapan Charoenpol''', '''Baan Krua Nua''' (for Jim Thompson's House), '''Sapan Hua Chang''' (for Siam Square) and '''Pratunam''' (for Pratunam and Ratchaprasong).
+
+===By bus===
+
+The bus system in Bangkok is very complex, but as Khao San Road is not connected to the Skytrain, for some destinations you don't have a choice. Some useful bus lines for travel to/from Khao San Road include the following:
+
+* Ordinary bus '''2''' goes from Sukhumvit Road to Sanam Luang, and passes Ratchdamnoen Klang Road on the way, which is very close to Khao San Road. The route is handy for connections to the Skytrain, the metro and the Eastern Bus Terminal (Ekkamai), and it passes [[Bangkok/Pratunam|Pratunam]] on the way. 6-7 baht.
+* Ordinary and air-conditioned bus '''3''' goes to the Northern Bus Terminal (Mo Chit) and passes by Chakrabongse Road (at the western side of Khao San Road). The trip costs 7 baht and takes approximately 30 minutes.
+* Ordinary bus '''15''' takes you from Ratchadamnoen Klang Road (near Khao San Road) to Siam Square.
+* Ordinary bus '''53''' goes from Phra Athit Road near the express boat pier to Hualamphong Train Station, taking an interesting and convoluted route through Rattanakosin and Yaowarat. It costs 7 baht and takes 30 minutes or more depending on traffic.
+* Air-conditioned bus '''511''' travels right across the city from the Eastern Bus Terminal (Ekkamai) via Sukhumvit and Ratchadamnoen Klang Road (near Khao San Road) to the Southern Bus Terminal (Sai Tai). Warning: Ordinary (non-express) buses pass by Ratchdamnoen Klang Road, but express buses (with yellow signs) do not!
+* Air-conditioned bus '''509''' travels from Mor Chit Bus Terminal, passing through Victory Monument (BTS) and Ratchadamnoen Klang Road (near Khao San Road), terminating at Bang Khae (in [[Bangkok/Thonburi|Thonburi]]).
+* Air-conditioned buses '''127''' and '''516''' go to '''Southern Bus Terminal''' (for a fare about THB 15) from {{marker|type=other|name=Bowonniwet Road|lat=13.760480|long=100.499412}} (in front of the Bononniwet temple).
+
+'''From airports'''
+
+The Airport Express Bus began running again in 2017.
+
+'''Suvarnabhumi Airport:''' The S1 number bus departs from Gate 7 on the first floor of the passenger terminal every half an hour between 06:00 and 20:00 and costs 60 baht. The final stop is outside '''Wat Bowonniwet (Temple)''' and the journey takes around one hour (buses depart for the airport from the same location).
+
+'''Don Muang Airport''': The A4 number bus departs from Gate 6 at Terminal 1 and Gate 12 at Terminal 2 every half an hour between 07:00 and 23:00 and costs 50 baht. The final stop is outside '''Wat Bowonniwet (Temple)''' and the journey takes just under one hour (buses depart for the airport from the same location).
+
+Another, cheap (although more complicated) option is to use a local bus to get to Khao San Road. From the airport, catch the shuttle bus for free outside door 5 (on both the upper and lower floors) to the Public Transport Interchange. From there, catch bus '''551''' (a white van) which will drop you off at Victory Monument for 40 baht. Then take bus '''59''' and get off about halfway between Khao San Road and the Democracy Monument. To get to the airport, catch bus '''59''', which departs from Ratchadamnoen Klang Road, about halfway between Khao San Road and the Democracy Monument (look for the half-torn airplane sign on the bus stop sign). It will drop you off at Victory Monument, from where you can catch bus '''551''' to the Public Transport Interchange. From there, it's just a short ride with the free shuttle bus to the terminals.
+
+Khao San Road is also the stop for some long range tourist buses from Chang Mai, Southern islands, elsewhere in Thailand, and from Siem Reap, Cambodia.
+
+===By taxi===
+
+Even some of the metered taxis will try to charge you a flat rate of about 200-300 baht to take you to Khao San Road, rather than use the meter (which would mean no more than an 80 baht fare from '''Silom''', or 100-150 baht from '''Sukhumvit''', or about 60 - 80 baht from '''Hualamphong Train Station'''). The drivers will claim that Khao San Road is "too far away" for the meter, but that's not true; the fact is, they can get away with overcharging tourists, and if you don't take it, the next one down the street might. You should refuse to pay that amount and find an honest driver — there is no shortage of taxis in Bangkok. There is no point trying to [[Haggling|haggle]], as the meter is always cheaper.
+
+As a general rule, older drivers tend to be more amenable to the meters, while the younger ones tend to gun for big fares from tourists. Also avoid the parked taxis (dishonest drivers prefer to wait for gullible tourists) and hail a moving taxi (a red light on the dash board indicates if they are available). The majority of taxis are new (less than two years old), and it's best to avoid the older taxis as their air-conditioners function poorly, and these drivers tend to be less reliable. The great majority of taxi drivers are reasonably honest though, so always opt for a taxi instead of a tuk-tuk.
+
+Coming to or from the '''airports''', a taxi is by far the easiest and quickest way to Khao San Road. A metered taxi should cost between 300-450 baht, if using the toll roads (known by Thais as ''toll way'') which cost up to 65 baht. Traffic during the day can make the toll roads very worthwhile, as they will save time and money. The trip takes around 45 minutes in good traffic, but allow considerable leeway during rush hour as the area around Khao San can get very congested. If you arrive after midnight, expect to pay around 500 baht. This 500 baht includes all tolls, the airport fee of 50 baht and the price stated on the meter. Taxis are your only option at night, as the Airport Rail Link stops running at midnight.
+
+From the '''Southern Bus Terminal''' the fare (including 50 baht for the toll road) is around 110 baht.
+
+==See==
+[[File:2016 Bangkok, Dystrykt Phra Nakhon, Pomnik Demokracji (03).jpg|thumb|Democracy Monument]]
+[[File:Wat Bowonniwet in Phra Nakhon District, Bangkok, Thailand.jpg|thumb|Wat Bowonniwet]]
+[[File:Phra Sumen Fort Bangkok - Day.jpg|thumb|Phra Sumen Fort]]
+
+Although there aren't any famous historical sites to speak of on the road, Khao San is a part of [[Bangkok/Rattanakosin|Rattanakosin]] and actually one of the oldest neighbourhoods of Bangkok. Around the street, there are a number of old shophouses and noteworthy temples. Aside from the interesting architecture, the area shows a mix of peoples and heritages that is typical for Bangkok. There are Buddhists, Chinese, Muslims, Mons, and of course a great number of foreigners in this small part of the city. All of this makes the area an interesting place for a glimpse of Thai life.
+
+*{{see
+| name=Banglamphu Museum | alt= | url=https://nashaplaneta.net/asia/thai/bangkok-banglamphu-museum_en | email=
+| address=Phra Athit Road | lat=13.763596 | long=100.496324 | directions=Very close to Phra Sumen Fort
+| phone= | tollfree=
+| hours=Tu-F: 00:08-16:30. Sa-Su: 00:10-18:00 | price=30฿
+| lastedit=2026-11-14
+| content=A small musuem portaying the history of Banglamphu - one of the earliest settlements in Bangkok
+}}
+* {{see
+| name=Democracy Monument | alt=อนุสาวรีย์ประชาธิปไตย | url= | email=
+| address=Ratchadamnoen Klang Rd | lat=13.75669 | long=100.50185 | directions=at the Ratchadamnoen Klang Road and Dinso Road intersection
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=Completely occupying a roundabout on a major thoroughfare is the Democracy Monument. Its distinguishing features are the four 'wings' which are at four equally spaced points around a smaller central shrine. The wings are decorated with artworks of war and war-related events. Quite impressive when seen from a distance (especially at sunrise and sunset), but maybe not worth the hazard involved in running across five lanes of Bangkok traffic for a closer look. It commemorates the June 1932 military coup d'état that led to the country's first democratic constitution in place of absolute rule. Demonstrators gathered here in 1973, 1976 and 1992 in their struggle for democracy, signifying the important role this monument has played in recent Thai history.
+}}
+* {{see
+| name=October 14 Memorial | alt=อนุสรณ์สถาน 14 ตุลา | url= | email=
+| address=14/16 Ratchadamnoen Klang Rd | lat=13.75678 | long=100.49908 | directions=at the Ratchadamnoen Klang Road and Tanao Road intersection
+| phone= | tollfree= | fax=
+| hours= | price=Free
+| content=14 October 1973 is one of the most important dates in modern Thai history. Millions of pro-democracy protesters gathered at Ratchadamnoen Klang Road against the military dictatorship of Thanom Kittikachorn. The junta attacked the masses with snipers from rooftops killing dozens of civilians. Eventually the regime was toppled and Thailand became a constitutional monarchy. This memorial commemorates those who died that day, as well as those that died at similar protests in 1976 and 1992. You can read more about this hectic period in Thai history in the small museum.
+}}
+* {{see
+| name=Phra Sumen Fort | alt=ป้อมพระสุเมรุ | url= | email=
+| address=Phra Athit Rd | lat=13.76399 | long=100.49573 | directions=inside Santichaiprakan Park
+| phone= | tollfree=
+| hours= | price=Free
+| wikidata=Q13017018
+| content=Best viewed from Santichaiprakan Park, Phra Sumen Fort is one of two remaining towers of the historic city wall that once surrounded Rattanakosin Island completely (the other being Mahakan Fort). The historic city wall that followed the Chao Phraya River and Khlong Rop Krung used to have fourteen of these watchtowers, but twelve of them have not endured the test of time. Phra Sumen Fort was constructed in 1783 during the reign of King Rama I to protect the city from potential foreign naval invasions. The fort has an observation tower and two levels of battlements with its original canons still in place.
+}}
+* {{see
+| name=Santichaiprakan Park | alt=พระที่นั่งและสวนสาธารณะสันติชัยปราการ | url= | email=
+| address=Phra Athit Rd | lat=13.76408 | long=100.49509 | directions=near Phra Athit pier
+| phone= | tollfree= | fax=
+| hours=05:00-22:00 daily | price=Free
+| content=This small, green park has a great view of the Chao Phraya River and the modern Rama VIII suspension bridge that crosses it. There's an open-air pavilion, the Phra Sumen Fort and (supposedly) the last two ''lamphu'' trees of the area (these trees used to be all over Banglamphu, as that's where the district got its name from). Activities held in the park include Thai classical music, juggling and (at 18:00) aerobic exercises. The park has also become a gathering place for breakdancers to exchange their techniques.
+}}
+* {{see
+| name=Wat Bowonniwet | alt=วัดบวรนิเวศ | url= | email=
+| address=Bowonniwet Rd | lat=13.76025 | long=100.49985 | directions=at the corner of Bowonniwet Road and Phra Sumen Road
+| phone=+66 2 281-2831 | tollfree= | fax=
+| hours=08:00-17:00 daily | price=Free
+| content=Built in 1829, this is the shrine-hall of Phra Phutthachinnasi, a very beautiful Buddha image that was created around 1357. This is one of the most important temples of Bangkok, whose one-time chief abbot was King Rama IV before he ascended the throne. King Rama IV and King Rama VII, as well as HM King Bhumibol Adulyadej resided here during their monkhood. Be careful in the afternoon, you must take your shoes off, but the ground can start to cook from the heat. Wearing socks could be a good idea.
+}}
+* {{see
+| name=Wat Chana Songkhram | alt=วัดชนะสงคราม | url= | email=
+| address=Soi Chana Songkhram | lat=13.76042 | long=100.49554 | directions=opposite the western end of Khao San Road
+| phone=+66 2 677-8888 | tollfree= | fax=
+| hours=10:30-22:30 daily | price=Free
+| content=Centuries ago, following a war with the Burmese, the Thai government gave land in this area to people from the Mon minority who had fought beside the Thai. The Mon established a community here, including this temple, that is also known as the War Victory Temple. Many travellers use the temple grounds as a shortcut between Khao San Road and Phra Athit Road where the ferry pier is located. The temple is worth a visit, though, with nice murals, crisp sounding temple bells hanging from the eves, Bougainvillea vines and beautiful trees. There is no charge for admission and you are welcome to pay respect to the Buddha images or just find a little tranquility away from the throngs of backpackers on Khao San proper.
+}}
+
+==Do==
+
+Activities on Khao San Road are not particularly high class. Many backpackers just chill out in a cafe and watch reruns of ''Friends'' while sipping a cold Chang beer. People-watching is also a major activity: this can be done in many roadside bars and pubs along Khao San Road. When all this becomes too stressful, there are plenty of massage parlours around.
+* {{do
+| name=Shewa Spa | alt=ชีวา สปา | url=http://www.shewaspa.com/ | email=email-removed@example.invalid
+| address=108/2 Rambuttri Rd | lat=13.75930 | long=100.49827 | directions=at the end of Susie Walking Street
+| phone=+66 2 629-0701 | tollfree= | fax=
+| hours=09:00-01:00 daily | price=230 baht/hr
+| content=A bit more expensive than other massage parlours in the area, but feels a lot more professional. Very clean and cute decor. The masseuses are well-trained and friendly. Thai massage, oil massage, herbal massage, foot scrub and hair removal offered. You can also follow a 20-hour massage course for 5,000 baht that takes ten days.
+}}
+
+==Learn==
+
+=== Muay Thai Gyms ===
+* {{listing
+| name=Sor. Vorapin Gym | alt= | url=http://www.thaiboxings.com | email=
+| address=13 Trok Kasap | lat=13.75955 | long=100.49482 | directions=at the end of a dusty alley off Soi Rambuttri, from Khao San, walk towards the police station side, cross the road, make a left, walk into the Israeli restaurant with wooden tables and chairs, go upstairs and exit out the 2nd floor. The gym is just ahead on the left.
+| phone=+66 2 282-3551 | tollfree= | fax=
+| hours=07:30-09:30 and 15:00-17:00 daily | price=400 baht
+| content=If you dare, you might want to learn ''muay thai'' (Thai boxing). Beginners and walk-ins are welcome. Shorts and gloves are provided at the course. The English instruction may not be too detailed, but key phrases like "punch", "kick", and "one-two" are in place. Wear protection though! If all this is a bit too heavy for you, it's also possible to sit on a bench outside and watch the trainings take place. Saves you 1,000 baht on an actual ''muay thai'' match!
+}}
+
+=== Cooking Classes ===
+* {{listing
+| name=Maliwan Thai Cooking Class | url=http://www.maliwancooking.com | email=
+| address=9 Sip Sam Hang Rd | lat=13.76093 | long=100.49925 | directions=use the rear entrance of the building near the Chinese temple on Krisi Road
+| phone=+66 2 629-3719 | tollfree= | fax=
+| hours=09:00-20:30 daily (except on the 1st of each month) | price=1,000-2,000 baht/class
+| content=Classes are run by an English-speaking Thai chef in a clean and well-equipped kitchen. Their half-day lessons open with a demonstration, after which you can start preparing and cooking the food at an individual work-station. Classes are relatively small, limited to a maximum of eight people. At the end of the lesson, you can enjoy the food you have prepared in an informal atmosphere. The class ends with a course certificate.
+}}
+
+==Buy==
+[[File:Bangkok, Thailand, March 2023 - Thanon Khao San (Khaosan Road).jpg|thumb|Khao San Road]]
+Obviously the first place to go shopping is '''Khao San Road''' itself. Simple stores line up the street selling dresses, shirts, skirts, accessories, shoes, and bags, usually for a bargain. Many of these are vintage, as that's popular among the Khao San crowd. There are also the usual souvenir and handicraft stores.
+
+Hill tribe women dressed in ethnic clothing walk up and down Khao San Road all day, usually with the croaking sounds that come from their ornamental frogs. They approach tourists all day, trying to sell them accessories, hammocks and ethnic handicrafts. They are quite friendly, and back off with a clear "no", but once they know you're interested, many of these sellers congregate around you hoping to make some profit.
+
+Always beware of getting ripped off. Never buy anything valuable in this area as there are many scams and tricks being played. Khao San Road is home to many wholesale silver jewellery stores, but don't even think about buying there. A common scam is to ask a lot more for a gem than its real value. Touts for suits approach men walking along Khao San Road, but never go with them — getting tailored clothes in Khao San Road is a complete waste of money as quality is extremely poor. If you really want a suit, head to the city centre for better alternatives.
+
+Other problematic products for sale include counterfeit clothes, pirated films and even fake diplomas. The authorities here don't seem to care, but you might get in trouble once you arrive in your home country. The {{marker|type=buy|name=Banglamphu Market|alt=ตลาดบางลำภู|lat=13.76080|long=100.49795}} north of Khao San Road is a good place to pick up cheap Thai knock-offs of everything, from jeans to Italian sneakers, as well as a few posh Thai silk stores. Food stalls are also abundant in this area.
+
+===Books===
+
+With most travellers carrying smart phones and ipads, the once thriving second hand book scene around Khao San has all but been eliminated. However, there are still two bookstores in the area that are worth checking out: one on Susie's Walkway, which runs between Khao San and Ram Buttri Roads, and one on Ram Buttri Road, above Chakrabongse Road.
+
+=== Handicrafts/Clothes ===
+Shops that sell unique items, rather than the commercial, commonplace souvenirs that are ubiquitous to the area:
+* {{Buy|name=The Chonabod Shop|url=https://www.instagram.com/rojsiamruay/?hl=en|email=email-removed@example.invalid|address=131 Samsen Road, Sam Phra Ya|lat=13.76462|long=100.49961|lastedit=2024-12-25|content=A small atmospheric shop run by a graphic designer. Silk screen printed T shirts. Hand printed cards, Cotton scarves and bags.}}
+* {{Buy|name=Sabaydee|address=180 Tani Road|directions=Near junction with Rambuttri Road|phone=+66 0943489412|content=Specially designed clothing made from Indian and Thai cotton. Kurta-style shirts. Baggy pants.}}
+
+==Eat==
+{{eatpricerange|Under 100 baht|100-500 baht|Over 500 baht}}
+
+Khao San Road offers some of the cheapest and most diverse food selections anywhere in Bangkok. Travellers from all over the world attend the road, so there is a high demand for all kinds of ethnic food. Alongside the usual Thai dishes, Indian, Italian and Jewish cuisine are especially well-represented, as are restaurants specialised in vegetarian food.
+
+'''[[Street food|Street carts]]''' on the road sell decent ''pad thai'' (fried noodles), quail eggs, roti (like a pancake), falafel, hummus, various bugs and some sell just cocktails. However, much of it is specifically geared for backpackers — even the local ''pad thai'', especially the 10-baht variety, saves money on the ingredients and uses soy sauce instead of the traditional tamarind sauce.
+
+As Khao San Road leaves its backpacker roots, standards (and prices) are rising. In the last ten years, many popular international food outlets have set up branches in Khao San Road, including Burger King, McDonald's and Subway. More mid-range restaurants are opened on a daily basis, but don't expect to splurge. Those looking for truly good food should head elsewhere, such as to [[Bangkok/Sukhumvit|Sukhumvit]].
+
+===Budget===
+
+[[File:KhaoSanFood.JPG|thumb|Cooking up a storm on Khao San Road]]
+
+* {{eat
+| name=Chabad House Kosher Restaurant | alt=ชาบัด เฮ้าส์ | url=http://www.jewishthailand.com/templates/articlecco_cdo/aid/316121/jewish/Kosher-Restaurant-Bakery-and-Shop.htm | email=
+| address=96 Rambuttri Rd | lat=13.75968 | long=100.49743 | directions=in the middle of Rambuttri Road
+| phone=+66 2 629-2754 | tollfree= | fax=
+| hours=Sun-Thu 10:00-22:00, Fri 10:00-15:00 | price=50-100 baht
+| content=This restaurant is part of an international Hasidic chain with more than 2,000 branches all over the world. It is ideal for Jewish travellers that keep kosher. There is a large meat menu with the opportunity to taste some great kosher Thai cuisine. Or get a schnitzel with hummus. Finally something different than the usual ''pad thai'' that's on every street corner! They also have a synagogue (services daily at 10:00) and a small store, where you can purchase packet soups, matza, and other kosher items.
+}}
+* {{eat
+| name=Mr Yim's | url= | email=
+| address=Soi Rambuttri | lat=13.76175 | long=100.49469 | directions=opposite Merry V guest house, right at the temple wall
+| phone= | tollfree= | fax=
+| hours= | price=30-70 baht
+| content=Mr. Yim had to move out of his building and now sells his food as a (permanent) street vendor at the same corner, using the temple wall as the back wall of his place. Food is still a great value, with a wide selection of quality products, including veggie options. The big baguettes, and the breakfast, are well worth it.
+}}
+* {{eat
+| name=Popiang House | alt=พอเพียง เฮ้าส์ | url= | email=
+| address=43 Soi Rambuttri | lat=13.76189 | long=100.49564 | directions=in the middle of Soi Rambuttri
+| phone=+66 2 282-2628 | tollfree= | fax=
+| hours=24 hours | price=60 baht
+| content=A typical Khao San Road restaurant that is actually on Soi Rambuttri. It's a street restaurant with red plastic chairs and cheap yellow tables. Mostly known by backpackers for delicious seafood; their grilled fish is a good option. It is also a great place to meet other backpackers while enjoying a cheap beer (only 50 baht for a large one). As a result, it can be crowded on evenings.
+}}
+*{{eat
+| name=Roti-Mataba | url= | email=
+| address=136 Phra Athit Rd | lat=13.76365 | long=100.49575 | directions=in front of Phra Sumen Fort
+| phone=+66 2 282-2119 | tollfree= | fax=
+| hours=Tue-Sun 09:00-22:00 | price=50-100 baht
+| content=This immensely popular eatery is one of the few in the area serving Thai-Muslim dishes, such as roti, mataba (a kind of stuffed pancake) and massaman curry. Sitting downstairs gives the best local experience, as you can smell the food being prepared and it feels very cramped. Upstairs has air-conditioning and is more comfortable. A bit of a downer is that the snacks are fairly small, so order two or more meals if you are really hungry.
+}}
+* {{eat
+| name=Jaywalk Cafe | alt=เทคอะซีท | url=https://www.facebook.com/jaywalkcafe/ | email=
+| address=90 Phra Athit Rd | lat=13.76241 | long=100.49412 | directions=near the corner with Soi Chana Songkhram
+| phone=+66 92 564 2068 | tollfree=
+| hours=Wed-Mon 08ː00-18ː00, closed Tue | price=50-80 baht
+| content=Quite the breakfast scene with eggs and pancakes, though it's open all day.
+}}
+* {{eat
+| name=Wild Orchid Villa | alt=ไวด์ ออคิด วิลล่า | url=| email=
+| address=8 Soi Chana Songkhram | lat=13.76192 | long=100.49419 | directions=in the alley between Soi Rambuttri and Phra Athit Road
+| phone=+66 2 629-4378 | tollfree= | fax=
+| hours=24 hours | price=80-150 baht
+| content=A good restaurant that offers green and red curries, and delicious tom yum soups at fairly low prices. Some of the curries can be spicy. It has a nice interior with either wooden chairs or lounge couches. Excellent for people-watching if you take a seat near the pavement. They could turn the volume of the music down a bit for lunch though. It is also a newly renovated guest house, and rooms cost 700-1,500 baht depending on facilities.
+}}
+
+===Mid-range===
+
+*{{eat
+| name=Aquatini Bar & Restaurant | alt=ร้านอาหาร อควาตินี่ บาร์ | url=https://www.facebook.com/aquatini.bangkok/ | email=email-removed@example.invalid
+| address=Navalai River Resort, 45/1 Phra Athit Rd | lat=13.763417 | long=100.494119 | directions=right in front of Phra Athit pier
+| phone=+66 2 280-9955 | tollfree=
+| hours=06:30-01:00 daily | price=300-400 baht
+| content=Part of the Navalai River Resort, this luxury restaurant with Thai and Western dishes has river views over the Chao Phraya River. The interior of the indoor bar has random postmodern touches. It's best to stick to outdoors though, as the deck gives the best views. The breeze, trees and light music make the ambience chilled out. Mostly foreigners visit this place, and the staff make it feel a bit like being inside a resort (well, which you are). The kitchen sure knows how to keep their dishes true to the Thai tongue, though. Try the tom kha kai — it's whiter than white.
+}}
+* {{eat
+| name=Ethos | alt= | url=http://www.ethosnet.biz | email=
+| address=85/2 ซอย Wat Bowon Niwet | lat=13.75883 | long=100.49938 | directions=in the alley behind Tanao Road
+| phone=+66 2 280 7549 | tollfree=
+| hours=09:00-22:00 daily | price=150 baht
+| content=An institution in the area. Table and floor seating. Excellent Thai and International vegan and vegetarian cuisine. No MSG, preservatives or artificial colours or flavours. Free Wi-Fi. Coffee, healthy drinks. Mouth-watering desserts.
+}}
+* {{Eat|name=Kem-Kon Khaosan|alt=Kem-Kon|url=https://www.kem-kon.com/|address=182 Thanon Tani, Talat Yot, Phra Nakhon|directions=On the corner of Thanon Ram Buttri  and Thanon Tani - a two minute walk from Khao San Road.|phone=+66 80-791-3941|hours=10AM-11PM|lastedit=2024-11-19|content=Pure vegan. Most dishes contain fake meat and fish. Coffee. Contemporary design. Part of a chain of vegan restaurants. Fast and polite service.}}
+* {{eat
+| name=Ranee's | alt=ร้านอาหาร ราณี | url= | email=
+| address=77 Trok Mayom | lat=13.75886 | long=100.49571 | directions=in the small alley south of Khao San Road
+| phone=+66 2 282-4072 | tollfree= | fax=
+| hours=07:00-00:00 daily | price=150 baht
+| content=Hidden among spas and small bars and restaurants down an alley that runs parallel to Khao San Road, this Italian restaurant offers the usual pizzas and pastas, though you will be better served making a selection from the Thai dishes. The curries are delicious (but don't be surprised to find that the jungle curry is made on a watery base and not on a coconut base like other curries — this is normal for jungle curry). Serving sizes are sufficient but not large. Free Wi-Fi.
+}}
+* {{eat
+| name=Saffron | url= | email=
+| address=86 Phra Athit Rd | lat=13.76238 | long=100.49404 | directions=take a right from Soi Chana Songkhram, opposite the FAO office
+| phone=+66 2 281-4228 | tollfree= | fax=
+| hours=08:00-21:00 daily | price=100 baht
+| content=European-style interior with all the typical Thai dishes. It's also a bakery, and their pies are just waiting to be eaten (try the carrot cake!). Just be warned that many of their dishes and drinks are low-fat and low-sugar, so Thai tea doesn't taste that good. Their menus are loved by vegetarians.
+}}
+*{{eat
+| name=Suraya Hostel and Kitchen | alt= | url=https://www.facebook.com/p/Suraya-Bangkok-100090855452578/ | email=
+| address=237/8 Phra Sumen Road, Talat Yot, Phra Nakhon | lat= | long= | directions=
+| phone=+66 99228 4556 | tollfree=
+| hours= | price=
+|lastedit=2024-11-24| content=Bright and cozy. Excellent Thai cuisine. Fast and friendly service. Vegan and vegetarian options.
+}}
+* {{eat
+| name=Tham Na Hometaurant | url= | email=
+| address=175 Samsen Rd | lat=13.76544 | long=100.49993 | directions=walk north along Chakrabongse Road, cross the bridge, then a fair hike along Samsen Road, restaurant on the left-hand side
+| phone=+66 2 282-4979 | tollfree= | fax=
+| hours=Mon-Sat 08:00-21:00 | price=100-120 baht
+| content=Many of those that cannot find May Kaidee's 2 stumble across this gem. There's some excellent vegetarian and organic food here that even the most picky meat eater would enjoy. There's a kind of homey and cosy feel with a nice staff. The owner has previously lived in the US, and speaks good English. Try the mushroom curry.
+}}
+* {{eat
+| name=Tom Yum Kung | alt=ร้านอาหาร ต้มยำกุ้ง | url=http://www.facebook.com/TomyumkungRestaurant/?ref=hl | email=email-removed@example.invalid
+| address=9 Khaosan Rd. Taladyod, Pranakorn, Bangkok 10200 | lat=13.75919 | long=100.49588 | directions=in an alley at the police station side of Khao San Road
+| phone=+66 2 629-1818 | tollfree=
+| hours=11:00-00:00 daily | price=150 baht
+| content=Named after Thailand's national dish, it is one of the best restaurants the area has to offer. It's gigantic neon sign may seem cheesy, but the restaurant itself is one of the classiest along Khao San Road. Its square is decorated in traditional Thai style, where the noise of the road cannot be heard. Try some of their authentic Thai dishes, like tom yum kung soup or som tam kung sod, or one of their excellent fish menus (which get you stuffed for sure).
+}}
+
+===Splurge===
+
+*{{eat | name=Sara Restaurant | alt=ร้านอาหาร ซ่าร่า | url=http://www.nouvocityhotel.com | email= | address=Nouvo City Hotel, 2 Samsen Soi 2 | lat=13.76289 | long=100.49917 | directions=just a few metres inside Samsen Soi 2, across May Kaidee's 2 | phone=+66 2 282-7500 | tollfree= | fax= | hours=06:00-22:00 daily | price=500-600 baht | content=A long-standing halal restaurant part of the Nouvo City Hotel. The interior is decorated in a modern boutique style that gives it a romantic ambience. A friendly staff serves Thai, Indian and international cuisine. Try some Thai favourites, such as tom yam, papaya salad or fried chicken with basil.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+==Drink==
+===Coffee===
+Despite Khao San being recognized as the unofficial bar capital of Bangkok, coffee culture has slowly seeped into the area, with Phra Athit Road, in particular, home to a number of cafes. The following list aims to identify coffee shops with a unique character. Chains, which are ubiquitous in the area, and ordinary, nondescript cafes are not listed. 
+
+*{{drink
+| name=Black and Milk | alt= | url= | email=
+| address=17/2 Phra Athit Road, Chana Songkhram | lat=13.763595 | long=100.495857 | directions=opposite Phra Sumen Fort
+| phone=+66 614290966 | tollfree=
+| hours=Daily: 00:08-18:00 | price=
+| lastedit=2026-11-15
+| content=An open-fronted cafe (A/C on 1F). Excellent coffee and matcha drinks. 70s and 80s music. Polite and fast service. Free WIFI.
+}}
+*{{Drink|name=Coffee Context|address=47/1 Phra Athit Road, Chana Songkhram, Phra Nakho| url=https://www.facebook.com/p/Coffee-Context-100032359526875/ |directions=near entrance to Phra Athit Pier |phone=+66 90 979 0317|hours=Daily 08:00-16:00|content=A clean, fresh looking cafe. Large window. Hard, uncomfortable seating. Great coffee. Fast service. Breakfast and baked desserts}}
+* {{drink
+| name=Cup C Coffee Creation | alt= | url=https://www.facebook.com/cupccoffeecreation | email=
+| address=214 Thanon Tanao, Wat Bowon Niwet, Phra Nakhon | lat=13.755793 | long=100.498667 | directions=across the wide highway that dives Khao San from the rest of Rattanakosin
+| phone=+66 64 608 4697 | tollfree=
+| hours=09:00-18:00 | price=
+| content=Vintage cafe. Good Coffee. Specializes in fresh yogurt. Boring, elevator music.
+}}
+*{{Drink|name=H Cafe|address=12/142 Phra Athit Road| url=https://www.facebook.com/people/H-cafe-Phra-Athit-Road/100057291710587/ |phone=+66 96 795 9659|hours=10:00-22:00|content=Open fronted. Antique style. All day breakfasts. Excellent pancakes. Coffee}}
+*{{drink
+| name=Kayy Coffee | alt= | url=https://www.facebook.com/kayycoffee | email=
+| address=239 Talat Yot, Phra Nakhon | lat=13.761481 | long=100.499925 | directions=From Khao San, it's just before the pedestrian bridge that crosses the Banglamphu Canal
+| phone=+66 96 615 1964 | tollfree=
+| hours=Daily 08:00-17:00 | price=
+| lastedit=2026-11-13
+| content=Chic cafe with grey concrete walls. Plants. Good desserts. Excellent coffee. Sourdough combo breakfasts.
+}}
+* {{drink
+| name=Like Italy Cafe-Bakery | alt= | url=https://www.facebook.com/likeitalybakery/ | email=
+| address=96 Phra Athit Road. Chanasongkram, Phra Nakorn | lat=13.76278 | long=100.49455 | directions=Opposite entrance to Phra Athit Pier
+| phone=+66 89 776 6264 | tollfree=
+| hours=Daily 07:00-17:00 | price=
+| lastedit=2025-01-02
+| content=Small inside and sidewalk seating area. Excellent baked items. Only two items for breakfast. Good coffee
+}}
+*{{Drink|name=Pulse|address=1F, 100/6 Phra Athit Road, Chana Songkhram, Phra Nakhon|directions=opposite entrance to Phra Athit Pier|url=| phone=+66 82 836 4204 |hours=09:00-18:30|lastedit=2024-11-23|content=Modern, minimalist interior. Large tree-facing wondow. Excellent coffee. Cakes. Huge and loud sound system. Mostly elevator-type music. Popular with teenage Instagramers. No WIFI}}
+*{{drink
+| name=Sunforest | alt= | url= | email=
+| address=100/3 Phra Athit | lat= | long= | directions=Opposite entrance to Phra Athit Pier
+| phone=+66 83 229 6228 | tollfree=
+| hours=Daily: 07:00-19:00 | price=
+| content=Modern decor. Excellent coffee. Free WiFi. Standard desserts. Gelato. No meals, only pastries.
+}}
+*{{drink
+| name=Suriyon Old Town Cafe | alt= | url=https://www.facebook.com/people/Suriyon-Old-Town/61555292170651/ | email=
+| address=63-65 Samsen 1 Alley | lat= | long= | directions=On the corner of Samsen Road and Samsen 1 Alley
+| phone=+66 90 539 0998 | tollfree=
+| hours=Sat-Thu: 07:00-18:00 Fri: 07:00-17:00 | price=
+| lastedit=2024-11-20
+| content=A cool cafe. Metal seats. Rough wood tables. Concrete floor. Brick counter. Rock music, such as Pink Floyd. Simple healthy fruit-based breakfasts. Free WIFI. A little noisy at seats near open windows facing the highway.
+}}
+
+===Alcohol===
+
+{{infobox|One night in Khao San|While there is much more to see in Bangkok than Khao San... yeah yeah, blah blah, we all know that. Party time! Khao San Road has some of the best bars in town and spending one night of your trip here is a must.
+
+You might want to start with a romantic dinner and views over the Chao Phraya River.  A good alternative is the seafood at the al fresco terrace of '''Tom Yum Kung'''. If you want to save money, or want to have dinner at a typical Khao San-style restaurant, go for the seafood at '''Popiang House'''.
+
+Probably one of the most enjoyable activities on Khao San Road is people-watching. '''Center Khao Sarn''' has the best views of the bunch with many roadside seats. '''Mulligans''' is a worthy alternative, and great for conversation as there's no music outside.
+
+The locals flock to live performance bars and so should you — '''Adhere the 13th''' if you're into blues and jazz happens at '''Jazz Happens! Bar'''. If live music is not your thing, head to '''Bangkok Bar''', another popular bar among the locals.
+
+Most bars close around 01:00, but if you haven't had enough just yet,Just head back to Center Khao Sarn or Mulligans where you can wash a cold Chang beer down until 2am.}}
+
+Khao San Road has some of the cheapest bars in town, and these days even Thais head down to knock back a few. Khao San bars are mostly about relaxing — just sitting outside, looking at people and enjoying the atmosphere. Some just walk around with a beer in their hand. A can of Chang beer is 25 baht at 7-Eleven. Worth a look are a few street side VW vans converted to mobile bars, serving cocktails made from cheap liquor.
+
+The tourist crowd has spread to both Soi Rambuttri and Rambuttri Road in the north. Both of them have a relaxed pace great for people-watching. The bars have many seats lined up along the road and the music is slightly toned down for casual conversation. If you want to go where the locals go, there are some artsy/indie bars at Phra Athit Road and Ratchadamnoen Klang Road popular with local art students.
+
+*{{drink
+| name=Adhere the 13th | url= | email=
+| address=13 Samsen Rd | lat=13.76301 | long=100.49864 | directions=walk north along Chakrabongse Road, cross the bridge and you will find the bar at your left-hand side
+| phone=+66 8 9769-4613 | tollfree= | fax=
+| hours=18:00-00:00 daily | price=
+| content=A small blues bar. There is always a band playing on the live stage, so visiting this one is an absolute must if you're into blues. But even for those not into it, the intimate atmosphere and tight spaces are an interesting experience for everyone.
+}}
+* {{drink
+| name=Bangkok Bar | alt=บางกอก บาร์ | url= | email=
+| address=100 Rambuttri Rd | lat=13.75942 | long=100.49751 | directions=next to Suksabai Bar
+| phone=+66 2 629-4443 | tollfree= | fax=
+| hours=18:00-01:00 daily | price=
+| content=Bangkok Bar is a popular bar with local Thais. Live performances are given. Thursdays are busy, Fridays and Saturdays very crowded. A Chang beer is 70 baht, but the locals seem to drink bottles of scotch or cocktails.
+}}
+* {{drink
+| name=Brick Bar | url= | email=
+| address=GF, Buddy's Shopping Plaza, 265 Khao San Rd | lat=13.75860 | long=100.49848 | directions=at the far end of Buddy's Shopping Plaza
+| phone=+66 2 629-447 | tollfree= | fax=
+| hours=20:00-01:00 daily | price=Entry 150 baht
+| content=Brick Bar is an underground ska and reggae bar with live music performances. Its interior is in an old-fashioned Western style. It is very popular with the locals, and extremely crowded in weekends. Known to check IDs.
+}}
+*{{drink
+| name=Center Khao Sarn | alt=เซ็นเตอร์ ข้าวสาร | url= | email=
+| address=80-84 Khao San Rd | lat=13.75900 | long=100.49688 | directions=in the middle of Khao San Road's south side
+| phone=+66 2 282-4366 | tollfree= | fax=
+| hours=24 hours | price=
+| content=Easily the best spot for people-watching on Khao San Road. It's probably the largest venue, in the middle of the street, with its seats right beside the road; and it's always open. It's a great place to chat, sip a beer and lose track of time. There's also a pool table and simple dishes are served. And if you run out of money, there's an ATM at both sides of the bar.
+}}
+*{{drink
+| name=Gecko Bar | url= | email=
+| address=Soi Rambuttri | lat=13.76182 | long=100.49455 | directions=at the corner near Bella Bella House
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A relaxed open air bar on Soi Rambutri. With standard drinks prices and characterful staff, this is a great place to meet other travellers and watch the world go by. Large beer is around 70-80 baht.
+}}
+*{{drink
+| name=Golf Bar | alt= | url= | email=
+| address=65 Khao San Rd | lat=13.7593 | long=100.4968 | directions=opposite D&D Inn
+| phone=+66 93 021 4103 | tollfree= | fax=
+| hours= | price=
+| content=Small bar whose slogan is "Cocktails, very strong. We do not check ID card." One of the cheapest on the road with 50-baht small Chang beers and 200-baht buckets.
+}}
+* {{drink
+| name=Hippie de Bar | url= | email=
+| address=46 Khao San Rd | lat=13.75918 | long=100.49610 | directions=follow the Tom Yum Kung neon sign in an alley
+| phone=+66 2 629-3508 | tollfree= | fax=
+| hours=11:00-01:00 daily | price=
+| content=Psychedelic interior with mismatched furniture, but not really hippie style. Outside is a nice place to chill with a beer or cocktail. It's a bit off the main street, so no noise from there, but the reggae and tropical music are a bit too loud for a casual conversation.
+}}
+
+[[File:Ksrsnackcart.jpg|thumb|Drinking cart on Khao San Road]]
+
+* {{drink
+| name=Molly Bar | url= | email=
+| address=108 Rambuttri Rd | lat=13.75928 | long=100.49807 | directions=on the road that runs parallel to Khao San Road in the north
+| phone=+66 2 629-4074 | tollfree= | fax=
+| hours=13:00-01:00 daily | price=
+| content=There's a really relaxed vibe in this colonial-style bar. In the evening, there is a band playing in the corner. Don't expect a quality band, but the live music does give this bar its laid-back feel. It spills out onto the road with plenty of seating outside, so it is a nice alternative for people-watching. And there's a lot to see, as a diverse group of customers attend, including locals.
+}}
+* {{drink
+| name=Mulligans | alt=มัลลิแกน ไอริชบาร์ | url=https://www.facebook.com/mulliganskhaosan/ | email=
+| address=2F, Buddy's Shopping Plaza, 265 Khao San Rd | lat=13.75843 | long=100.49849 | directions=inside the Buddy Shopping Plaza
+| phone=+66 2 629-4477 | tollfree=
+| hours=24 hours | price=
+| content=Opened in 2009, this Irish pub has a daily promotion between 20:00 and 02:00, when a large beer or a cocktail sets you back 110 baht. The area downstairs is relaxed, and right beside the road, so a great place for talking and people-spotting. There is no music downstairs, but the atmosphere is still good as soft music comes from the other side of the street. Upstairs is a large Irish pub. There are often live performances there or you can just play the arcades.
+}}
+*{{drink
+| name=Sawasdee House | alt=สวีทตี้ เฮ้าส์ | url= | email=
+| address=147 Soi Rambuttri | lat=13.76094 | long=100.49639 | directions=at the corner of Soi Rambuttri and Chakrabongse Road
+| phone=+66 2 281-8138 | tollfree= | fax=
+| hours=24 hours | price=
+| content=Another people-watching spot, this time along Soi Rambuttri. The tables outside are good for conversation and people-watching, and you can smoke sheesha if you wish. You can also sit inside, but talking is more difficult as the music is very loud. The interior looks nice, with traditional Thai decoration all around. They have plenty of beers and cocktails available, as well as simple Thai dishes to go with them.
+}}
+*{{drink
+| name=Suksabai | alt=สุขสบาย เรสเทอรองด์ | url= | email=
+| address=96 Rambuttri Rd | lat=13.75956 | long=100.49755 | directions=opposite Viengtai Hotel
+| phone=+66 2 629-0298 | tollfree= | fax=
+| hours=24 hours | price=
+| content=Suksabai is touted as a restaurant, and they have a large menu with Thai, grill and Italian dishes in the 80-130 baht price range. While decent for budget travellers, the real attraction of this place is its outdoors seating. Seats are lined up onto the main road every night, which makes it is a good place to hang out, talk and watch football on the big screens. Beer and cocktails here are slightly cheaper than on Khao San Road; a large Chang beer goes for 80 baht. It's best to only go inside for the toilet, as its interior is rather uninspiring and messy.
+}}
+
+===Nightclubs===
+
+Bangkok's nightlife has a difficult time living up to its notorious reputation — and Khao San Road in particular. While many roadside bars are open 24 hours, nightclubs close at 02:00. Always bring your passport as all nightclubs are required to check it upon entry. Mostly the backpacker/hippie crowd, so shorts and flip flips abound. If you want to see the classier crowd, you will need to leave Khaosan road. Take a taxi to Route 66 on Royal City Avenue(RCA) or Funky Villa in the Thonglo district instead.
+
+* {{drink
+| name=The Club | url=http://www.theclubkhaosan.com/ | email=
+| address=123 Khao San Rd | lat=13.75923 | long=100.49680 | directions=in the middle of Khao San Road
+| phone=+66 2 629-1010 | tollfree= | fax=
+| hours=11:00-03:00 daily | price=Free entry
+| content=One of the better clubs on Khao San Road, and you can't miss it, as it has a huge purple neon sign. It is an Ibiza-style club that basically consists of one large room in Italian style. It might feel a bit overdone and pretentious for Western crowds, but Thai locals flock to this place in large numbers. Music styles played are house, electro, techno and trance.
+}}
+
+==Sleep==
+{{sleeppricerange|Under 1,000 baht|1,000 baht to 2,500 baht|Over 2,500 baht}}
+Accommodation directly on Khao San Road can be noisy late into the night due to bars and street activity. Travellers who prefer a quieter environment often choose guesthouses and small hotels on surrounding streets in Banglamphu or slightly further into Phra Nakhon, which remain within walking distance while offering a more relaxed atmosphere.
+
+Khao San Road is Bangkok's main backpacker drag. Cheap new guest houses spring up and disappear on a monthly basis, therefore accommodation is hard to recommend, but there is always something available for a small budget. As hipsters and upper class folks have been starting to discover the road, it is more and more becoming an area that has accommodations for every price class.
+
+Before checking into an unfamiliar place, always ask to see a room first, and don't be afraid to test the fan or the air-conditioning if you think you will need it. Some Khao San Road guest houses do not accept Thai guests, or any extra guests at all in some cases.
+
+===Budget===
+
+[[File:Newsiam2.jpg|thumb|Typical upper budget room for the area]]
+Most backpackers head straight for '''Khao San Road''' as it has the cheapest accommodation in all of Bangkok. Don't have high hopes on luxury if you're staying here. Most of these places are dark, dingy, unclean and if you're unlucky, you might have to spend the night with bedbugs. Any lodging on Khao San Road will be loud, and anything with exterior windows will get hot.
+
+Try walking a block or two off Khao San proper to find something a little quieter. '''Soi Rambuttri''', the small street past the police station, has reasonable guest houses, though can still be loud in the evenings. The street gets darker and quieter as it wraps around the temple grounds of Wat Chana Songkhram, where you can find some quiet guest houses. '''Samsen Road''' and the surrounding area is another escape from the noise and chaos with cheap guest houses at a further distance of the action.
+
+* {{sleep
+| name=Bella Bella House | alt=เบลล่า เบลล่า เฮ้าส์ | url= | email=
+| address=74 Soi Chana Songkhram | lat=13.76156 | long=100.49421 | directions=
+| phone=+66 2 629-3090 | tollfree= | fax=
+| hours= | price=200 Baht for shared bathroom rooms
+| checkin= | checkout=
+|lastedit=2024-12-26| content=Somewhat spartan rooms with shared bathrooms. No elevator. Upper floor rooms offer view over Wat Chana Songkhram. Internet access for a fee. Food and beer available in 1F restaurant. Staff can be gruff and unfriendly.
+}}
+* {{sleep
+| name=Bella Bella Riverview | alt= | url= | email=
+| address=6 Samsen 3 Alley, Wat Sam Phraya, Phra Nakhon | lat=13.76583 | long=100.49691 | directions=
+| phone=+66 2 628 8077, +66 849939073 (WhatsApp) | tollfree=
+| checkin= | checkout= | price=350 Baht (single) 400 Baht (twin)
+| lastedit=2024-11-19
+| content=Fan, no A/C. Basic but clean facilities. Private bathrooms. No drinking water or soap provided. Friendly service. Drinking water and cold drinks for sale at reception. Quiet location in alley. Free WIFI. Ten minute walk to Khao San and Phra Athit Pier. Reception closes at 21:00, but gate code sent after receipt of passport copy through WhatsApp.
+}}
+
+* {{sleep | name=Green House | alt=กรีนเฮ้าส์ | url=http://www.greenhousebkk.com/ | email= | address=84 Rambuttri Rd | lat=13.76005 | long=100.49698 | directions=right next to Merry V Guesthouse | phone=+66 8 6617-7717 | tollfree= | checkin= | checkout= | price=696 baht | content=A simple and functional guest house with 80 rooms close to Khao San Road. Some rooms are cleaner than others, so inspect before checking in. There's a wide range of rooms, including single, double and triple rooms with either fan or air-conditioning. Beside a guest house, it is also a restaurant, travel agency and internet cafe.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Jam Hostel | alt= | url=http://jamhostelbangkok.com/ | email=
+| address=9 Phra Sumen Rd, Chana Songkhram, Phra Nakhon | lat=13.7633 | long=100.4969 | directions=
+| phone=+66 2 282 3932 | tollfree=
+| checkin=14:00 | checkout=11:00 | price=380 baht for dorm, 1500 baht for private
+| lastedit=2020-01-15
+| content=Nice beds, clean bathrooms, friendly staff, laundry available, full breakfast every morning, daily activities. Big common area including kitchen, seating area and a nice deck in the back overlooking the canal.
+}}
+* {{sleep
+| name=K.S. House | alt=เคเอส เฮ้าส์ | url= | email=
+| address=133 Phra Sumen Rd | lat=13.76268 | long=100.49801 | directions=next to Siam Commercial Bank
+| phone=+66 2 629-1763 | tollfree=
+| checkin= | checkout= | price=350-520 baht
+| content=Another budget guest house that offers 55 standard rooms with either a fan or air-conditioning. They have a great cafe/restaurant with nice food set on a rooftop. Breakfast not included even though the website says so. Also, the free Wi-Fi does not reach most rooms. They do have internet terminals in the lobby, but you have to pay a fee to use them.
+}}
+* {{sleep
+| name=Lamphu House | alt=ลำพู เฮ้าส์ | url=http://www.lamphuhouse.com/ | email=
+| address=75 Soi Rambuttri | lat=13.76189 | long=100.49599 | directions=in the middle of Soi Rambuttri
+| phone=+66 2 629-5861 | tollfree= | fax=
+| checkin= | checkout= | price=400-980 baht
+| lastedit=2015-03-18
+| content=Lamphu House is a resort-style guest house. Even its cheapest rooms have bamboo beds and rattan lamps, giving it a modern and airy feel. Cheap rooms only have a fan, shared bathrooms and no windows, while the more expensive rooms have air-conditioning, ensuite and balconies overlooking the courtyard. A big plus is that you can store your backpack here for about 10 baht a day. You don't need to be a hotel guest to use this service. There's no internet inside the rooms, only the lobby area. This hotel is very popular and you will need to book in advance. The chances of getting a room just walking in are slim.
+}}
+* {{sleep
+| name=NapPark Hostel | url=http://www.nappark.com/ | email=
+| address=5 Tani Rd | lat=13.760798 | long=100.497484 | directions=near the Tani Road and Chakrabongse Road intersection
+| phone=+66 2 282-2324 | tollfree= | fax=
+| hours= | price=480-750 baht per person
+| checkin= | checkout=
+| content=Absolutely great place to stay for backpackers as it has a Thai-style homey decoration with Thai cushions and garden surroundings. Rooms are dorms, but the bathrooms are among the cleanest of Khao San Road and there is free high-speed Wi-Fi throughout the building. The English-speaking staff are really nice and ready to help you 24 hours a day. You can chill out at their chic and cosy coffee bar.
+}}
+* {{sleep
+| name=New Central Guest House | alt= | url=https://www.facebook.com/newcentralguesthouse | email=
+| address=81/1 Wat Bowon Niwet, Phra Nakhon | lat=13.7588 | long=100.49961 | directions=in the alley behind Burger King
+| phone=+66 89 511 4149 | tollfree=
+| checkin= | checkout= | price=200-300 baht
+| content=This is a very basic guest house with small rooms, but it is quite cheap (and close to Khao San Road). They have no facilities, except for a free Wi-Fi hotspot, which doesn't reach every room. Toilets can be broken, and then need a bucket to flush. Ensuite showers work fine though. The doors are locked at night, so knock hard to wake up the owner and he can let you in. Unfortunately popular with the older male contingent, who can be violent towards the guests — both the hotel's and their own.
+}}
+* {{sleep | name=New Siam II | alt=นิวสยาม 2 | url=https://www.newsiam.net/ns/ | email= | address=50 Phra Athit Rd | lat=13.76142 | long=100.49316 | directions=right around the corner from Soi Rambuttri | phone=+66 2 629 0101 | tollfree= | checkin= | checkout=11:00 | price=690-840 baht | lastedit=2017-11-27 | content=This guesthouse is far enough off the main drag to be quiet, but close enough so you can still walk to Khao San Road. The rooms are fairly sized, clean and well-maintained. Most rooms are air-conditioned, have hot showers and have safe boxes available. The common area has a basic restaurant, a swimming pool, sofas, lockers and staff is available 24 hours.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Penpark Place | alt=เพ็ญภาค เพลส | url=http://www.penparkplace.com/ | email=
+| address=22 Samsen Soi 3 | lat=13.76546 | long=100.49773 | directions=a fair hike inside Soi 3
+| phone=+66 2 281-4733 | tollfree= | fax=
+| hours= | price=450-750 baht
+| checkin= | checkout=
+| content=This hotel is quite far from Khao San Road, but on the plus side, that's why this hotel is in such a peaceful environment. It is a clean and quiet place with a nice garden and river view at the rooftop. Rooms are quite large with a wide window. High-speed internet and free Wi-Fi available. A good place to relax, meet friends, and to have an early-morning coffee.
+}}
+* {{sleep | name=Rainbow Guest House | alt=เรนโบว์ เกสท์เฮ้าส์ | url=http://www.khaosanhostel.net/ | email= | address=43 Chakrabongse Rd | lat=13.75943 | long=100.49525 | directions= | phone=+66 2 280-6648 | tollfree= | fax= | checkin= | checkout= | price=dorm 150 baht, private room 350-600 baht | content=This place is basic, but its priced for it. They have air-conditioned dorm rooms that are good value. Amenities include free Wi-Fi, nice Indian food and beer, and free private security lockers for all guests (you can use your own padlock or borrow one of theirs). The noise can be troublesome though for the private rooms in the front, but the dorms in the back are quieter.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Rambuttri Village Inn | alt=รามบุตรี วิลเลจ อินน์ | url=http://www.rambuttrivillage.com/ | email=
+| address=95 Soi Rambuttri | lat=13.76169 | long=100.49630 | directions=in the middle of Soi Rambuttri
+| phone=+66 2 282-9162 | tollfree= | fax=
+| hours= | price=700-1500 baht
+| checkin= | checkout=
+| content=Quiet series of uninspired buildings with small rooms, its main draw is its relaxing rooftop swimming pool. However, their website neglects to mention that it shuts down at 18:00 despite alluring photographs suggesting otherwise. Its rooms range from basic fan rooms to "deluxe" air-conditioned rooms. Biggest issue is the staff. If you have a problem, neither staff nor management will care about complaints nor will they offer refunds or compensation, even if it is the hotel's fault. They require a 1,000-baht refundable key deposit that can only be paid in cash (Thai baht only). If you cannot produce the deposit, they will not let you in your room even if you have already paid for it beforehand. There is no communal area. Free Wi-Fi.}}
+* {{Sleep|name=Riverline Guesthouse|address=59 1 Samsen 3 Alley, Khwaeng Wat Sam Phraya, Khet Phra Nakhon|directions= at the top end of Khan San Road, take a right. Take a left just after crossing over the canal|phone=|email=|lat=13.76545 | long=100.49655|lastedit=2024-11-19|content=Cheap and quiet. Family-run guesthouse. View of river from terrace. Free Wi-fi. Reports of scams and theft.}}
+* {{sleep | name=Star Dome Inn | alt=สตาร์ โดมอินน์ | url=http://www.stardomegroup.com | email= | address=104/1 Rambuttri Rd | lat=13.75935 | long=100.49762 | directions=in the road that runs parallel to Khao San Road in the north | phone=+66 2 629-1136 | tollfree= | fax= | hours= | price=400-600 baht | checkin= | checkout= | content=All rooms have a private bathroom with cold water. Hot water is only available in the more expensive rooms. Internet is available for 60 baht per hour and there are laundry facilities. The inn is next to a disco/pub, so expect excessive noise in the lower floor rooms.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Thai Cozy House | alt=ไทย โคซี่ เฮ้าส์ | url=http://www.thaicozyhouse.com | email= | address=111/1-3 Tani Rd | lat=13.76035 | long=100.49828 | directions=at the Tani Road and Sip Sam Hang Road intersection | phone=+66 2 629-5870 | tollfree= | fax= | hours= | price=550-1,000 baht | checkin= | checkout= | content=Family-run guest house with decent rooms that have cable TV, fridge, air-conditioning and hot shower. The cheaper rooms do not have windows. It is just far away enough from the crowds, but close enough to the action. They also have plenty of other services, including a restaurant, travel agent and internet.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+===Mid-range===
+
+There are several mid-range hotels in the area, with swimming pools, mini bars, etc. Mid-range covers a wide spectrum, from decent three-star hotels to upper class guest houses. '''Phra Athit Road''' is a good place to start looking, its location right beside the Chao Phraya River made it home to some more luxurious hotels.
+
+* {{sleep | name=Amarin Inn | alt=อัมรินทร์อิน | url=http://www.amarininn.com | email= | address=96 Trok Surau Chakrabongse | lat=13.76267 | long=100.49708 | directions=from Santichaiprakan Park, walk to Phra Sumen Road, then pass the 7-Eleven and you'll see the Amarin Inn sign on the right | phone=+66 2 282-2796 | tollfree= | fax= | hours= | price=800-1,500 baht | checkin= | checkout= | content=It is down a long alley — far away from the noise of the main street, but only a few minutes walk from the action. It is fairly clean and spacious rooms of an older style, all with air-conditioning and en-suite bathrooms. Guests are allowed onto the roof to look at the Bangkok skyline, a rarity in the area. Wi-Fi is available on all floors and there is a free internet terminal.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Bhiman Inn | alt=พิมาน อินน์ | url=http://www.bangkok.com/bhimaninn/ | email=
+| address=55 Phra Sumen Rd | lat=13.76332 | long=100.49699 | directions=in the middle of Phra Sumen Road
+| phone=+66 2 282-6171 | tollfree= | fax=
+| checkin= | checkout= | price=1,200-1,300 baht
+| content=This boutique hotel, with a rather odd logo, is a sister hotel of the Viengtai and is a bit cheaper. It is a fifteen-minute walk north of Khao San Road. Staff friendly, good swimming pool, but poor breakfast offering very little choice.
+}}
+* {{sleep
+| name=Buddy Lodge | alt=บัดดี้ ลอดจ์ | url=http://www.buddylodge.com | email=
+| address=BF, Buddy's Shopping Plaza, 265 Khao San Rd | lat=13.75877 | long=100.49861 | directions=in the shopping plaza behind Mulligans
+| phone=+66 2 629-4477 | tollfree= | fax=
+| checkin= | checkout= | price=1,500-3,600 baht
+| content=One of the few mid-range hotels right on Khao San Road. Rooms are good with fridge, TV, phone and air conditioning. It has a great rooftop pool, balcony, room service, free Wi-Fi and bar. They also have a gym for 200 baht per day.
+}}
+* {{sleep
+| name=Cha Cha Villa | alt=โรงแรม วิลล่า ชาช่า | url=http://www.villachacha.com/ | email=
+| address=36 Tani Rd | lat=13.76048 | long=100.49740 | directions=near the intersection with Chakrabongse Road
+| phone=+66 2 280-1025 | tollfree= | fax=
+| hours= | price=1,450-2,750 baht
+| checkin= | checkout=
+| content=Nice looking boutique hotel that is especially worth it for its amazing jungle gardens that include a waterfall and a pool. It also has a nice garden restaurant. Rooms have all the amenities, including air-conditioning, cable TV, en-suite bathroom and coffee/tea facilities. The views are a bit deceiving though. Do not leave valuables from your room, as you have to be careful with the cleaning staff. There are also no lockers available.
+}}
+* {{sleep | name=D&D Inn | alt=ดี แอนด์ ดี อินน์ | url=http://www.khaosanby.com | email= | address=68-70 Khao San Rd | lat=13.75918 | long=100.49643 | directions=at the police station side of Khao San Road | phone=+66 6290 5268 | tollfree= | fax= | hours= | price=750-1,100 baht | checkin= | checkout= | content=A huge hotel (by Khao San Road standards) with a roof-top swimming pool, massage facilities, and a very clean and efficient 24 hour internet cafe. All rooms have attached bathrooms, air-conditioning, TV, and rates include breakfast and use of the pool. They do not allow check-in until after 13:00.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Diamond House | alt=ไดมอนด์ เฮาส์ | url=http://www.thaidiamondhouse.com/ | email=
+| address=4 Samsen Rd | lat=13.76277 | long=100.49880 | directions=
+| phone=+66 2 629-4008 | tollfree= | fax=
+| hours= | price=900-2,000 baht
+| checkin= | checkout=
+|lastedit=2024-11-21| content=A chic boutique hotel in the quieter Samsen area. Cheaper-end rooms are small and do not have windows. Others overlook a canal. Chinese Taoist temple below. Spotlessly clean. Cosy Thai atmosphere. Warm and welcoming communal area. Staff are very helpful and knowledgeable. Rates online are much  lower that walk-in rates. A seven to ten minute walk to Khao San Road.
+}}
+* {{sleep
+| name=Khaosan Palace | alt=ข้าวสาร พาเลซ อินน์ | url=http://www.khaosanpalace.com | email=
+| address=139 Khao San Rd | lat=13.75927 | long=100.49725 | directions=in the middle of Khao San Road
+| phone=+66 2 282-0578 | tollfree= | fax=
+| hours= | price=1,000 baht
+| checkin= | checkout=
+| content=A fairly basic guest house right in the middle of the action with an impressive Thai-style entrance and rooftop pool. The rooms are a bit on the small side, but always clean and include cable television, cold or hot shower and air-conditioning or fan. The pictures on their website do seem nicer than they are in reality though. Big downside of this hotel is the noise from nearby cafes, expect excessive noise till about 04:00 if your room is at the road side.
+}}
+* {{sleep | name=New Siam River Side | alt=นิวสยาม ริเวอร์ไซด์ | url=http://www.newsiam.net/ns/newsiam4.php | email= | address=21 Phra Athit Rd | lat=13.76193 | long=100.49290 | directions=from Phra Athit pier, take a right into Phra Athit Road and walk | phone=+66 2 629-3535 | tollfree= | fax= | hours= | price=1,590-2,590 baht | checkin= | checkout= | content=A great location at the banks of the Chao Phraya River, with the express boat pier and the Khao San Road area closeby. If you're willing to pay extra for it, make sure that you actually book a "river view room", as many of the other ones face the road! Rooms are quiet, clean and just good. The breakfast is big and varied, and served buffet-style beside the pool and river. Definitely worth it. The attached restaurant can also be visited by non-guests and mains go for 100 baht or less.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=New World City Hotel | alt=โรงแรม นิวเวิลด์ ซิตี้ | url=http://newworldcityhotel.com/ | email=
+| address=2 Samsen Rd | lat=13.76260 | long=100.49920 | directions=immediately take a right after crossing the canal at Chakrabongse Road
+| phone=+66 2 281-5596 | tollfree= | fax=
+| hours= | price=1,200-4,500 baht
+| checkin= | checkout=
+| content=This hotel is for those on a lower mid-range budget. Rooms are okay, and some of them have a fun view over the canal. Some rooms are a bit dated though. It's only a short walk to Khao San Road, but is still far enough not to be annoyed by noise.
+}}
+
+===Splurge===
+
+*{{sleep
+| name=Baan Chantra | alt= | url=http://www.baanchantra.com/ | email=
+| address=120/1 Samsen Rd | lat=13.76503 | long=100.50005 | directions=walk north along Chakrabongse Road, cross the bridge, then a fair hike along Samsen Road, hotel on the right-hand side
+| phone=+66 2 628-6988 | tollfree= | fax=
+| checkin= | checkout= | price=2,700-4,500 baht
+| content=Baan Chantra is an upmarket hotel in a beautiful Thai historic home dating from 1936. The front rooms overlook the busy road, but it is relatively quiet at night. The rooms are spotless with ensuites, air conditioning, mini-bar and a full breakfast. The staff are very helpful.
+}}
+* {{sleep
+| name=Navalai River Resort | alt=นวลัย ริเวอร์ รีสอร์ท | url=http://www.navalai.com | email=
+| address=45/1 Phra Athit Rd | lat=13.76314 | long=100.49432 | directions=in front of Phra Athit pier
+| phone=+66 2 280-9955 | tollfree= | fax=
+| hours= | price=3,000-4,500 baht
+| checkin= | checkout=
+| content=Great riverside view of the Chao Phraya as you can hear the river flowing. The room looks spectacular; the style of the interior combines Thai traditional design with modern decoration. There's Wi-Fi available that works inside the rooms. Also has a great restaurant downstairs, the Aquatini Bar and Restaurant that is listed separately in the Eat section.
+}}
+* {{sleep | name=Nouvo City Hotel | url=http://www.nouvocityhotel.com | email= | address=2 Samsen Soi 2 | lat=13.76274 | long=100.49928 | directions=right next to the New World City Hotel, across from May Kaidee's 2 | phone=+66 2 282-7500 | tollfree= | fax= | hours= | price=2,800-15,000 baht | checkin= | checkout= | content=A new boutique hotel with very nice rooms, a roof-top swimming pool, complete spa, free Wi-Fi for guests and a halal restaurant. Buffet breakfast is included with the price.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Viengtai Hotel | alt=โรงแรม เวียงใต้ | url=http://www.viengtai.co.th/ | email= | address=42 Rambuttri Rd | lat=13.75989 | long=100.49759 | directions=at the road that runs parallel to Khao San Road in the north | phone=+66 2 280-6434 | tollfree= | fax= | hours= | price=2,400-5,200 baht | checkin= | checkout= | content=This hotel is a popular choice for Thais visiting Bangkok. Rooms are large and have air conditioning, but are not really inspiring and the ones facing the road can be noisy because of the bars. It has a big pool. The staff are superbly efficient and friendly as they are in most hotels. The breakfast is superb, offering many choices among different cuisines.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+==Cope==
+
+===Laundry=== 
+There are plenty of places around Khao San that do your '''laundry'''. The general tariff is around 25-40 baht per kilo, and it's ready to be picked up the next day. Look around, as some laundromats even offer same-day pickup if you bring it in before 15:00. 
+
+===Luggage storage===
+The Rambuttri Village Inn offers a storage facility, charging 20 baht per day.
+
+===Supplies=== 
+There are a number of alleys hosting fruit stalls along Soi Kraisi (road parallel with Thanon Tani). Health foods and herbal teas are available from Pordee Health Shop on Phra Athit Road (between Phra Sumen Fort and the entrance to Phra Athit Pier).
+
+===Toilets===
+If you don't stay at the road, '''toilets''' can be difficult to find. There is a reasonably clean one inside Buddy's Shopping Plaza — walk all the way in and take a right before entering Brick Bar. Price is 5 baht, but there are long queues at busy nights. Another public toilet can be found all the way inside Sunset Street, passing Starbucks on the left. Entry 5 baht. You can also try Burger King at the eastern end of the road.
+
+==Stay safe==
+
+[[File:Tuktukkhaosan.jpg|thumb|Never enter a tuk-tuk if someone else is trying to convince you]]
+
+Khao San Road is the worst district in Bangkok when it comes to '''scams and annoyances'''. Be very skeptical of anyone telling you that your intended destination is closed. If someone offers you a free whole-day tuk-tuk ride, smile faintly and keep on walking. If you agree to this, you probably will get a free tuk-tuk ride all day, but the only thing you will see are dozens of shops where you get tricked into buying worthless gems, while the driver gets a commission. Never enter a tuk-tuk if someone else is trying to get you into one. A recent scam involves cheap transport offers to discos, massage parlours etc. late at night. The unwary who take up these offers will find themselves dropped off on a quiet street (shortcut), where the tuk-tuk has accomplices waiting to assault and rob any gullible tourists. Better pull over a taxi yourself.
+
+Beware of '''private bus companies''' around Khao San Road offering direct trips from Bangkok to other cities with "VIP buses". Some are reputable and will be able to provide you with a great deal, but many of them are shopfronts for scam artists and dodgy services. The so-called direct "VIP" trips may end up changing three or four uncomfortable minibuses to the destination, and the 10-11 hour trip may as well turn into 17–18 hours. Also, you are likely to be hit for extra charges for various dubious services along the way and many operators will intentionally slow down the journey so you arrive in the middle of the night and can be coaxed into choosing their guest house — invariably the crappiest place, but pays the agency the highest commissions. Worst of all, since you have paid in advance, you have no recourse of any kind when this happens. Trips to [[Siem Reap]] in [[Cambodia]] are notorious for this. You can ask around Khao San Road, as a lot of people start and end their journeys there, and use an agent which another traveller has used without any hassles. But it is probably a better idea to do the trips independently using public BKS buses from the main bus terminals.
+
+Beware of the '''travel agent''' shops throughout Bangkok offering travel packages; day trips, and tickets to tourists attractions. Often you will be taken to one of these travel agent shops as a stop on a tuk-tuk ride but do not purchase anything from these shops as they are not regulated in anyway, do not be fooled by the 'certificates' and stamps of approval as all the shops easily forge such documents. The scammers are professionals at persuading you to believe that they are the cheaper than doing it off your own back but this is not true. South-East Asia is one of the only places in the world that it is actually effective to travel as you go, which is why large travel companies such as STA Travel do not find it worthwhile investing in packages in Thailand, they only offer flights and upper market hotels because it is cheaper to book accommodation, domestic travel and tourist attractions on your own and from the hostels, train stations, and tourist attractions respectively. A common trick to sell you the package they want is to tell you that some islands are full of wild animals at a certain time of year or that boats do not go to these specific destinations. Please do not be fooled, almost all of your holiday preparation can be done from reading articles at home, these tourist shops can sell within their own network and you will end up in the worst locations in terms of accommodation.
+
+The police station, at the western end of Khao San Road, could be a valuable resource for travellers in trouble. However, extreme caution should be exercised when asking them for advice with regards to booking tickets — they will often arrange a tuk-tuk to an "approved agency" for you (which seems great and normally a better deal than you would be able to arrange), but the prices offered by the agency they send you to may be 2-3 times the price you could get elsewhere. Often, the tuk-tuk driver, on seeing you come out of the first agency without having bought a ticket, will take you to a second agency "...for no extra..." only to have the same or similar price quoted.
+
+Be sure to read the [[Bangkok#Stay safe|Stay safe]] section of the main Bangkok article for other scams you should look out for.
+
+==Connect==
+
+{{marker|type=listing|name=Sawasdee Bangkok Inn|alt=สวัสดี บางกอก อินน์|lat=13.75850|long=100.49681}} has three computers set up that cost 10 baht for 15 minutes of surfing. It is a short walk through an alley in the middle of Khao San Road. The standard rate in the area is about 1 baht for 1 minute. Be aware that some cafes have applied limitations on their terminals, such as on printing documents and saving digital files — check whether this is the case before paying for it.
+
+You can send (and even receive) post at one of the area's two post offices. {{marker|type=listing|name=Ratchadamnoen Post Office|lat=13.75785|long=100.49980}} is a short walk through the alley behind Burger King. {{marker|type=listing|name=Banglamphubon Post Office|lat=13.76043|long=100.49903}} is not far either; it's in front of Wat Bowonniwet. From the eastern side of Khao San Road, just follow Tanao Road in northwards direction and take a right at the roundabout.
+
+==Go next==
+
+Famous sites within walking distance from Khao San Road include the '''Grand Palace''' (with '''Wat Phra Kaeo'''), '''Wat Pho''', '''Wat Arun''', '''Sanam Luang''', '''Wat Ratchanaddaram''' and the '''Golden Mount'''. See [[Bangkok/Rattanakosin|Rattanakosin]] for details. There are also some more adventurous options:
+
+* If you're up for a fun walk, hike to the '''Royal Barges National Museum''' at the other side of the river in [[Bangkok/Thonburi|Thonburi]]. The walking tour goes over the Pinklao Bridge, through a typical folk neighbourhood (follow the signs) and ends with the royal barges.
+* Only on weekends, the '''Taling Chan Floating Market''' in [[Bangkok/Thonburi|Thonburi]] can be reached by bus 79 from Ratchadamnoen Klang Road. Ask a local where to get off or you might get lost.
+
+{{stardistrict}}
+{{geo|13.7607|100.4993|zoom=16}}
+{{IsPartOf|Bangkok}}

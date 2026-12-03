@@ -258,7 +258,9 @@ def make_price(amount: float, currency: str, price_type: str, retrieved_at: str,
                fx: Optional[Callable[[str, str], float]] = None, **extra) -> dict:
     p = {"amount": amount, "currency": currency, "basis": "per_person", "price_type": price_type,
          "includes_taxes_fees": None, "retrieved_at": retrieved_at, **extra}
-    if currency != target_currency and amount > 0:
+    if amount == 0:
+        p["currency"] = target_currency  # free is free in any currency; keeps every price in the request currency
+    elif currency != target_currency:
         if fx is None:
             raise ValueError("fx required for non-target currency")
         rate = fx(currency, target_currency)
