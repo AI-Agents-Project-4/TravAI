@@ -297,25 +297,47 @@ class _Slot:
     where: str = "middle"  # start | middle | end
 
 
+@dataclass(frozen=True)
+class _Travel:
+    """The buffer before an item, and what the UI says about it (api-contract `travel_*`)."""
+
+    minutes: int = 0
+    origin: str | None = None  # hotel | previous_stop | via_hotel
+    basis: str | None = None  # distance | unknown_location
+
+
+def _estimate(a: Point | None, b: Point | None, origin: str, transport_mode: str) -> _Travel:
+    basis = "distance" if a is not None and b is not None else "unknown_location"
+    return _Travel(buffer_minutes(a, b, transport_mode), origin, basis)
+
+
 def _travel_to(
-    slot: _Slot, here: Point | None, base: Item | None, started: bool, transport_mode: str
-) -> int:
-    """Minutes to get from where the traveler is to the start of `slot` (see travel.py).
+    slot: _Slot,
+    here: Point | None,
+    at_hotel: bool,
+    base: Item | None,
+    started: bool,
+    transport_mode: str,
+) -> _Travel:
+    """Travel from where the traveler is to the start of `slot` (see travel.py).
 
     `started` is False until there is somewhere to travel from: the day's hotel, or an
-    earlier item that day. Arrival transport ("start") is where the day begins, so it has
-    no travel before it. Departure transport goes via the hotel to collect the bags. A day
-    trip's duration already includes the round trip from the base, so it only gets the
-    minimum buffer.
+    earlier item that day. `at_hotel` is True while the traveler is still at (or back at)
+    the hotel. Arrival transport ("start") is where the day begins, so it has no travel
+    before it. Departure transport goes via the hotel to collect the bags. A day trip's
+    duration already includes the round trip from the base, so it only gets the minimum
+    buffer, with no basis to report.
     """
     item = slot.item
     if not started or (item.kind == "transport" and slot.where == "start"):
-        return 0
+        return _Travel()
+    origin = "hotel" if at_hotel else "previous_stop"
     if item.kind == "transport":
-        return buffer_minutes(here, point(base) or point(item), transport_mode)
+        origin = "hotel" if at_hotel else "via_hotel"
+        return _estimate(here, point(base) or point(item), origin, transport_mode)
     if item.role == "day_trip":
-        return MIN_BUFFER_MINUTES
-    return buffer_minutes(here, point(item), transport_mode)
+        return _Travel(MIN_BUFFER_MINUTES, origin, None)
+    return _estimate(here, point(item), origin, transport_mode)
 
 
 def _time_day(
@@ -338,6 +360,7 @@ def _time_day(
     )
     t, active = DAY_START, 0
     here, started = point(base), base is not None
+    at_hotel = started
     out: list[Scheduled] = []
     misfits: list[tuple[_Slot, str]] = []
     for slot in ordered:
@@ -346,17 +369,28 @@ def _time_day(
         if minutes == 0:
             out.append(Scheduled(slot.item.id, None, None, slot.locked))
             continue
-        arrive = t + _travel_to(slot, here, base, started, transport_mode)
-        fits, begin, reason = _fits_hours(slot.item, day, arrive, minutes)
+        travel = _travel_to(slot, here, at_hotel, base, started, transport_mode)
+        fits, begin, reason = _fits_hours(slot.item, day, t + travel.minutes, minutes)
         if fits and (begin + minutes > DAY_END or active + minutes > ACTIVE_MINUTES):
             fits, reason = False, "The day is already full."
         if not fits and not keep:
             misfits.append((slot, reason))
             continue
-        out.append(Scheduled(slot.item.id, _clock(begin), _clock(begin + minutes), slot.locked))
+        out.append(
+            Scheduled(
+                slot.item.id,
+                _clock(begin),
+                _clock(begin + minutes),
+                slot.locked,
+                travel_minutes=travel.minutes,
+                travel_from=travel.origin,
+                travel_basis=travel.basis,
+            )
+        )
         t, active, started = begin + minutes, active + minutes, True
-        if slot.item.role == "day_trip":
-            here = point(base)  # its duration includes getting back
+        at_hotel = slot.item.role == "day_trip"  # its duration includes getting back
+        if at_hotel:
+            here = point(base)
         elif slot.item.kind == "transport":
             here = point(slot.item) or point(base)
         else:

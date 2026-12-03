@@ -88,6 +88,10 @@ class ScheduledItem(BaseModel):
     start_time: str | None = Field(default=None, pattern=r"^\d{2}:\d{2}$")
     end_time: str | None = Field(default=None, pattern=r"^\d{2}:\d{2}$")
     locked: bool = False
+    # Planner output: the travel buffer before this item, rounded up. 0 or null = none.
+    travel_minutes: int | None = Field(default=None, ge=0, le=24 * 60)
+    travel_from: Literal["hotel", "previous_stop", "via_hotel"] | None = None
+    travel_basis: Literal["distance", "unknown_location"] | None = None
 
 
 class Day(BaseModel):
