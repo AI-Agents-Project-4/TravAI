@@ -106,9 +106,25 @@ function mapDays(plan: Plan, fn: (day: Day) => Day): Plan {
   return { ...plan, days: plan.days.map(fn), saved: false };
 }
 
+function withoutTravel(item: ScheduledItem): ScheduledItem {
+  const copy = { ...item };
+  delete copy.travel_minutes;
+  delete copy.travel_basis;
+  return copy;
+}
+
+/**
+ * A day whose items changed. Travel times describe the trip from the item
+ * before, so once items are added, moved or removed they may be wrong: drop
+ * them until the planner re-times the day in a redraft.
+ */
+function changedDay(day: Day, items: ScheduledItem[]): Day {
+  return { ...day, items: items.map(withoutTravel) };
+}
+
 export function removeItem(plan: Plan, dayNumber: number, index: number): Plan {
   return mapDays(plan, (d) =>
-    d.day === dayNumber ? { ...d, items: d.items.filter((_, i) => i !== index) } : d,
+    d.day === dayNumber ? changedDay(d, d.items.filter((_, i) => i !== index)) : d,
   );
 }
 
@@ -119,8 +135,8 @@ export function moveItem(plan: Plan, fromDay: number, index: number, toDay: numb
   if (!item) return plan;
   const moved: ScheduledItem = { option_id: item.option_id, locked: true };
   return mapDays(plan, (d) => {
-    if (d.day === fromDay) return { ...d, items: d.items.filter((_, i) => i !== index) };
-    if (d.day === toDay) return { ...d, items: [...d.items, moved] };
+    if (d.day === fromDay) return changedDay(d, d.items.filter((_, i) => i !== index));
+    if (d.day === toDay) return changedDay(d, [...d.items, moved]);
     return d;
   });
 }
@@ -128,8 +144,21 @@ export function moveItem(plan: Plan, fromDay: number, index: number, toDay: numb
 /** Adds an option to a day. An added item is locked. */
 export function addItem(plan: Plan, optionId: string, toDay: number): Plan {
   return mapDays(plan, (d) =>
-    d.day === toDay ? { ...d, items: [...d.items, { option_id: optionId, locked: true }] } : d,
+    d.day === toDay ? changedDay(d, [...d.items, { option_id: optionId, locked: true }]) : d,
   );
+}
+
+/**
+ * Day numbers whose items differ from `base` (added, moved or removed). Their
+ * times and travel are only settled by the next redraft.
+ */
+export function editedDays(base: Plan, edited: Plan): Set<number> {
+  const ids = (d: Day | undefined) => (d ? d.items.map((i) => i.option_id).join("\n") : "");
+  const out = new Set<number>();
+  for (const d of edited.days) {
+    if (ids(d) !== ids(base.days.find((b) => b.day === d.day))) out.add(d.day);
+  }
+  return out;
 }
 
 export function toggleLock(plan: Plan, dayNumber: number, index: number): Plan {

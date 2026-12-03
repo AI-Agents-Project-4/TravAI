@@ -29,7 +29,18 @@ export type ScheduledItem = {
   end_time?: string;
   /** True = the user placed it, so a redraft must keep it. */
   locked: boolean;
+  /**
+   * Estimated minutes to get here from the previous item, or from the hotel
+   * for the day's first item. Rounded up by the planner. Absent when there's
+   * no travel before it, or the day was edited since the planner timed it.
+   * (Proposed in the contract; the backend doesn't send it yet.)
+   */
+  travel_minutes?: number;
+  /** "unknown_location": a place has no coordinates, so it's a long default. */
+  travel_basis?: TravelBasis;
 };
+
+export type TravelBasis = "distance" | "unknown_location";
 
 export type Day = { day: number; date?: string; items: ScheduledItem[] };
 

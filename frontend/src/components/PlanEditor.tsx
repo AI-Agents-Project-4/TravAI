@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { useEffect, useId, useLayoutEffect, useMemo, useState } from "react";
 import { api } from "@/lib/api";
-import { categoryLabel, formatMoney } from "@/lib/format";
+import { categoryLabel, formatDuration, formatMoney } from "@/lib/format";
 import {
   addableOptions,
   addItem,
+  editedDays,
   indexOptions,
   isOverBudget,
   moveItem,
@@ -15,7 +16,7 @@ import {
   runningTotal,
   toggleLock,
 } from "@/lib/plan";
-import type { DroppedItem, Option, Plan } from "@/lib/types";
+import type { DroppedItem, Option, Plan, ScheduledItem } from "@/lib/types";
 import { Price } from "./Price";
 import { card, primaryButton, secondaryButton } from "./styles";
 import { WarningList } from "./WarningList";
@@ -32,6 +33,23 @@ const smallButton =
 
 function errorMessage(e: unknown, fallback: string) {
   return e instanceof Error ? e.message : fallback;
+}
+
+/**
+ * The planner's travel estimate before an item, worded like a price estimate:
+ * rounded up, labeled, and honest when the place's location is unknown.
+ */
+function TravelBefore({ item, first }: { item: ScheduledItem; first: boolean }) {
+  if (item.travel_minutes === undefined) return null;
+  const from = first ? "from your hotel" : "from the previous stop";
+  const unknown = item.travel_basis === "unknown_location";
+  return (
+    <p className="text-xs text-zinc-500 dark:text-zinc-400">
+      <span aria-hidden>↓ </span>
+      About {formatDuration(item.travel_minutes)} {from}
+      {unknown ? " (estimate; exact location unknown, so it's set long)" : " (estimate)"}
+    </p>
+  );
 }
 
 /** Loads a plan and the options it can draw from, then hands off to the editor. */
@@ -90,6 +108,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
   const total = runningTotal(base, plan, index);
   const over = isOverBudget(total.total, plan.budget);
   const edited = plan !== base;
+  const changedDays = editedDays(base, plan);
   const addable = addableOptions(plan, options);
   const flight = plan.flight_option_id ? index.get(plan.flight_option_id) : undefined;
   const hotel = plan.hotel_option_id ? index.get(plan.hotel_option_id) : undefined;
@@ -213,6 +232,11 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                 Day {day.day}
                 {day.date && <span className="ml-2 text-sm font-normal text-zinc-500">{day.date}</span>}
               </h2>
+              {changedDays.has(day.day) && day.items.length > 0 && (
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  You changed this day. Times and travel between stops update when you redraft.
+                </p>
+              )}
               {day.items.length === 0 && <p className="text-sm text-zinc-500">Nothing planned yet.</p>}
               <ol className="flex flex-col divide-y divide-zinc-200 dark:divide-zinc-800">
                 {day.items.map((item, i) => {
@@ -221,6 +245,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                   return (
                     <li key={`${item.option_id}-${i}`} className="flex flex-col gap-2 py-3 sm:flex-row sm:items-start sm:justify-between">
                       <div className="flex flex-col gap-0.5">
+                        <TravelBefore item={item} first={i === 0} />
                         <span className="font-medium">
                           {item.start_time && (
                             <span className="mr-2 text-sm tabular-nums text-zinc-500">

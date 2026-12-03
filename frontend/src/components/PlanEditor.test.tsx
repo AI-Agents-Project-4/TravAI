@@ -99,6 +99,45 @@ describe("PlanEditor", () => {
     expect(within(day1).getByRole("button", { name: "Keep Senso-ji Temple in a redraft" }).getAttribute("aria-pressed")).toBe("true");
   });
 
+  test("shows the planner's travel time before each stop, labeled as an estimate", () => {
+    const timed: Plan = {
+      ...plan,
+      days: [
+        { day: 1, items: [{ option_id: "tea", locked: false, travel_minutes: 20, travel_basis: "distance" }] },
+        { day: 2, items: [] },
+        {
+          day: 3,
+          items: [
+            { option_id: "senso", locked: false, travel_minutes: 15, travel_basis: "distance" },
+            { option_id: "fuji", locked: false, travel_minutes: 45, travel_basis: "unknown_location" },
+          ],
+        },
+      ],
+    };
+    render(<PlanEditor initialPlan={timed} options={options} />);
+    const day1 = screen.getByRole("region", { name: "Day 1" });
+    expect(within(day1).getByText(/About 20 min from your hotel \(estimate\)/)).toBeDefined();
+    const day3 = screen.getByRole("region", { name: "Day 3" });
+    expect(within(day3).getByText(/About 15 min from your hotel/)).toBeDefined();
+    expect(within(day3).getByText(/About 45 min from the previous stop .*exact location unknown/)).toBeDefined();
+  });
+
+  test("an edited day drops its travel times until the redraft", () => {
+    const timed: Plan = {
+      ...plan,
+      days: [
+        { day: 1, items: [{ option_id: "tea", locked: false, travel_minutes: 20, travel_basis: "distance" }] },
+        { day: 2, items: [] },
+        { day: 3, items: [{ option_id: "senso", locked: false, travel_minutes: 15, travel_basis: "distance" }] },
+      ],
+    };
+    render(<PlanEditor initialPlan={timed} options={options} />);
+    fireEvent.change(screen.getByLabelText("Move Senso-ji Temple to"), { target: { value: "1" } });
+    const day1 = screen.getByRole("region", { name: "Day 1" });
+    expect(within(day1).queryByText(/from your hotel/)).toBeNull();
+    expect(within(day1).getByText(/Times and travel between stops update when you redraft/)).toBeDefined();
+  });
+
   test("redraft sends locked items and removed ids, then lists what was dropped", async () => {
     api.redraftPlan.mockImplementation(async (_id: string, body: { days: Plan["days"] }) => ({
       plan: { ...plan, days: body.days.map((d) => ({ ...d, items: d.items.filter((i) => i.option_id !== "senso") })) },

@@ -2,6 +2,7 @@ import { describe, expect, test } from "vitest";
 import {
   addableOptions,
   addItem,
+  editedDays,
   indexOptions,
   isOverBudget,
   moveItem,
@@ -122,6 +123,53 @@ describe("edits", () => {
 
   test("addableOptions leaves out flights, hotels and what's already planned", () => {
     expect(addableOptions(plan, options).map((o) => o.id)).toEqual(["fuji", "sushi"]);
+  });
+});
+
+describe("travel times", () => {
+  const timed: Plan = {
+    ...plan,
+    days: [
+      {
+        day: 1,
+        items: [
+          { option_id: "temple", locked: false, travel_minutes: 20, travel_basis: "distance" },
+          { option_id: "sushi", locked: false, travel_minutes: 45, travel_basis: "unknown_location" },
+        ],
+      },
+      { day: 2, items: [{ option_id: "tea", locked: false, travel_minutes: 15, travel_basis: "distance" }] },
+      { day: 3, items: [] },
+    ],
+  };
+  const travel = (p: Plan, day: number) => p.days[day - 1].items.map((i) => i.travel_minutes);
+
+  test("removing an item clears travel on that day only", () => {
+    const next = removeItem(timed, 1, 0);
+    expect(travel(next, 1)).toEqual([undefined]);
+    expect(next.days[0].items[0]).not.toHaveProperty("travel_basis");
+    expect(travel(next, 2)).toEqual([15]);
+  });
+
+  test("moving an item clears travel on both days", () => {
+    const next = moveItem(timed, 2, 0, 1);
+    expect(travel(next, 1)).toEqual([undefined, undefined, undefined]);
+    expect(travel(next, 2)).toEqual([]);
+  });
+
+  test("adding an item clears travel on its day", () => {
+    expect(travel(addItem(timed, "fuji", 2), 2)).toEqual([undefined, undefined]);
+    expect(travel(addItem(timed, "fuji", 2), 1)).toEqual([20, 45]);
+  });
+
+  test("keeping an item doesn't change the route, so travel stays", () => {
+    expect(travel(toggleLock(timed, 1, 0), 1)).toEqual([20, 45]);
+  });
+
+  test("editedDays lists the days whose items changed", () => {
+    expect(editedDays(timed, timed)).toEqual(new Set());
+    expect(editedDays(timed, toggleLock(timed, 1, 0))).toEqual(new Set());
+    expect(editedDays(timed, moveItem(timed, 2, 0, 1))).toEqual(new Set([1, 2]));
+    expect(editedDays(timed, addItem(timed, "fuji", 3))).toEqual(new Set([3]));
   });
 });
 

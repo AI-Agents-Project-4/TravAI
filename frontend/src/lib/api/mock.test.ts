@@ -82,6 +82,21 @@ describe("mock API", () => {
     if (!result.feasible) return;
     expect(result.plans[0].flight_option_id).toBeUndefined();
     expect(result.plans[0].hotel_option_id).toBeUndefined();
+    // No hotel to leave from, so the day's first stop has no travel before it.
+    expect(result.plans[0].days[0].items[0]?.travel_minutes).toBeUndefined();
+  });
+
+  test("each stop after the hotel comes with a travel time, and starts after it", async () => {
+    const { result } = await finished({});
+    if (!result.feasible) throw new Error("expected feasible");
+    const items = result.plans.flatMap((p) => p.days.flatMap((d) => d.items));
+    expect(items.length).toBeGreaterThan(0);
+    for (const item of items) {
+      expect(item.travel_minutes).toBeGreaterThanOrEqual(10);
+      expect(["distance", "unknown_location"]).toContain(item.travel_basis);
+    }
+    const first = result.plans[0].days.find((d) => d.items.length > 0)!.items[0];
+    expect(first.start_time).toBe(`09:${String(first.travel_minutes).padStart(2, "0")}`);
   });
 
   test("Ukraine: safety warning first, and research waits for the user to proceed", async () => {

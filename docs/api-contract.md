@@ -34,6 +34,12 @@ type ScheduledItem = {
   start_time?: string;           // "09:30" local time
   end_time?: string;
   locked: boolean;               // true = the user placed it, so a redraft must keep it
+  // PROPOSED (Fernando, for Jake's planner travel buffers; the backend doesn't send these yet):
+  travel_minutes?: number;       // estimated minutes to get here from the previous item, or from the
+                                 // hotel for the day's first item; rounded up. Absent when there's no
+                                 // travel before it (e.g. the arrival transfer)
+  travel_basis?: "distance" | "unknown_location"; // "distance": worked out from both places' coordinates.
+                                 // "unknown_location": a place has no coordinates, so it's a long default
 };
 
 type Day = { day: number; date?: string; items: ScheduledItem[] };
@@ -129,7 +135,7 @@ Locked items stay on their day; removed items never come back; `dropped_items` l
 
 Body: `Plan` (the client-side edited version). → `200 Plan` with `saved: true`.
 
-The backend uses only `title`, `summary` and `days`, and saves the days exactly as sent. `total`, `cost_breakdown` and `warnings` are recomputed from stored prices, so a client can't save a wrong total. `422` for unknown options.
+The backend uses only `title`, `summary` and `days`, and saves the days exactly as sent. `travel_minutes` and `travel_basis` (proposed) are planner output: the frontend removes them from every day the user edited, so what it sends is either still right or absent. The backend may store them as sent or leave them out until the next redraft. `total`, `cost_breakdown` and `warnings` are recomputed from stored prices, so a client can't save a wrong total. `422` for unknown options.
 
 ### `GET /plans/{plan_id}`
 
