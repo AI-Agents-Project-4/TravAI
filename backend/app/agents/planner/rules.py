@@ -14,6 +14,7 @@ from datetime import UTC, date, datetime, timedelta
 from decimal import ROUND_CEILING, Decimal
 from typing import Any
 
+from app.agents.planner.travel import MIN_BUFFER_MINUTES, Point, buffer_minutes, point
 from app.agents.planner.types import (
     DayPlan,
     Dropped,
@@ -25,10 +26,9 @@ from app.agents.planner.types import (
     TripFacts,
 )
 
-DAY_START = 9 * 60  # 09:00
+DAY_START = 9 * 60  # 09:00, leaving the hotel
 DAY_END = 23 * 60  # nothing ends after 23:00
 ACTIVE_MINUTES = 600  # at most 10 hours of activities and transport a day
-GAP_MINUTES = 30  # walking/transit between items
 DEFAULT_MINUTES = 90
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 STALE_AFTER = timedelta(hours=48)
@@ -297,16 +297,47 @@ class _Slot:
     where: str = "middle"  # start | middle | end
 
 
+def _travel_to(
+    slot: _Slot, here: Point | None, base: Item | None, started: bool, transport_mode: str
+) -> int:
+    """Minutes to get from where the traveler is to the start of `slot` (see travel.py).
+
+    `started` is False until there is somewhere to travel from: the day's hotel, or an
+    earlier item that day. Arrival transport ("start") is where the day begins, so it has
+    no travel before it. Departure transport goes via the hotel to collect the bags. A day
+    trip's duration already includes the round trip from the base, so it only gets the
+    minimum buffer.
+    """
+    item = slot.item
+    if not started or (item.kind == "transport" and slot.where == "start"):
+        return 0
+    if item.kind == "transport":
+        return buffer_minutes(here, point(base) or point(item), transport_mode)
+    if item.role == "day_trip":
+        return MIN_BUFFER_MINUTES
+    return buffer_minutes(here, point(item), transport_mode)
+
+
 def _time_day(
-    slots: list[_Slot], day: date | None
+    slots: list[_Slot],
+    day: date | None,
+    *,
+    base: Item | None = None,
+    transport_mode: str = "fly",
 ) -> tuple[list[Scheduled], list[tuple[_Slot, str]]]:
-    """Give start/end times in order. Returns (scheduled, misfits). Locked and required items always stay."""
+    """Give start/end times in order. Returns (scheduled, misfits). Locked and required items always stay.
+
+    The day starts at the hotel (`base`) at DAY_START. Each item starts after an estimated
+    travel time from the previous one, rounded up so a small delay doesn't make the
+    traveler late (travel.py). Opening hours are checked against the arrival time.
+    """
     ordered = (
         [s for s in slots if s.where == "start"]
         + [s for s in slots if s.where == "middle"]
         + [s for s in slots if s.where == "end"]
     )
     t, active = DAY_START, 0
+    here, started = point(base), base is not None
     out: list[Scheduled] = []
     misfits: list[tuple[_Slot, str]] = []
     for slot in ordered:
@@ -315,14 +346,21 @@ def _time_day(
         if minutes == 0:
             out.append(Scheduled(slot.item.id, None, None, slot.locked))
             continue
-        fits, begin, reason = _fits_hours(slot.item, day, t, minutes)
+        arrive = t + _travel_to(slot, here, base, started, transport_mode)
+        fits, begin, reason = _fits_hours(slot.item, day, arrive, minutes)
         if fits and (begin + minutes > DAY_END or active + minutes > ACTIVE_MINUTES):
             fits, reason = False, "The day is already full."
         if not fits and not keep:
             misfits.append((slot, reason))
             continue
         out.append(Scheduled(slot.item.id, _clock(begin), _clock(begin + minutes), slot.locked))
-        t, active = begin + minutes + GAP_MINUTES, active + minutes
+        t, active, started = begin + minutes, active + minutes, True
+        if slot.item.role == "day_trip":
+            here = point(base)  # its duration includes getting back
+        elif slot.item.kind == "transport":
+            here = point(slot.item) or point(base)
+        else:
+            here = point(slot.item)
     return out, misfits
 
 
@@ -445,8 +483,8 @@ class Assembler:
                 reason = f"It's in {at}, not {stop}."
                 self._move_or_drop(days, slot, day_no, reason, drop)
 
-        # 4. Opening hours and day length.
-        timed = self._time_all(days, drop)
+        # 4. Travel time, opening hours and day length.
+        timed = self._time_all(days, drop, fixed)
 
         # 5. Budget: drop unlocked activities, most expensive first; then cheaper flight/hotels.
         budget = cat.trip.budget
@@ -476,7 +514,7 @@ class Assembler:
                 s.option_id,
                 f"Dropped to stay under budget (it costs {money(price, cat.trip.currency)}; the plan was {money(over, cat.trip.currency)} over).",
             )
-        timed = self._time_all(days, drop)  # re-time the days after drops
+        timed = self._time_all(days, drop, fixed)  # re-time the days after drops
         if allow_swap and total_of(fixed, timed) > budget:
             cheap = cat.cheapest_fixed()
             if cheap.cost() < fixed.cost():
@@ -486,7 +524,7 @@ class Assembler:
                 for day_no, where, item in fixed.placed:
                     if item.id not in removed:
                         days[day_no].append(_Slot(item, required=True, where=where))
-                timed = self._time_all(days, drop)
+                timed = self._time_all(days, drop, fixed)
 
         breakdown, total = self._totals(fixed, timed)
         draft = PlanDraft(
@@ -539,12 +577,22 @@ class Assembler:
             return
         drop(slot.item.id, reason)
 
-    def _time_all(self, days: dict[int, list[_Slot]], drop: Any) -> dict[int, list[Scheduled]]:
+    def _time_one(
+        self, slots: list[_Slot], d: int, fixed: Fixed
+    ) -> tuple[list[Scheduled], list[tuple[_Slot, str]]]:
+        """`_time_day` for day `d`, starting from that day's hotel."""
+        cat = self.cat
+        base = fixed.hotels.get(cat.stop_of(d)) or fixed.hotel
+        return _time_day(slots, cat.dates[d - 1], base=base, transport_mode=cat.trip.transport_mode)
+
+    def _time_all(
+        self, days: dict[int, list[_Slot]], drop: Any, fixed: Fixed
+    ) -> dict[int, list[Scheduled]]:
         cat = self.cat
         timed: dict[int, list[Scheduled]] = {}
         pending: list[tuple[_Slot, str, int]] = []
         for d in sorted(days):
-            scheduled, misfits = _time_day(days[d], cat.dates[d - 1])
+            scheduled, misfits = self._time_one(days[d], d, fixed)
             timed[d] = scheduled
             for slot, reason in misfits:
                 days[d].remove(slot)
@@ -559,7 +607,7 @@ class Assembler:
                     continue
                 if any(s.item.role == "day_trip" for s in days[d]) and slot.item.role != "day_trip":
                     continue
-                trial, misfits = _time_day([*days[d], slot], cat.dates[d - 1])
+                trial, misfits = self._time_one([*days[d], slot], d, fixed)
                 if not misfits:
                     days[d].append(slot)
                     timed[d] = trial
