@@ -54,16 +54,36 @@ POST /trips ── safety check (cached State Dept feed) ── Level 3/4? ─�
 
 Redraft and save run in the request: `POST /plans/{id}/redraft` calls the planner model (tens of seconds); `PUT /plans/{id}` only recomputes totals.
 
-## Running one trip for the eval
+### Spending limits (threat model T6)
 
-`app/cli.py` runs research and the planner with no server and no database, and prints the plans (or the infeasible verdict) plus every model call's tokens and cost:
+The requests that call models answer `429` with a `Retry-After` header when a limit is hit (`app/ratelimit.py`). Each is a setting; `0` turns it off.
+
+| Setting | Default | Counts |
+|---|---|---|
+| `TRIPS_PER_CLIENT_PER_HOUR` | 10 | `POST /trips` per client address |
+| `TRIPS_PER_DAY` | 300 | `POST /trips` from everyone together |
+| `MAX_ACTIVE_TRIPS` | 5 | trips researching or planning at once (`POST /trips` and `/proceed`; counted in Postgres) |
+| `REDRAFTS_PER_CLIENT_PER_HOUR` | 30 | `POST /plans/{id}/redraft` per client address |
+
+The per-client and daily counts are kept in memory, so they're per server process and reset on a restart. That fits the demo's single process; more processes would need a shared store.
+
+## Running the eval
+
+`app/cli.py` runs one trip (research and the planner) with no server and no database, and prints the plans (or the infeasible verdict), the safety warnings the API would show first, and every model call's tokens and cost:
 
 ```bash
 uv run python -m app.cli ../evals/cases/01-tokyo-5d-5000.json --origin DEN --start-date 2027-03-10
 uv run python -m app.cli case.json --mode single --out result.json   # the single-agent baseline
+uv run python -m app.cli case.json --origin DEN --start-date 2027-03-10 --redraft  # + the walkthrough's edits
 ```
 
-The eval cases leave `origin` and `start_date` empty, so pass them (or fill them in the cases). This makes real model calls; mind the cost.
+`app/eval.py` is the harness: every case, several trials, both modes, graded with rule checks, with pass rates, intervals and cost per task and at 10,000 requests/day. GitHub Actions runs it from `.github/workflows/eval.yml` (manual only). See [../evals/README.md](../evals/README.md).
+
+```bash
+uv run python -m app.eval --trials 3 --redraft --max-cost-usd 5   # writes ../evals/results/<date>-manual/
+```
+
+The eval cases leave `origin` and `start_date` empty; the harness fills them (`--origin`, `--drive-origin`, `--start-date`) and says so in the summary. Both commands make real model calls; mind the cost.
 
 ## Checks (same as CI)
 
@@ -99,6 +119,8 @@ backend/
     jobs.py          # the background worker
     pipeline.py      # a trip's job: research -> options -> planner -> plans
     cli.py           # one trip without the server (eval entry point)
+    eval.py          # the eval harness: cases x trials x modes, grades, rates, cost
+    ratelimit.py     # spending limits (429) for POST /trips and redraft
     routes/          # health.py, trips.py, plans.py, views.py
     integration/     # research_agent.py (calls Kyle's code), options.py (output -> Options)
     agents/

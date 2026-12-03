@@ -19,6 +19,7 @@ from app.pipeline import (
     trip_facts,
     trip_items,
 )
+from app.ratelimit import limit_redrafts
 from app.routes.views import plan_out
 from app.schemas import Day, DroppedItem, PlanIn, PlanOut, RedraftRequest, RedraftResponse
 
@@ -69,12 +70,13 @@ def get_plan(plan_id: uuid.UUID, db: DbSession) -> PlanOut:
     return plan_out(plan, trip)
 
 
-@router.post("/{plan_id}/redraft")
+@router.post("/{plan_id}/redraft", dependencies=[Depends(limit_redrafts)])
 def redraft(plan_id: uuid.UUID, body: RedraftRequest, db: DbSession, llm: Model) -> RedraftResponse:
     """Keep the user's locked items, leave out removed ones, refit the rest (rule 5).
 
     Runs the planner model in the request (tens of seconds). If the model fails, the
-    user's plan is kept as sent and only refit to the budget.
+    user's plan is kept as sent and only refit to the budget. Too many redrafts from
+    one client in an hour gives a 429.
     """
     plan, trip = _load(db, plan_id)
     items = trip_items(db, trip.id)

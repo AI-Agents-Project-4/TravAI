@@ -37,6 +37,7 @@ from app.db import get_db, get_session_factory
 from app.jobs import get_job_runner
 from app.main import app
 from app.pipeline import get_llm
+from app.ratelimit import RateLimiter, get_rate_limiter
 from tests.fakes import FakeLLM
 
 get_settings.cache_clear()
@@ -128,6 +129,8 @@ def client(db_session: Session, fake_llm: FakeLLM) -> Iterator[TestClient]:
     app.dependency_overrides[get_session_factory] = lambda: same_session
     app.dependency_overrides.setdefault(get_job_runner, lambda: lambda fn, *args: fn(*args))
     app.dependency_overrides[get_llm] = lambda: fake_llm
+    limiter = RateLimiter()  # fresh counts per test
+    app.dependency_overrides[get_rate_limiter] = lambda: limiter
     try:
         with TestClient(app) as client:
             yield client
