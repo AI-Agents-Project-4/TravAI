@@ -21,7 +21,7 @@ So a plan can never claim a total its options don't add up to (product rule 1), 
 1. **Enough data?** No flights, no place to stay, or no driving route means there's no honest plan: `PlanningFailed`, and the trip shows why.
 2. **Feasible?** Cheapest flight + cheapest hotel at each stop + required transport + food and local transport. Over the budget: `feasible: false` with that minimum, rounded up to the next 50.
 3. **Propose.** The model gets a compact catalog with short ids (`f1`, `h2`, `a17`), the days with their weekday and stop, and the money left for activities. It answers with ids only, as JSON checked against a schema.
-4. **Assemble.** Unknown ids are ignored. Items move to a day when they're open and at the right stop, or get dropped. Days are timed from 09:00 with 30 minutes between items, at most 10 hours. If the plan is over budget, unlocked activities go, most expensive first, then a cheaper flight or hotel.
+4. **Assemble.** Unknown ids are ignored. Items move to a day when they're open and at the right stop, or get dropped. Days are timed from leaving the hotel at 09:00, at most 10 hours of activities. Before each item there's a travel buffer estimated from where the two places are (`travel.py`): straight-line distance scaled up for detours, slow walking and transit speeds, then 20% and 5 minutes more, rounded up to 5 minutes and never under 10. It errs long on purpose, so a small delay doesn't make the traveler miss a timed entry; items with no coordinates get 45 minutes. Opening hours are checked against the arrival time. If the plan is over budget, unlocked activities go, most expensive first, then a cheaper flight or hotel.
 5. **Fallback.** If the model fails, three themed plans are built from simple rules. The result says so (`used_fallback`), and the eval must count it as a failure.
 
 ### A redraft (`Planner.redraft`)
@@ -34,6 +34,7 @@ Locked items stay exactly where the user put them. Removed items never come back
 |---|---|
 | `types.py` | Plain data: `Item` (an option), `TripFacts`, `ResearchFacts`, `PlanDraft`, results |
 | `rules.py` | `Catalog` (options indexed by kind and stop) and `Assembler` (checks, times, totals, budget, warnings) |
+| `travel.py` | Travel-time buffers between items, estimated offline from coordinates, rounded up |
 | `prompts.py` | System prompts, output schemas, the compact catalog and aliases |
 | `llm.py` | `ClaudeCLI` (`claude -p`, the team's Claude plan) and `AnthropicAPI` (SDK with an API key, optional; the eval in GitHub Actions uses `claude -p` too), with token and cost logging |
 | `planner.py` | `Planner`: draft, redraft, the rule-based fallback, single-agent mode |
