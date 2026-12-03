@@ -1,4 +1,4 @@
-import type { CostCategory, Day, Money, Option, Plan, ScheduledItem } from "./types";
+import type { CostCategory, Day, Money, Option, Plan, ScheduledItem, TravelFrom } from "./types";
 
 export type OptionIndex = ReadonlyMap<string, Option>;
 
@@ -144,4 +144,76 @@ export function toggleLock(plan: Plan, dayNumber: number, index: number): Plan {
 export function addableOptions(plan: Plan, options: Option[]): Option[] {
   const used = new Set(planOptionIds(plan));
   return options.filter((o) => o.kind !== "flight" && o.kind !== "hotel" && !used.has(o.id));
+}
+
+// ---- Times and travel. ----------------------------------------------------
+
+type Timing = Pick<ScheduledItem, "start_time" | "end_time" | "travel_minutes" | "travel_from" | "travel_basis">;
+
+/** The item without the planner's times and travel. */
+export function withoutTiming(item: ScheduledItem): ScheduledItem {
+  const copy = { ...item };
+  delete copy.start_time;
+  delete copy.end_time;
+  delete copy.travel_minutes;
+  delete copy.travel_from;
+  delete copy.travel_basis;
+  return copy;
+}
+
+function timingOf(item: ScheduledItem | undefined): Timing {
+  if (!item) return {};
+  const { start_time, end_time, travel_minutes, travel_from, travel_basis } = item;
+  const timing: Timing = { start_time, end_time, travel_minutes, travel_from, travel_basis };
+  for (const key of Object.keys(timing) as (keyof Timing)[]) {
+    if (timing[key] === undefined) delete timing[key];
+  }
+  return timing;
+}
+
+const stopIds = (day: Day | undefined) => (day ? day.items.map((i) => i.option_id).join("\n") : "");
+
+export type SettledDays = {
+  /**
+   * `edited`'s days with only the times and travel that still fit. A day whose
+   * stops match the planner's version gets the planner's times back, even if
+   * the user moved an item away and back. A changed day has none.
+   */
+  days: Day[];
+  /** Days that need a redraft to get their times and travel back. */
+  untimed: Set<number>;
+};
+
+/**
+ * Times and travel are the planner's: they only fit the exact stops it timed.
+ * `timed` is the plan as the planner last returned it (on load or after a
+ * redraft; saving doesn't re-time anything). Use the result both to show the
+ * days and to send them, so a save never stores times that no longer fit.
+ */
+export function settleDays(timed: Plan, edited: Plan): SettledDays {
+  const untimed = new Set<number>();
+  // A plan the planner timed has times on its days. If some days have times
+  // and another has none, that day was edited and saved before a redraft.
+  const plannerTimed = timed.days.some((d) => d.items.some((i) => i.start_time));
+  const days = edited.days.map((day) => {
+    const before = timed.days.find((d) => d.day === day.day);
+    if (stopIds(day) !== stopIds(before)) {
+      if (day.items.length > 0) untimed.add(day.day);
+      return { ...day, items: day.items.map(withoutTiming) };
+    }
+    const items = day.items.map((item, i) => ({ ...withoutTiming(item), ...timingOf(before!.items[i]) }));
+    // A day saved after an edit comes back with no times at all.
+    if (plannerTimed && items.length > 0 && items.every((i) => !i.start_time)) untimed.add(day.day);
+    return { ...day, items };
+  });
+  return { days, untimed };
+}
+
+/** Where the travel before item `i` of a day starts, when the planner didn't say. */
+export function travelFrom(items: ScheduledItem[], i: number): TravelFrom {
+  const item = items[i];
+  if (item.travel_from) return item.travel_from;
+  // Untimed items (no duration) don't move the traveler, so the first timed
+  // item of the day still leaves from the hotel.
+  return items.slice(0, i).some((before) => before.start_time) ? "previous_stop" : "hotel";
 }

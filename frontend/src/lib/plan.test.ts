@@ -7,7 +7,9 @@ import {
   moveItem,
   removeItem,
   runningTotal,
+  settleDays,
   toggleLock,
+  travelFrom,
 } from "./plan";
 import type { Option, Plan } from "./types";
 
@@ -122,6 +124,85 @@ describe("edits", () => {
 
   test("addableOptions leaves out flights, hotels and what's already planned", () => {
     expect(addableOptions(plan, options).map((o) => o.id)).toEqual(["fuji", "sushi"]);
+  });
+});
+
+describe("times and travel", () => {
+  const timed: Plan = {
+    ...plan,
+    days: [
+      {
+        day: 1,
+        items: [
+          { option_id: "temple", locked: false, start_time: "09:20", end_time: "11:20", travel_minutes: 20, travel_from: "hotel", travel_basis: "distance" },
+          { option_id: "sushi", locked: false, start_time: "12:05", end_time: "13:05", travel_minutes: 45, travel_from: "previous_stop", travel_basis: "unknown_location" },
+        ],
+      },
+      { day: 2, items: [{ option_id: "tea", locked: false, start_time: "09:15", end_time: "10:15", travel_minutes: 15, travel_from: "hotel", travel_basis: "distance" }] },
+      { day: 3, items: [] },
+    ],
+  };
+  const travel = (days: Plan["days"], day: number) => days[day - 1].items.map((i) => i.travel_minutes);
+  const starts = (days: Plan["days"], day: number) => days[day - 1].items.map((i) => i.start_time);
+
+  test("an unedited plan keeps every time and travel", () => {
+    const { days, untimed } = settleDays(timed, timed);
+    expect(days).toEqual(timed.days);
+    expect(untimed).toEqual(new Set());
+  });
+
+  test("keeping an item doesn't change the route, so its day stays timed", () => {
+    const { days, untimed } = settleDays(timed, toggleLock(timed, 1, 0));
+    expect(travel(days, 1)).toEqual([20, 45]);
+    expect(days[0].items[0].locked).toBe(true);
+    expect(untimed).toEqual(new Set());
+  });
+
+  test("a changed day loses its times and travel; other days keep theirs", () => {
+    const { days, untimed } = settleDays(timed, removeItem(timed, 1, 0));
+    expect(days[0].items).toEqual([{ option_id: "sushi", locked: false }]);
+    expect(travel(days, 2)).toEqual([15]);
+    expect(untimed).toEqual(new Set([1]));
+  });
+
+  test("moving an item changes both days", () => {
+    const { days, untimed } = settleDays(timed, moveItem(timed, 2, 0, 1));
+    expect(starts(days, 1)).toEqual([undefined, undefined, undefined]);
+    // Day 2 is now empty: nothing to re-time, so no note for it.
+    expect(untimed).toEqual(new Set([1]));
+  });
+
+  test("moving an item away and back brings the planner's times back", () => {
+    const away = moveItem(timed, 1, 1, 3);
+    const back = moveItem(away, 3, 0, 1);
+    const { days, untimed } = settleDays(timed, back);
+    expect(travel(days, 1)).toEqual([20, 45]);
+    expect(starts(days, 1)).toEqual(["09:20", "12:05"]);
+    // The user's lock on the moved item is kept.
+    expect(days[0].items[1].locked).toBe(true);
+    expect(untimed).toEqual(new Set());
+  });
+
+  test("a day saved after an edit comes back untimed, and still says so", () => {
+    const saved = { ...timed, days: settleDays(timed, addItem(timed, "fuji", 2)).days };
+    // Reloading: the saved plan is now the only version there is.
+    expect(settleDays(saved, saved).untimed).toEqual(new Set([2]));
+  });
+
+  test("a plan with no times at all isn't flagged", () => {
+    expect(settleDays(plan, plan).untimed).toEqual(new Set());
+  });
+
+  test("travelFrom uses the planner's answer, or the first timed item leaves from the hotel", () => {
+    const items = [
+      { option_id: "a", locked: false },
+      { option_id: "b", locked: false, start_time: "09:20", travel_minutes: 20 },
+      { option_id: "c", locked: false, start_time: "11:00", travel_minutes: 15 },
+      { option_id: "d", locked: false, start_time: "13:00", travel_minutes: 30, travel_from: "via_hotel" as const },
+    ];
+    expect(travelFrom(items, 1)).toBe("hotel");
+    expect(travelFrom(items, 2)).toBe("previous_stop");
+    expect(travelFrom(items, 3)).toBe("via_hotel");
   });
 });
 

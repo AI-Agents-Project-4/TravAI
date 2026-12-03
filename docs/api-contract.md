@@ -34,6 +34,14 @@ type ScheduledItem = {
   start_time?: string;           // "09:30" local time
   end_time?: string;
   locked: boolean;               // true = the user placed it, so a redraft must keep it
+  // PROPOSED (Fernando, for Jake's planner travel buffers; the backend doesn't send these yet):
+  travel_minutes?: number;       // estimated minutes of travel before this item starts, rounded up.
+                                 // Absent, null or 0 = no travel before it (e.g. the arrival transfer)
+  travel_from?: "hotel" | "previous_stop" | "via_hotel";
+                                 // where that travel starts: the day's hotel, the item before, or the
+                                 // item before by way of the hotel (departure transport, to get the bags)
+  travel_basis?: "distance" | "unknown_location"; // "distance": worked out from both places' coordinates.
+                                 // "unknown_location": a place has no coordinates, so it's a long default
 };
 
 type Day = { day: number; date?: string; items: ScheduledItem[] };
@@ -129,7 +137,7 @@ Locked items stay on their day; removed items never come back; `dropped_items` l
 
 Body: `Plan` (the client-side edited version). → `200 Plan` with `saved: true`.
 
-The backend uses only `title`, `summary` and `days`, and saves the days exactly as sent. `total`, `cost_breakdown` and `warnings` are recomputed from stored prices, so a client can't save a wrong total. `422` for unknown options.
+The backend uses only `title`, `summary` and `days`, and saves the days exactly as sent. Times and travel (`start_time`, `end_time` and the proposed `travel_*` fields) are planner output. On a day whose items the user changed, they no longer fit, so the frontend leaves them out of that day's items, both here and in a redraft. Days the user didn't change keep the planner's values. The backend stores what it gets; a day saved without times is re-timed at the next redraft. `total`, `cost_breakdown` and `warnings` are recomputed from stored prices, so a client can't save a wrong total. `422` for unknown options.
 
 ### `GET /plans/{plan_id}`
 

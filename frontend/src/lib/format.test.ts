@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { formatAge, formatMoney, safeHttpUrl, sourceLabel } from "./format";
+import { formatAge, formatDuration, formatMoney, safeHttpUrl, sourceLabel } from "./format";
 
 describe("formatMoney", () => {
   test("shows the currency", () => {
@@ -48,5 +48,17 @@ describe("safeHttpUrl", () => {
   });
   test("labels by hostname", () => {
     expect(sourceLabel("https://www.booking.com/hotel/x")).toBe("booking.com");
+  });
+});
+
+describe("formatDuration", () => {
+  test("minutes and hours", () => {
+    expect(formatDuration(25)).toBe("25 min");
+    expect(formatDuration(60)).toBe("1 h");
+    expect(formatDuration(70)).toBe("1 h 10 min");
+  });
+
+  test("rounds partial minutes up", () => {
+    expect(formatDuration(24.2)).toBe("25 min");
   });
 });
