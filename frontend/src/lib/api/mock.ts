@@ -17,6 +17,7 @@ import type {
   Warning,
 } from "../types";
 import { formatMoney } from "../format";
+import { withoutTiming } from "../plan";
 import { ApiError, type TravaiApi } from "./client";
 import { mockResearch, type MockResearch } from "./mock-data";
 
@@ -79,7 +80,10 @@ export type MockApiOptions = {
   newId?: () => string;
 };
 
-const DAY_MINUTES = 600; // 9:00 to 19:00
+// How much of a day a draft fills, counting 30 min between items. Real travel
+// times (10 to 45 min each) can push the end past 19:00, but a full day still
+// ends before 21:00, well inside the planner's 23:00 limit.
+const DAY_MINUTES = 600;
 
 function clockTime(minutesAfterNine: number): string {
   const total = 9 * 60 + minutesAfterNine;
@@ -99,21 +103,29 @@ function mockTravel(fromId: string, toId: string): Pick<ScheduledItem, "travel_m
 }
 
 /**
- * Fills in start/end times one after another. The day starts by leaving the
- * hotel at 9:00, and each item starts after the travel time to it.
+ * Fills in start/end times and travel one after another, like the planner:
+ * the day starts by leaving the hotel at 9:00, and each item starts after the
+ * travel time to it. The arrival drive starts day 1 with no travel before it
+ * (the traveler hasn't reached the hotel yet). Times and travel the client
+ * sent are replaced, never kept.
  */
 function scheduleTimes(
+  day: number,
   items: ScheduledItem[],
   options: Map<string, Option>,
-  hotelId: string | undefined,
+  r: MockResearch,
 ): ScheduledItem[] {
   let t = 0;
-  let from = hotelId;
-  return items.map((item) => {
-    const travel = from ? mockTravel(from, item.option_id) : {};
+  let from = r.hotelId;
+  return items.map((item, i) => {
+    const arrival = day === 1 && i === 0 && item.option_id === r.driveId;
+    const travel: Pick<ScheduledItem, "travel_minutes" | "travel_from" | "travel_basis"> =
+      from && !arrival
+        ? { ...mockTravel(from, item.option_id), travel_from: from === r.hotelId ? "hotel" : "previous_stop" }
+        : {};
     t += travel.travel_minutes ?? 0;
     const minutes = options.get(item.option_id)?.duration_minutes ?? 90;
-    const timed = { ...item, ...travel, start_time: clockTime(t), end_time: clockTime(t + minutes) };
+    const timed = { ...withoutTiming(item), ...travel, start_time: clockTime(t), end_time: clockTime(t + minutes) };
     t += minutes;
     from = item.option_id;
     return timed;
@@ -207,7 +219,7 @@ function buildPlan(
     summary: "",
     flight_option_id: r.flightId,
     hotel_option_id: r.hotelId,
-    days: days.map((d) => ({ ...d, items: scheduleTimes(d.items, options, r.hotelId) })),
+    days: days.map((d) => ({ ...d, items: scheduleTimes(d.day, d.items, options, r) })),
     cost_breakdown: [...byCategory].map(([category, amount]) => ({
       category,
       total: { amount, currency },

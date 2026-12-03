@@ -7,16 +7,17 @@ import { categoryLabel, formatDuration, formatMoney } from "@/lib/format";
 import {
   addableOptions,
   addItem,
-  editedDays,
   indexOptions,
   isOverBudget,
   moveItem,
   planOptionIds,
   removeItem,
   runningTotal,
+  settleDays,
   toggleLock,
+  travelFrom,
 } from "@/lib/plan";
-import type { DroppedItem, Option, Plan, ScheduledItem } from "@/lib/types";
+import type { DroppedItem, Option, Plan, ScheduledItem, TravelFrom } from "@/lib/types";
 import { Price } from "./Price";
 import { card, primaryButton, secondaryButton } from "./styles";
 import { WarningList } from "./WarningList";
@@ -35,18 +36,24 @@ function errorMessage(e: unknown, fallback: string) {
   return e instanceof Error ? e.message : fallback;
 }
 
+const FROM_LABEL: Record<TravelFrom, string> = {
+  hotel: "from your hotel",
+  previous_stop: "from the previous stop",
+  via_hotel: "from the previous stop, via your hotel for your bags",
+};
+
 /**
  * The planner's travel estimate before an item, worded like a price estimate:
  * rounded up, labeled, and honest when the place's location is unknown.
  */
-function TravelBefore({ item, first }: { item: ScheduledItem; first: boolean }) {
-  if (item.travel_minutes === undefined) return null;
-  const from = first ? "from your hotel" : "from the previous stop";
+function TravelBefore({ item, from }: { item: ScheduledItem; from: TravelFrom }) {
+  // Absent, null and 0 all mean no travel before this item.
+  if (!item.travel_minutes || item.travel_minutes <= 0) return null;
   const unknown = item.travel_basis === "unknown_location";
   return (
     <p className="text-xs text-zinc-500 dark:text-zinc-400">
       <span aria-hidden>↓ </span>
-      About {formatDuration(item.travel_minutes)} {from}
+      About {formatDuration(item.travel_minutes)} {FROM_LABEL[from]}
       {unknown ? " (estimate; exact location unknown, so it's set long)" : " (estimate)"}
     </p>
   );
@@ -96,6 +103,9 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
   const index = useMemo(() => indexOptions(options), [options]);
   const [base, setBase] = useState(initialPlan);
   const [plan, setPlan] = useState(initialPlan);
+  // The plan as the planner last timed it. Saving doesn't re-time anything, so
+  // only a load or a redraft changes it.
+  const [timed, setTimed] = useState(initialPlan);
   const [removedIds, setRemovedIds] = useState<string[]>([]);
   const [busy, setBusy] = useState<"redraft" | "save" | null>(null);
   const [notice, setNotice] = useState<Notice | null>(null);
@@ -108,7 +118,8 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
   const total = runningTotal(base, plan, index);
   const over = isOverBudget(total.total, plan.budget);
   const edited = plan !== base;
-  const changedDays = editedDays(base, plan);
+  // Times and travel that still fit the user's edits. Shown and sent.
+  const settled = settleDays(timed, plan);
   const addable = addableOptions(plan, options);
   const flight = plan.flight_option_id ? index.get(plan.flight_option_id) : undefined;
   const hotel = plan.hotel_option_id ? index.get(plan.hotel_option_id) : undefined;
@@ -141,10 +152,11 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
     try {
       const stillIn = new Set(planOptionIds(plan));
       const res = await api.redraftPlan(plan.id, {
-        days: plan.days,
+        days: settled.days,
         removed_option_ids: removedIds.filter((id) => !stillIn.has(id)),
       });
       setBase(res.plan);
+      setTimed(res.plan);
       setPlan(res.plan);
       setRemovedIds([]);
       setNotice({ kind: "redrafted", dropped: res.dropped_items, kept: lockedCount });
@@ -163,7 +175,12 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
       // prices and keeps only title, summary and days. We still send our
       // totals for the mock backend. `saved` is the backend's version, so the
       // total shown after saving is the backend's.
-      const saved = await api.savePlan({ ...plan, total: total.total, cost_breakdown: total.breakdown });
+      const saved = await api.savePlan({
+        ...plan,
+        days: settled.days,
+        total: total.total,
+        cost_breakdown: total.breakdown,
+      });
       setBase(saved);
       setPlan(saved);
       setRemovedIds([]);
@@ -226,15 +243,15 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
             </section>
           )}
 
-          {plan.days.map((day) => (
+          {settled.days.map((day) => (
             <section key={day.day} className={`${card} flex flex-col gap-3`} aria-labelledby={`${uid}-day-${day.day}`}>
               <h2 id={`${uid}-day-${day.day}`} className="text-lg font-semibold">
                 Day {day.day}
                 {day.date && <span className="ml-2 text-sm font-normal text-zinc-500">{day.date}</span>}
               </h2>
-              {changedDays.has(day.day) && day.items.length > 0 && (
+              {settled.untimed.has(day.day) && (
                 <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                  You changed this day. Times and travel between stops update when you redraft.
+                  This day changed since the planner timed it. Times and travel between stops update when you redraft.
                 </p>
               )}
               {day.items.length === 0 && <p className="text-sm text-zinc-500">Nothing planned yet.</p>}
@@ -245,7 +262,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                   return (
                     <li key={`${item.option_id}-${i}`} className="flex flex-col gap-2 py-3 sm:flex-row sm:items-start sm:justify-between">
                       <div className="flex flex-col gap-0.5">
-                        <TravelBefore item={item} first={i === 0} />
+                        <TravelBefore item={item} from={travelFrom(day.items, i)} />
                         <span className="font-medium">
                           {item.start_time && (
                             <span className="mr-2 text-sm tabular-nums text-zinc-500">

@@ -30,16 +30,20 @@ export type ScheduledItem = {
   /** True = the user placed it, so a redraft must keep it. */
   locked: boolean;
   /**
-   * Estimated minutes to get here from the previous item, or from the hotel
-   * for the day's first item. Rounded up by the planner. Absent when there's
-   * no travel before it, or the day was edited since the planner timed it.
+   * Estimated minutes of travel before this item starts, rounded up by the
+   * planner. Absent, null or 0 means no travel before it.
    */
-  travel_minutes?: number;
+  travel_minutes?: number | null;
+  /** Where that travel starts. */
+  travel_from?: TravelFrom | null;
   /** "unknown_location": a place has no coordinates, so it's a long default. */
-  travel_basis?: TravelBasis;
+  travel_basis?: TravelBasis | null;
 };
 
 export type TravelBasis = "distance" | "unknown_location";
+
+/** "via_hotel": from the item before, by way of the hotel (departure transport, to get the bags). */
+export type TravelFrom = "hotel" | "previous_stop" | "via_hotel";
 
 export type Day = { day: number; date?: string; items: ScheduledItem[] };
 

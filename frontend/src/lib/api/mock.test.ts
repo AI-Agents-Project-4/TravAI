@@ -97,6 +97,42 @@ describe("mock API", () => {
     }
     const first = result.plans[0].days.find((d) => d.items.length > 0)!.items[0];
     expect(first.start_time).toBe(`09:${String(first.travel_minutes).padStart(2, "0")}`);
+    expect(first.travel_from).toBe("hotel");
+    for (const plan of result.plans) {
+      for (const day of plan.days) {
+        day.items.slice(1).forEach((item) => expect(item.travel_from).toBe("previous_stop"));
+        // Travel pushes days later than 19:00, but a draft day still ends by 21:00.
+        for (const item of day.items) expect(item.end_time! <= "21:00").toBe(true);
+      }
+    }
+  });
+
+  test("drive trip: the arrival drive starts day 1 with no travel before it", async () => {
+    const { result } = await finished({ transport_mode: "drive", destination: "Moab, UT", duration_days: 3 });
+    if (!result.feasible) throw new Error("expected feasible");
+    const plan = result.plans[0];
+    expect(plan.hotel_option_id).toBeDefined();
+    const [drive, next] = plan.days[0].items;
+    expect(result.options.find((o) => o.id === drive.option_id)?.kind).toBe("transport");
+    expect(drive.travel_minutes).toBeUndefined();
+    expect(drive.start_time).toBe("09:00");
+    if (next) expect(next.travel_from).toBe("previous_stop");
+  });
+
+  test("a redraft replaces the times and travel the client sent", async () => {
+    const { api, result } = await finished({});
+    if (!result.feasible) throw new Error("expected feasible");
+    const plan = result.plans[0];
+    const stale = plan.days.map((d) => ({
+      ...d,
+      items: d.items.map((i) => ({ ...i, start_time: "23:00", travel_minutes: 999, travel_from: "via_hotel" as const })),
+    }));
+    const { plan: next } = await api.redraftPlan(plan.id, { days: stale, removed_option_ids: [] });
+    for (const item of next.days.flatMap((d) => d.items)) {
+      expect(item.travel_minutes).not.toBe(999);
+      expect(item.start_time).not.toBe("23:00");
+      expect(item.travel_from).not.toBe("via_hotel");
+    }
   });
 
   test("Ukraine: safety warning first, and research waits for the user to proceed", async () => {

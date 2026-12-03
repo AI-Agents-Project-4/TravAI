@@ -1,4 +1,4 @@
-import type { CostCategory, Day, Money, Option, Plan, ScheduledItem } from "./types";
+import type { CostCategory, Day, Money, Option, Plan, ScheduledItem, TravelFrom } from "./types";
 
 export type OptionIndex = ReadonlyMap<string, Option>;
 
@@ -106,25 +106,9 @@ function mapDays(plan: Plan, fn: (day: Day) => Day): Plan {
   return { ...plan, days: plan.days.map(fn), saved: false };
 }
 
-function withoutTravel(item: ScheduledItem): ScheduledItem {
-  const copy = { ...item };
-  delete copy.travel_minutes;
-  delete copy.travel_basis;
-  return copy;
-}
-
-/**
- * A day whose items changed. Travel times describe the trip from the item
- * before, so once items are added, moved or removed they may be wrong: drop
- * them until the planner re-times the day in a redraft.
- */
-function changedDay(day: Day, items: ScheduledItem[]): Day {
-  return { ...day, items: items.map(withoutTravel) };
-}
-
 export function removeItem(plan: Plan, dayNumber: number, index: number): Plan {
   return mapDays(plan, (d) =>
-    d.day === dayNumber ? changedDay(d, d.items.filter((_, i) => i !== index)) : d,
+    d.day === dayNumber ? { ...d, items: d.items.filter((_, i) => i !== index) } : d,
   );
 }
 
@@ -135,8 +119,8 @@ export function moveItem(plan: Plan, fromDay: number, index: number, toDay: numb
   if (!item) return plan;
   const moved: ScheduledItem = { option_id: item.option_id, locked: true };
   return mapDays(plan, (d) => {
-    if (d.day === fromDay) return changedDay(d, d.items.filter((_, i) => i !== index));
-    if (d.day === toDay) return changedDay(d, [...d.items, moved]);
+    if (d.day === fromDay) return { ...d, items: d.items.filter((_, i) => i !== index) };
+    if (d.day === toDay) return { ...d, items: [...d.items, moved] };
     return d;
   });
 }
@@ -144,21 +128,8 @@ export function moveItem(plan: Plan, fromDay: number, index: number, toDay: numb
 /** Adds an option to a day. An added item is locked. */
 export function addItem(plan: Plan, optionId: string, toDay: number): Plan {
   return mapDays(plan, (d) =>
-    d.day === toDay ? changedDay(d, [...d.items, { option_id: optionId, locked: true }]) : d,
+    d.day === toDay ? { ...d, items: [...d.items, { option_id: optionId, locked: true }] } : d,
   );
-}
-
-/**
- * Day numbers whose items differ from `base` (added, moved or removed). Their
- * times and travel are only settled by the next redraft.
- */
-export function editedDays(base: Plan, edited: Plan): Set<number> {
-  const ids = (d: Day | undefined) => (d ? d.items.map((i) => i.option_id).join("\n") : "");
-  const out = new Set<number>();
-  for (const d of edited.days) {
-    if (ids(d) !== ids(base.days.find((b) => b.day === d.day))) out.add(d.day);
-  }
-  return out;
 }
 
 export function toggleLock(plan: Plan, dayNumber: number, index: number): Plan {
@@ -173,4 +144,76 @@ export function toggleLock(plan: Plan, dayNumber: number, index: number): Plan {
 export function addableOptions(plan: Plan, options: Option[]): Option[] {
   const used = new Set(planOptionIds(plan));
   return options.filter((o) => o.kind !== "flight" && o.kind !== "hotel" && !used.has(o.id));
+}
+
+// ---- Times and travel. ----------------------------------------------------
+
+type Timing = Pick<ScheduledItem, "start_time" | "end_time" | "travel_minutes" | "travel_from" | "travel_basis">;
+
+/** The item without the planner's times and travel. */
+export function withoutTiming(item: ScheduledItem): ScheduledItem {
+  const copy = { ...item };
+  delete copy.start_time;
+  delete copy.end_time;
+  delete copy.travel_minutes;
+  delete copy.travel_from;
+  delete copy.travel_basis;
+  return copy;
+}
+
+function timingOf(item: ScheduledItem | undefined): Timing {
+  if (!item) return {};
+  const { start_time, end_time, travel_minutes, travel_from, travel_basis } = item;
+  const timing: Timing = { start_time, end_time, travel_minutes, travel_from, travel_basis };
+  for (const key of Object.keys(timing) as (keyof Timing)[]) {
+    if (timing[key] === undefined) delete timing[key];
+  }
+  return timing;
+}
+
+const stopIds = (day: Day | undefined) => (day ? day.items.map((i) => i.option_id).join("\n") : "");
+
+export type SettledDays = {
+  /**
+   * `edited`'s days with only the times and travel that still fit. A day whose
+   * stops match the planner's version gets the planner's times back, even if
+   * the user moved an item away and back. A changed day has none.
+   */
+  days: Day[];
+  /** Days that need a redraft to get their times and travel back. */
+  untimed: Set<number>;
+};
+
+/**
+ * Times and travel are the planner's: they only fit the exact stops it timed.
+ * `timed` is the plan as the planner last returned it (on load or after a
+ * redraft; saving doesn't re-time anything). Use the result both to show the
+ * days and to send them, so a save never stores times that no longer fit.
+ */
+export function settleDays(timed: Plan, edited: Plan): SettledDays {
+  const untimed = new Set<number>();
+  // A plan the planner timed has times on its days. If some days have times
+  // and another has none, that day was edited and saved before a redraft.
+  const plannerTimed = timed.days.some((d) => d.items.some((i) => i.start_time));
+  const days = edited.days.map((day) => {
+    const before = timed.days.find((d) => d.day === day.day);
+    if (stopIds(day) !== stopIds(before)) {
+      if (day.items.length > 0) untimed.add(day.day);
+      return { ...day, items: day.items.map(withoutTiming) };
+    }
+    const items = day.items.map((item, i) => ({ ...withoutTiming(item), ...timingOf(before!.items[i]) }));
+    // A day saved after an edit comes back with no times at all.
+    if (plannerTimed && items.length > 0 && items.every((i) => !i.start_time)) untimed.add(day.day);
+    return { ...day, items };
+  });
+  return { days, untimed };
+}
+
+/** Where the travel before item `i` of a day starts, when the planner didn't say. */
+export function travelFrom(items: ScheduledItem[], i: number): TravelFrom {
+  const item = items[i];
+  if (item.travel_from) return item.travel_from;
+  // Untimed items (no duration) don't move the traveler, so the first timed
+  // item of the day still leaves from the hotel.
+  return items.slice(0, i).some((before) => before.start_time) ? "previous_stop" : "hotel";
 }
