@@ -19,6 +19,7 @@ import {
 } from "@/lib/plan";
 import type { DroppedItem, Option, Plan, ScheduledItem, TravelFrom } from "@/lib/types";
 import { Price } from "./Price";
+import { SmallSelect } from "./SmallSelect";
 import { card, primaryButton, secondaryButton } from "./styles";
 import { WarningList } from "./WarningList";
 
@@ -296,8 +297,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                         {plan.days.length > 1 && (
                           <label className="flex items-center gap-1 text-xs">
                             <span className="sr-only">Move {name} to</span>
-                            <select
-                              className="rounded-md border border-zinc-300 bg-white px-1.5 py-1 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+                            <SmallSelect
                               value={day.day}
                               onChange={(e) => edit(moveItem(plan, day.day, i, Number(e.target.value)))}
                             >
@@ -306,7 +306,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                                   {d.day === day.day ? `Day ${d.day}` : `Move to day ${d.day}`}
                                 </option>
                               ))}
-                            </select>
+                            </SmallSelect>
                           </label>
                         )}
                         <button
@@ -343,8 +343,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                       {plan.days.length > 1 && (
                         <label className="flex items-center gap-1 text-xs">
                           <span className="sr-only">Day to add {o.title} to</span>
-                          <select
-                            className="rounded-md border border-zinc-300 bg-white px-1.5 py-1 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+                          <SmallSelect
                             value={addDay[o.id] ?? plan.days[0].day}
                             onChange={(e) => setAddDay((m) => ({ ...m, [o.id]: Number(e.target.value) }))}
                           >
@@ -353,7 +352,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                                 Day {d.day}
                               </option>
                             ))}
-                          </select>
+                          </SmallSelect>
                         </label>
                       )}
                       <button type="button" className={smallButton} aria-label={`Add ${o.title}`} onClick={() => add(o.id)}>
