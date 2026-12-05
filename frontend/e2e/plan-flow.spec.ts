@@ -48,6 +48,10 @@ test("edit, redraft around the edits, save and come back", async ({ page }) => {
   await page.getByRole("button", { name: `Add ${HAKONE}` }).click();
   await page.getByLabel("Move Senso-ji Temple and Asakusa walk to").selectOption("2");
   await expect(totalPanel(page)).toContainText("over your $3,000 budget");
+  // Edited days lose their travel times until the planner re-times them.
+  const day2 = page.getByRole("region", { name: "Day 2" });
+  await expect(day2).toContainText("update when you redraft");
+  await expect(day2).not.toContainText("from your hotel");
 
   await page.getByRole("button", { name: "Redraft around my changes" }).click();
   await expect(totalPanel(page)).toContainText("Redrafted.");
@@ -58,6 +62,8 @@ test("edit, redraft around the edits, save and come back", async ({ page }) => {
   await expect(page.getByRole("region", { name: "Day 3" })).toContainText(FUJI);
   await expect(page.getByRole("region", { name: "Day 4" })).toContainText(HAKONE);
   await expect(page.getByRole("region", { name: "Day 2" })).toContainText("Senso-ji");
+  await expect(day2).toContainText(/About \d+ min from your hotel/);
+  await expect(day2).not.toContainText("update when you redraft");
   for (const day of [1, 2, 3, 4, 5]) {
     await expect(page.getByRole("region", { name: `Day ${day}` })).not.toContainText("Tea ceremony");
   }

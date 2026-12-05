@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useLayoutEffect, useMemo, useState } from "react";
 import { api } from "@/lib/api";
-import { categoryLabel, formatMoney } from "@/lib/format";
+import { categoryLabel, formatDuration, formatMoney } from "@/lib/format";
 import {
   addableOptions,
   addItem,
@@ -13,10 +13,13 @@ import {
   planOptionIds,
   removeItem,
   runningTotal,
+  settleDays,
   toggleLock,
+  travelFrom,
 } from "@/lib/plan";
-import type { DroppedItem, Option, Plan } from "@/lib/types";
+import type { DroppedItem, Option, Plan, ScheduledItem, TravelFrom } from "@/lib/types";
 import { Price } from "./Price";
+import { SmallSelect } from "./SmallSelect";
 import { card, primaryButton, secondaryButton } from "./styles";
 import { WarningList } from "./WarningList";
 
@@ -32,6 +35,29 @@ const smallButton =
 
 function errorMessage(e: unknown, fallback: string) {
   return e instanceof Error ? e.message : fallback;
+}
+
+const FROM_LABEL: Record<TravelFrom, string> = {
+  hotel: "from your hotel",
+  previous_stop: "from the previous stop",
+  via_hotel: "from the previous stop, via your hotel for your bags",
+};
+
+/**
+ * The planner's travel estimate before an item, worded like a price estimate:
+ * rounded up, labeled, and honest when the place's location is unknown.
+ */
+function TravelBefore({ item, from }: { item: ScheduledItem; from: TravelFrom }) {
+  // Absent, null and 0 all mean no travel before this item.
+  if (!item.travel_minutes || item.travel_minutes <= 0) return null;
+  const unknown = item.travel_basis === "unknown_location";
+  return (
+    <p className="text-xs text-zinc-500 dark:text-zinc-400">
+      <span aria-hidden>↓ </span>
+      About {formatDuration(item.travel_minutes)} {FROM_LABEL[from]}
+      {unknown ? " (estimate; exact location unknown, so it's set long)" : " (estimate)"}
+    </p>
+  );
 }
 
 /** Loads a plan and the options it can draw from, then hands off to the editor. */
@@ -78,6 +104,9 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
   const index = useMemo(() => indexOptions(options), [options]);
   const [base, setBase] = useState(initialPlan);
   const [plan, setPlan] = useState(initialPlan);
+  // The plan as the planner last timed it. Saving doesn't re-time anything, so
+  // only a load or a redraft changes it.
+  const [timed, setTimed] = useState(initialPlan);
   const [removedIds, setRemovedIds] = useState<string[]>([]);
   const [busy, setBusy] = useState<"redraft" | "save" | null>(null);
   const [notice, setNotice] = useState<Notice | null>(null);
@@ -90,6 +119,8 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
   const total = runningTotal(base, plan, index);
   const over = isOverBudget(total.total, plan.budget);
   const edited = plan !== base;
+  // Times and travel that still fit the user's edits. Shown and sent.
+  const settled = settleDays(timed, plan);
   const addable = addableOptions(plan, options);
   const flight = plan.flight_option_id ? index.get(plan.flight_option_id) : undefined;
   const hotel = plan.hotel_option_id ? index.get(plan.hotel_option_id) : undefined;
@@ -122,10 +153,11 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
     try {
       const stillIn = new Set(planOptionIds(plan));
       const res = await api.redraftPlan(plan.id, {
-        days: plan.days,
+        days: settled.days,
         removed_option_ids: removedIds.filter((id) => !stillIn.has(id)),
       });
       setBase(res.plan);
+      setTimed(res.plan);
       setPlan(res.plan);
       setRemovedIds([]);
       setNotice({ kind: "redrafted", dropped: res.dropped_items, kept: lockedCount });
@@ -144,7 +176,12 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
       // prices and keeps only title, summary and days. We still send our
       // totals for the mock backend. `saved` is the backend's version, so the
       // total shown after saving is the backend's.
-      const saved = await api.savePlan({ ...plan, total: total.total, cost_breakdown: total.breakdown });
+      const saved = await api.savePlan({
+        ...plan,
+        days: settled.days,
+        total: total.total,
+        cost_breakdown: total.breakdown,
+      });
       setBase(saved);
       setPlan(saved);
       setRemovedIds([]);
@@ -207,12 +244,17 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
             </section>
           )}
 
-          {plan.days.map((day) => (
+          {settled.days.map((day) => (
             <section key={day.day} className={`${card} flex flex-col gap-3`} aria-labelledby={`${uid}-day-${day.day}`}>
               <h2 id={`${uid}-day-${day.day}`} className="text-lg font-semibold">
                 Day {day.day}
                 {day.date && <span className="ml-2 text-sm font-normal text-zinc-500">{day.date}</span>}
               </h2>
+              {settled.untimed.has(day.day) && (
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  This day changed since the planner timed it. Times and travel between stops update when you redraft.
+                </p>
+              )}
               {day.items.length === 0 && <p className="text-sm text-zinc-500">Nothing planned yet.</p>}
               <ol className="flex flex-col divide-y divide-zinc-200 dark:divide-zinc-800">
                 {day.items.map((item, i) => {
@@ -221,6 +263,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                   return (
                     <li key={`${item.option_id}-${i}`} className="flex flex-col gap-2 py-3 sm:flex-row sm:items-start sm:justify-between">
                       <div className="flex flex-col gap-0.5">
+                        <TravelBefore item={item} from={travelFrom(day.items, i)} />
                         <span className="font-medium">
                           {item.start_time && (
                             <span className="mr-2 text-sm tabular-nums text-zinc-500">
@@ -254,8 +297,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                         {plan.days.length > 1 && (
                           <label className="flex items-center gap-1 text-xs">
                             <span className="sr-only">Move {name} to</span>
-                            <select
-                              className="rounded-md border border-zinc-300 bg-white px-1.5 py-1 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+                            <SmallSelect
                               value={day.day}
                               onChange={(e) => edit(moveItem(plan, day.day, i, Number(e.target.value)))}
                             >
@@ -264,7 +306,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                                   {d.day === day.day ? `Day ${d.day}` : `Move to day ${d.day}`}
                                 </option>
                               ))}
-                            </select>
+                            </SmallSelect>
                           </label>
                         )}
                         <button
@@ -301,8 +343,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                       {plan.days.length > 1 && (
                         <label className="flex items-center gap-1 text-xs">
                           <span className="sr-only">Day to add {o.title} to</span>
-                          <select
-                            className="rounded-md border border-zinc-300 bg-white px-1.5 py-1 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+                          <SmallSelect
                             value={addDay[o.id] ?? plan.days[0].day}
                             onChange={(e) => setAddDay((m) => ({ ...m, [o.id]: Number(e.target.value) }))}
                           >
@@ -311,7 +352,7 @@ export function PlanEditor({ initialPlan, options }: { initialPlan: Plan; option
                                 Day {d.day}
                               </option>
                             ))}
-                          </select>
+                          </SmallSelect>
                         </label>
                       )}
                       <button type="button" className={smallButton} aria-label={`Add ${o.title}`} onClick={() => add(o.id)}>
