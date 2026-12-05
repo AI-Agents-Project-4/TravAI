@@ -21,6 +21,7 @@ from typing import Iterable
 from . import config
 
 ENV_VAR = "TRAVAI_ALLOW_NETWORK"
+LIVE_PROVIDERS_ENV_VAR = "TRAVAI_LIVE_FLIGHTS_HOTELS"
 
 
 class NetworkDisabled(RuntimeError):
@@ -32,6 +33,17 @@ def network_allowed() -> bool:
     return os.environ.get(ENV_VAR) == "1"
 
 
+def live_providers_enabled() -> bool:
+    """True when the opt-in demo switch is on: flights and hotels may be looked up live (Ignav, SerpApi only), within a
+    per-trip cap. Separate from TRAVAI_ALLOW_NETWORK on purpose: the backend's guard against that variable still holds."""
+    return os.environ.get(LIVE_PROVIDERS_ENV_VAR) == "1"
+
+
+def is_demo_live_host(host: str) -> bool:
+    """A host that is live only because of the opt-in switch (and only counts against the per-trip provider cap)."""
+    return _matches(host, config.DEMO_LIVE_HOSTS)
+
+
 def _matches(host: str, hosts: Iterable[str]) -> bool:
     host = host.lower().rstrip(".")
     return any(host == h.lower() or host.endswith("." + h.lower()) for h in hosts)
@@ -39,7 +51,8 @@ def _matches(host: str, hosts: Iterable[str]) -> bool:
 
 def host_is_live(host: str) -> bool:
     """May this host be reached right now? Everything in gather mode, only the sandbox-live hosts otherwise."""
-    return network_allowed() or _matches(host, config.SANDBOX_LIVE_HOSTS)
+    return (network_allowed() or _matches(host, config.SANDBOX_LIVE_HOSTS)
+            or (live_providers_enabled() and _matches(host, config.DEMO_LIVE_HOSTS)))
 
 
 def claude_allowed(web: bool) -> bool:
@@ -52,7 +65,8 @@ def require_live_host(host: str, what: str = "a request") -> None:
     if not host_is_live(host):
         raise NetworkDisabled(
             f"sandbox mode: {what} to {host!r} is not allowed. Demos and live runs use cached sandbox data, "
-            f"except for {sorted(config.SANDBOX_LIVE_HOSTS)}. To gather new data, run a script with --gather "
+            f"except for {sorted(config.SANDBOX_LIVE_HOSTS)} (and {sorted(config.DEMO_LIVE_HOSTS)} when "
+            f"{LIVE_PROVIDERS_ENV_VAR}=1). To gather new data, run a script with --gather "
             f"(sets {ENV_VAR}=1)."
         )
 

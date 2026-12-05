@@ -7,6 +7,8 @@ for Kyle to tune, not decisions.
 
 from __future__ import annotations
 
+import os
+
 # Two separate allowlists. A host matches itself and its subdomains
 # ("example.com" also allows "www.example.com").
 #
@@ -33,6 +35,15 @@ FETCH_ALLOWED_HOSTS: frozenset[str] = frozenset(
 # `core._fetch`, in `fetch_guard`'s socket code and by the allowlist `_fetch` passes to the guard.
 SANDBOX_LIVE_HOSTS: frozenset[str] = frozenset({"api.geoapify.com"})
 SANDBOX_LIVE_KEYS: frozenset[str] = frozenset({"GEOAPIFY_API_KEY"})  # the only key a demo needs
+
+# DEMO_LIVE_HOSTS / DEMO_LIVE_KEYS: an opt-in second exception, for a demo that shows real, current flights and hotels.
+# Off unless TRAVAI_LIVE_FLIGHTS_HOTELS=1 (see network_policy). Only these two providers, only flight and hotel searches
+# (and the booking links for the fares found), at most MAX_LIVE_PROVIDER_CALLS_PER_TRIP real calls per trip. Anything that
+# fails, hits the cap or finds nothing falls back to the closest recording, and the price says so. Web search stays off.
+DEMO_LIVE_HOSTS: frozenset[str] = frozenset({"ignav.com", "serpapi.com"})
+DEMO_LIVE_KEYS: frozenset[str] = frozenset({"IGNAV_API_KEY", "SERP_API_KEY"})
+MAX_LIVE_PROVIDER_CALLS_PER_TRIP = int(os.environ.get("TRAVAI_LIVE_MAX_CALLS", "20"))
+LIVE_PROVIDER_TIMEOUT_SECONDS = 30  # a hung provider must not stall a live demo
 
 # SOURCE_LINK_HOSTS: hosts an option's source_url may point to. Links come from many
 # booking and ticketing sites, so a fixed list does not fit this agent yet. `validate_option`
