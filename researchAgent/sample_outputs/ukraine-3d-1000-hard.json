@@ -1,17 +1,17 @@
 {
   "request_id": "ukraine-3d-1000-hard",
   "status": "ok",
-  "generated_at": "2026-12-02T21:09:05Z",
+  "generated_at": "2026-12-02T21:40:46Z",
   "currency": "USD",
   "advisories": [
     {
       "level": "do_not_travel",
       "region": "Ukraine",
-      "summary": "Do not travel to Ukraine for any reason due to the Russia-Ukraine war . U.S. embassy operations The Embassy is open and operating in Kyiv; however, Embassy personnel are subject to movement, curfew, and activity restrictions, which may cause delays in provision of consular assistance to U.S. citizens outside of Kyiv. U.S. citizens seeking assistance, including routine services, should email KyivAC",
+      "summary": "Do not travel to Ukraine for any reason due to the Russia-Ukraine war.",
       "regions": [],
       "map_data_reliability": "poor",
       "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
-      "retrieved_at": "2026-12-02T21:09:05Z"
+      "retrieved_at": "2026-12-02T21:40:46Z"
     }
   ],
   "flights": [
@@ -930,7 +930,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "price_layer": "wikivoyage"
       },
       "duration_minutes": 30,
@@ -968,7 +968,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.67,
         "price_layer": "wikivoyage"
@@ -1008,7 +1008,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 1.11,
         "price_layer": "wikivoyage"
@@ -1048,7 +1048,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.18,
         "price_layer": "wikivoyage"
@@ -1088,7 +1088,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.22,
         "price_layer": "wikivoyage"
@@ -1127,7 +1127,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.89,
         "price_layer": "wikivoyage"
@@ -1166,7 +1166,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.11,
         "price_layer": "wikivoyage"
@@ -1206,7 +1206,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.89,
         "price_layer": "wikivoyage"
@@ -1246,7 +1246,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.11,
         "price_layer": "wikivoyage"
@@ -1285,7 +1285,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.33,
         "price_layer": "wikivoyage"
@@ -1325,7 +1325,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.33,
         "price_layer": "wikivoyage"
@@ -1364,7 +1364,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 44.75,
         "price_layer": "wikivoyage"
@@ -1403,7 +1403,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 0.33,
         "price_layer": "wikivoyage"
@@ -1443,7 +1443,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:05Z",
+        "retrieved_at": "2026-12-02T21:40:46Z",
         "fx_rate": 0.02222,
         "amount_normalized": 2.22,
         "price_layer": "wikivoyage"
@@ -1483,7 +1483,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1518,7 +1518,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1553,7 +1553,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1587,7 +1587,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1622,7 +1622,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1657,7 +1657,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1692,7 +1692,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1727,7 +1727,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1762,7 +1762,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1797,7 +1797,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1831,7 +1831,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1866,7 +1866,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1901,7 +1901,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1936,7 +1936,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1970,7 +1970,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2005,7 +2005,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2040,7 +2040,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2074,7 +2074,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2108,7 +2108,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2142,7 +2142,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2176,7 +2176,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2211,7 +2211,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2246,7 +2246,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2280,7 +2280,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2315,7 +2315,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2350,7 +2350,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2385,7 +2385,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2420,7 +2420,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2455,7 +2455,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2490,7 +2490,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2525,7 +2525,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2560,7 +2560,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2595,7 +2595,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2630,7 +2630,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2665,7 +2665,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2700,7 +2700,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2764,7 +2764,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2829,7 +2829,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2886,7 +2886,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "price_layer": "web_search",
         "fx_rate": 0.02222,
         "amount_normalized": 3.33
@@ -2952,7 +2952,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "price_layer": "web_search",
         "fx_rate": 0.02222,
         "amount_normalized": 4.44
@@ -3022,7 +3022,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3057,7 +3057,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3092,7 +3092,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3127,7 +3127,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3188,7 +3188,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3223,7 +3223,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3258,7 +3258,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $8 typical 'nature' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3293,7 +3293,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3328,7 +3328,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3363,7 +3363,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $8 typical 'nature' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3398,7 +3398,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $8 typical 'nature' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3433,7 +3433,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3498,7 +3498,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3533,7 +3533,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $8 typical 'nature' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3568,7 +3568,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3633,7 +3633,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3698,7 +3698,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3763,7 +3763,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3828,7 +3828,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3863,7 +3863,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3897,7 +3897,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3932,7 +3932,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3967,7 +3967,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4032,7 +4032,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4097,7 +4097,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4162,7 +4162,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4227,7 +4227,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4292,7 +4292,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4357,7 +4357,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4422,7 +4422,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4487,7 +4487,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4548,7 +4548,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4613,7 +4613,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4648,7 +4648,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4683,7 +4683,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 0.5 for cost tier 1. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4724,7 +4724,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:09:06Z",
+        "retrieved_at": "2026-12-02T21:40:47Z",
         "estimate_method": "Intercity bus/train estimate: $0.08/km scaled by cost tier. A taxi would cost far more.",
         "price_layer": "category_estimate"
       },
