@@ -19,7 +19,7 @@ from jsonschema import Draft202012Validator
 
 from . import sources
 from .distances import annotate_center_distances
-from .advisory_regions import mentions_place, parse_regions
+from .advisory_regions import mentions_place, parse_regions, short_summary
 from .activities import TIER_MULT, build_activities
 from . import sandbox
 from .core import ROOT, ApiError, CacheMiss, claude_json, data_mode, set_cache_ttl, set_data_mode
@@ -318,7 +318,7 @@ def advisories_step(ctx: Ctx, stops: list) -> list[dict]:
             if named:
                 ctx.notes.append(f"The State Dept advisory for {s['advisory_country']} names an area that mentions {named[0]}: "
                                  f"{r['level'].replace('_', ' ')} for {r['area']}. Check the advisory before booking.")
-        out.append({"level": hit["level"], "region": s["advisory_country"], "summary": hit["summary"][:400],
+        out.append({"level": hit["level"], "region": s["advisory_country"], "summary": short_summary(hit.get("text") or hit["summary"]),
                     "regions": regions, "map_data_reliability": rel, "source_url": hit["link"], "retrieved_at": now_iso()})
     return out
 

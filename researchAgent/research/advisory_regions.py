@@ -104,3 +104,27 @@ def mentions_place(area: str, place: str) -> bool:
     the city ("the Nairobi neighborhoods of Eastleigh and Kibera"), so show the area text, never just a flag."""
     p = _fold(place)
     return bool(p) and re.search(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", _fold(area) or "") is not None
+
+
+def short_summary(text: str, limit: int = 300) -> str:
+    """The advisory's opening sentences, cut at a sentence end that fits `limit` (never mid-word).
+
+    The summary used to be a blind character cut, which ended mid-word ("...citizens seeking assistance ... KyivAC")
+    and read badly in the UI. If even the first sentence is too long, cut at a word and add an ellipsis.
+    """
+    text = re.sub(r"\s+", " ", text or "").strip()
+    text = re.sub(r"\s+([.,;:!?])", r"\1", text)          # "war ." from stripped markup -> "war."
+    if len(text) <= limit:
+        return text
+    protected = text.replace("U.S.", "U\u2024S\u2024")      # do not end a sentence at "U.S."
+    sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", protected)
+    out = ""
+    for sent in sentences:
+        nxt = (out + " " + sent).strip()
+        if len(nxt) > limit:
+            break
+        out = nxt
+    if not out:
+        cut = protected[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:")
+        out = cut + "\u2026"
+    return out.replace("U\u2024S\u2024", "U.S.")

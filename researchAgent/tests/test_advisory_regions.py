@@ -98,3 +98,28 @@ def test_advisories_step_adds_regions_notes_and_validates_against_the_schema(mon
     schema = json.load(open(os.path.join(os.path.dirname(__file__), "..", "schema", "research_output.schema.json")))
     sub = {"$schema": schema.get("$schema"), "$defs": schema.get("$defs"), **schema["properties"]["advisories"]}
     assert list(Draft202012Validator(sub).iter_errors(out)) == []
+
+
+def test_short_summary_ends_at_a_sentence_and_fits_the_limit():
+    from research.advisory_regions import short_summary
+    text = ("Do not travel to Ukraine for any reason due to the Russia-Ukraine war . U.S. embassy operations The Embassy is open "
+            "and operating in Kyiv; however, Embassy personnel are subject to movement, curfew, and activity restrictions, which "
+            "may cause delays in provision of consular assistance to U.S. citizens outside of Kyiv. U.S. citizens seeking "
+            "assistance, including routine services, should email KyivACS@state.gov.")
+    out = short_summary(text, 300)
+    assert out == "Do not travel to Ukraine for any reason due to the Russia-Ukraine war."
+
+
+def test_short_summary_keeps_short_text_and_does_not_split_at_us():
+    from research.advisory_regions import short_summary
+    assert short_summary("Exercise normal precautions in Japan.") == "Exercise normal precautions in Japan."
+    two = "Reconsider travel to X. U.S. Embassy staff are limited. " + "More detail here. " * 20
+    out = short_summary(two, 100)
+    assert "U.S. Embassy staff are limited." in out        # "U.S." did not end a sentence
+    assert out.endswith(".") and len(out) <= 100 and not out.endswith("here")
+
+
+def test_short_summary_cuts_a_very_long_first_sentence_at_a_word():
+    from research.advisory_regions import short_summary
+    out = short_summary("word " * 200, 50)
+    assert out.endswith("…") and len(out) <= 50 and not out.rstrip("…").endswith("wor")
