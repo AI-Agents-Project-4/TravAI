@@ -1,7 +1,7 @@
 {
   "request_id": "tight-budget-borderline",
   "status": "ok",
-  "generated_at": "2026-12-02T21:40:49Z",
+  "generated_at": "2026-12-05T22:28:12Z",
   "currency": "USD",
   "advisories": [
     {
@@ -11,129 +11,52 @@
       "regions": [],
       "map_data_reliability": "good",
       "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prt.html",
-      "retrieved_at": "2026-12-02T21:40:49Z"
+      "retrieved_at": "2026-12-05T22:28:12Z"
     }
   ],
   "flights": [
     {
-      "id": "fl-synthetic-1430",
+      "id": "fl-synthetic-c73a",
       "direction": "round_trip",
       "segments": [
         {
           "from": "DEN",
-          "to": "DFW",
-          "depart_at": "2027-03-02T16:30:00",
-          "arrive_at": "2027-03-02T21:08:00",
+          "to": "FRA",
+          "depart_at": "2027-03-02T11:00:00",
+          "arrive_at": "2027-03-02T23:01:00",
           "carrier": "Synthetic Air A",
-          "flight_number": "ZA2616"
+          "flight_number": "ZA2969"
         },
         {
-          "from": "DFW",
-          "to": "LHR",
-          "depart_at": "2027-03-02T23:27:00",
-          "arrive_at": "2027-03-03T08:37:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA7302"
-        },
-        {
-          "from": "LHR",
+          "from": "FRA",
           "to": "LIS",
-          "depart_at": "2027-03-03T10:21:00",
-          "arrive_at": "2027-03-03T12:17:00",
+          "depart_at": "2027-03-03T01:12:00",
+          "arrive_at": "2027-03-03T04:54:00",
           "carrier": "Synthetic Air A",
-          "flight_number": "ZA5547"
+          "flight_number": "ZA8451"
         },
         {
           "from": "LIS",
           "to": "JFK",
-          "depart_at": "2027-03-09T10:50:00",
-          "arrive_at": "2027-03-09T10:22:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA7200"
+          "depart_at": "2027-03-08T18:10:00",
+          "arrive_at": "2027-03-08T18:58:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB502"
         },
         {
           "from": "JFK",
-          "to": "LAX",
-          "depart_at": "2027-03-09T13:11:00",
-          "arrive_at": "2027-03-09T12:31:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA6180"
-        },
-        {
-          "from": "LAX",
           "to": "DEN",
-          "depart_at": "2027-03-09T13:54:00",
-          "arrive_at": "2027-03-09T18:46:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA1922"
+          "depart_at": "2027-03-08T21:09:00",
+          "arrive_at": "2027-03-09T00:05:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB4171"
         }
       ],
-      "duration_minutes": 1663,
-      "stops": 4,
-      "cabin": "economy",
-      "price": {
-        "amount": 581.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-14302f157c2614b6e2207b20",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 3
-    },
-    {
-      "id": "fl-synthetic-8c0d",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "DEN",
-          "to": "MAD",
-          "depart_at": "2027-03-02T11:40:00",
-          "arrive_at": "2027-03-02T22:17:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD4193"
-        },
-        {
-          "from": "MAD",
-          "to": "LIS",
-          "depart_at": "2027-03-03T00:29:00",
-          "arrive_at": "2027-03-03T05:36:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD7771"
-        },
-        {
-          "from": "LIS",
-          "to": "IST",
-          "depart_at": "2027-03-09T07:20:00",
-          "arrive_at": "2027-03-09T14:42:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD4430"
-        },
-        {
-          "from": "IST",
-          "to": "DEN",
-          "depart_at": "2027-03-09T17:14:00",
-          "arrive_at": "2027-03-09T13:35:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD5650"
-        }
-      ],
-      "duration_minutes": 1451,
+      "duration_minutes": 1429,
       "stops": 2,
       "cabin": "economy",
       "price": {
-        "amount": 690.0,
+        "amount": 790.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -143,7 +66,7 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-8c0d7f3b98111681b6a32159",
+        "url": "https://synthetic.invalid/flight/synthetic-c73af4969809f605db3cc1bb",
         "provider": "synthetic"
       },
       "confidence": {
@@ -154,31 +77,47 @@
       "return_segment_start_index": 2
     },
     {
-      "id": "fl-synthetic-3abd",
+      "id": "fl-synthetic-e386",
       "direction": "round_trip",
       "segments": [
         {
           "from": "DEN",
+          "to": "IST",
+          "depart_at": "2027-03-02T18:40:00",
+          "arrive_at": "2027-03-03T09:26:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD9729"
+        },
+        {
+          "from": "IST",
           "to": "LIS",
-          "depart_at": "2027-03-02T13:20:00",
-          "arrive_at": "2027-03-03T05:04:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB594"
+          "depart_at": "2027-03-03T10:56:00",
+          "arrive_at": "2027-03-03T11:53:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD4119"
         },
         {
           "from": "LIS",
+          "to": "AMS",
+          "depart_at": "2027-03-08T18:40:00",
+          "arrive_at": "2027-03-09T00:16:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD5719"
+        },
+        {
+          "from": "AMS",
           "to": "DEN",
-          "depart_at": "2027-03-09T12:20:00",
-          "arrive_at": "2027-03-09T16:04:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA8990"
+          "depart_at": "2027-03-09T01:48:00",
+          "arrive_at": "2027-03-08T23:56:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD8612"
         }
       ],
-      "duration_minutes": 1168,
-      "stops": 0,
+      "duration_minutes": 1349,
+      "stops": 2,
       "cabin": "economy",
       "price": {
-        "amount": 729.0,
+        "amount": 802.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -188,7 +127,52 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-3abdb6e05ad47be6d4e5f8bc",
+        "url": "https://synthetic.invalid/flight/synthetic-e3863565716a767070c169ec",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-c740",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "DEN",
+          "to": "LIS",
+          "depart_at": "2027-03-02T18:10:00",
+          "arrive_at": "2027-03-03T09:54:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC4324"
+        },
+        {
+          "from": "LIS",
+          "to": "DEN",
+          "depart_at": "2027-03-08T20:20:00",
+          "arrive_at": "2027-03-09T00:04:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9636"
+        }
+      ],
+      "duration_minutes": 1168,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 1210.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-c74030f595d48a7bc546c6a2",
         "provider": "synthetic"
       },
       "confidence": {
@@ -201,20 +185,20 @@
   ],
   "lodging": [
     {
-      "id": "ho-synthetic-1db6",
-      "name": "Synthetic Hotel 6128",
+      "id": "ho-synthetic-fc99",
+      "name": "Synthetic Hotel 1827",
       "type": "apartment",
       "location": {
-        "lat": 38.72305,
-        "lng": -9.15749
+        "lat": 38.73521,
+        "lng": -9.12674
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 3.7,
-      "review_count": 399,
+      "check_out": "2027-03-08",
+      "rating": 4.5,
+      "review_count": 354,
       "price": {
-        "amount": 73.0,
+        "amount": 44.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -224,7 +208,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 511.0,
+        "amount": 264.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -234,7 +218,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-1db6c877b8a758b76c88",
+        "url": "https://synthetic.invalid/hotel/synthetic-fc991466ecacf27bf972",
         "provider": "synthetic"
       },
       "confidence": {
@@ -242,23 +226,111 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 2.5
+      "distance_to_center_km": 3.2
     },
     {
-      "id": "ho-synthetic-fc47",
-      "name": "Synthetic Hotel 5820",
-      "type": "apartment",
+      "id": "ho-synthetic-e307",
+      "name": "Synthetic Hotel 4733",
+      "type": "hotel",
       "location": {
-        "lat": 38.74768,
-        "lng": -9.13382
+        "lat": 38.7075,
+        "lng": -9.14334
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
+      "check_out": "2027-03-08",
+      "rating": 4.0,
+      "review_count": 216,
+      "price": {
+        "amount": 112.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 672.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-e30721ef71e91b3bff1a",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 0.6
+    },
+    {
+      "id": "ho-synthetic-8876",
+      "name": "Synthetic Hotel 1001",
+      "type": "hotel",
+      "location": {
+        "lat": 38.7069,
+        "lng": -9.14562
+      },
+      "area": "Lisbon",
+      "check_in": "2027-03-02",
+      "check_out": "2027-03-08",
+      "rating": 4.2,
+      "review_count": 764,
+      "price": {
+        "amount": 176.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1056.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-8876881755523faf185b",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 0.8
+    },
+    {
+      "id": "ho-synthetic-7f3d",
+      "name": "Synthetic Hotel 7751",
+      "type": "hotel",
+      "location": {
+        "lat": 38.72693,
+        "lng": -9.09041
+      },
+      "area": "Lisbon",
+      "check_in": "2027-03-02",
+      "check_out": "2027-03-08",
       "rating": 4.6,
-      "review_count": 436,
+      "review_count": 536,
       "price": {
-        "amount": 204.0,
+        "amount": 161.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -268,7 +340,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1428.0,
+        "amount": 966.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -278,7 +350,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-fc47b37a33b7d031d719",
+        "url": "https://synthetic.invalid/hotel/synthetic-7f3d4dea32b4b3887182",
         "provider": "synthetic"
       },
       "confidence": {
@@ -286,23 +358,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 4.5
+      "distance_to_center_km": 4.6
     },
     {
-      "id": "ho-synthetic-cdef",
-      "name": "Synthetic Hotel 6467",
+      "id": "ho-synthetic-0e86",
+      "name": "Synthetic Hotel 3117",
       "type": "hotel",
       "location": {
-        "lat": 38.72796,
-        "lng": -9.17535
+        "lat": 38.71568,
+        "lng": -9.168
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.1,
-      "review_count": 463,
+      "check_out": "2027-03-08",
+      "rating": 5.0,
+      "review_count": 146,
       "price": {
-        "amount": 111.0,
+        "amount": 137.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -312,7 +384,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 777.0,
+        "amount": 822.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -322,7 +394,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-cdef29ac67a6188451fb",
+        "url": "https://synthetic.invalid/hotel/synthetic-0e860f1f4278af9195b8",
         "provider": "synthetic"
       },
       "confidence": {
@@ -330,21 +402,65 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 4.1
+      "distance_to_center_km": 2.9
     },
     {
-      "id": "ho-synthetic-3f2b",
-      "name": "Synthetic Hotel 5154",
-      "type": "hotel",
+      "id": "ho-synthetic-4a2d",
+      "name": "Synthetic Hotel 5801",
+      "type": "apartment",
       "location": {
-        "lat": 38.7434,
-        "lng": -9.13992
+        "lat": 38.70333,
+        "lng": -9.14654
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 3.8,
-      "review_count": 549,
+      "check_out": "2027-03-08",
+      "rating": 3.9,
+      "review_count": 766,
+      "price": {
+        "amount": 36.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 216.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-4a2d65dbabc5f5be231a",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.0
+    },
+    {
+      "id": "ho-synthetic-8936",
+      "name": "Synthetic Hotel 6906",
+      "type": "hotel",
+      "location": {
+        "lat": 38.71919,
+        "lng": -9.12866
+      },
+      "area": "Lisbon",
+      "check_in": "2027-03-02",
+      "check_out": "2027-03-08",
+      "rating": 4.7,
+      "review_count": 217,
       "price": {
         "amount": 130.0,
         "currency": "USD",
@@ -356,7 +472,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 910.0,
+        "amount": 780.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -366,95 +482,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-3f2b521008a14440026f",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 4.0
-    },
-    {
-      "id": "ho-synthetic-a47b",
-      "name": "Synthetic Hotel 2894",
-      "type": "apartment",
-      "location": {
-        "lat": 38.72654,
-        "lng": -9.15458
-      },
-      "area": "Lisbon",
-      "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.4,
-      "review_count": 572,
-      "price": {
-        "amount": 76.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 532.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-a47b5dac18c6426e4cf3",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 2.7
-    },
-    {
-      "id": "ho-synthetic-5dbb",
-      "name": "Synthetic Hotel 1579",
-      "type": "hotel",
-      "location": {
-        "lat": 38.69502,
-        "lng": -9.1379
-      },
-      "area": "Lisbon",
-      "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.3,
-      "review_count": 826,
-      "price": {
-        "amount": 32.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 224.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-5dbbba76f1f3e3885089",
+        "url": "https://synthetic.invalid/hotel/synthetic-8936ce071a1b8781f016",
         "provider": "synthetic"
       },
       "confidence": {
@@ -465,152 +493,20 @@
       "distance_to_center_km": 1.5
     },
     {
-      "id": "ho-synthetic-2269",
-      "name": "Synthetic Hotel 7910",
-      "type": "hotel",
-      "location": {
-        "lat": 38.72546,
-        "lng": -9.17566
-      },
-      "area": "Lisbon",
-      "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.1,
-      "review_count": 1024,
-      "price": {
-        "amount": 40.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 280.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-2269bb377c9bb2152835",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 4.0
-    },
-    {
-      "id": "ho-synthetic-8bfa",
-      "name": "Synthetic Hotel 2588",
-      "type": "hotel",
-      "location": {
-        "lat": 38.69482,
-        "lng": -9.17417
-      },
-      "area": "Lisbon",
-      "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 3.9,
-      "review_count": 442,
-      "price": {
-        "amount": 82.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 574.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-8bfa755c55b2b299d6d7",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 3.6
-    },
-    {
-      "id": "ho-synthetic-15be",
-      "name": "Synthetic Hotel 9949",
-      "type": "hotel",
-      "location": {
-        "lat": 38.71263,
-        "lng": -9.14844
-      },
-      "area": "Lisbon",
-      "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.2,
-      "review_count": 982,
-      "price": {
-        "amount": 100.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 700.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-15be62eb04df20f587ca",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 1.2
-    },
-    {
-      "id": "ho-synthetic-e846",
-      "name": "Synthetic Hotel 7652",
+      "id": "ho-synthetic-60e9",
+      "name": "Synthetic Hotel 3553",
       "type": "apartment",
       "location": {
-        "lat": 38.75251,
-        "lng": -9.13691
+        "lat": 38.73877,
+        "lng": -9.13259
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.4,
-      "review_count": 733,
+      "check_out": "2027-03-08",
+      "rating": 5.0,
+      "review_count": 282,
       "price": {
-        "amount": 35.0,
+        "amount": 53.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -620,7 +516,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 245.0,
+        "amount": 318.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -630,7 +526,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-e8469f358f2294ae3642",
+        "url": "https://synthetic.invalid/hotel/synthetic-60e9b0207297abee926a",
         "provider": "synthetic"
       },
       "confidence": {
@@ -638,23 +534,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 5.0
+      "distance_to_center_km": 3.5
     },
     {
-      "id": "ho-synthetic-d9be",
-      "name": "Synthetic Hotel 4522",
-      "type": "hotel",
+      "id": "ho-synthetic-05c0",
+      "name": "Synthetic Hotel 1589",
+      "type": "apartment",
       "location": {
-        "lat": 38.7155,
-        "lng": -9.12119
+        "lat": 38.70693,
+        "lng": -9.11108
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
+      "check_out": "2027-03-08",
       "rating": 4.5,
-      "review_count": 731,
+      "review_count": 25,
       "price": {
-        "amount": 128.0,
+        "amount": 36.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -664,7 +560,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 896.0,
+        "amount": 216.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -674,7 +570,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-d9bea5a67448bca8fde1",
+        "url": "https://synthetic.invalid/hotel/synthetic-05c0edba15e507dca826",
         "provider": "synthetic"
       },
       "confidence": {
@@ -682,23 +578,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 1.6
+      "distance_to_center_km": 2.3
     },
     {
-      "id": "ho-synthetic-819b",
-      "name": "Synthetic Hotel 3019",
+      "id": "ho-synthetic-425d",
+      "name": "Synthetic Hotel 6003",
       "type": "hotel",
       "location": {
-        "lat": 38.71421,
-        "lng": -9.11677
+        "lat": 38.72119,
+        "lng": -9.10082
       },
       "area": "Lisbon",
       "check_in": "2027-03-02",
-      "check_out": "2027-03-09",
-      "rating": 4.0,
-      "review_count": 501,
+      "check_out": "2027-03-08",
+      "rating": 4.2,
+      "review_count": 75,
       "price": {
-        "amount": 61.0,
+        "amount": 189.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -708,7 +604,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 427.0,
+        "amount": 1134.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -718,7 +614,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-819b2aaaaa3ca233eabd",
+        "url": "https://synthetic.invalid/hotel/synthetic-425dcd2379ef7799c4f2",
         "provider": "synthetic"
       },
       "confidence": {
@@ -726,7 +622,95 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 1.9
+      "distance_to_center_km": 3.5
+    },
+    {
+      "id": "ho-synthetic-d32c",
+      "name": "Synthetic Hotel 3724",
+      "type": "hotel",
+      "location": {
+        "lat": 38.69924,
+        "lng": -9.11346
+      },
+      "area": "Lisbon",
+      "check_in": "2027-03-02",
+      "check_out": "2027-03-08",
+      "rating": 4.6,
+      "review_count": 222,
+      "price": {
+        "amount": 151.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 906.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-d32c0ae299ec615252f8",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.3
+    },
+    {
+      "id": "ho-synthetic-2178",
+      "name": "Synthetic Hotel 8668",
+      "type": "apartment",
+      "location": {
+        "lat": 38.71657,
+        "lng": -9.13672
+      },
+      "area": "Lisbon",
+      "check_in": "2027-03-02",
+      "check_out": "2027-03-08",
+      "rating": 4.1,
+      "review_count": 398,
+      "price": {
+        "amount": 172.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1032.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-217842c6c4f67f8beaf6",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.0
     }
   ],
   "activities": [
@@ -747,7 +731,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "price_layer": "wikivoyage"
       },
       "duration_minutes": 30,
@@ -785,7 +769,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 13.19,
         "price_layer": "wikivoyage"
@@ -824,7 +808,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 71.44,
         "price_layer": "wikivoyage"
@@ -864,7 +848,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 4.4,
         "price_layer": "wikivoyage"
@@ -904,7 +888,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 4.4,
         "price_layer": "wikivoyage"
@@ -944,7 +928,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "price_layer": "wikivoyage"
       },
       "duration_minutes": 30,
@@ -982,7 +966,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 6.59,
         "price_layer": "wikivoyage"
@@ -1022,7 +1006,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 71.44,
         "price_layer": "wikivoyage"
@@ -1062,7 +1046,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "price_layer": "wikivoyage"
       },
       "duration_minutes": 60,
@@ -1100,7 +1084,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:12Z",
         "fx_rate": 1.099,
         "amount_normalized": 2.75,
         "price_layer": "wikivoyage"
@@ -1140,7 +1124,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 5.5,
         "price_layer": "wikivoyage"
@@ -1180,7 +1164,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 1.65,
         "price_layer": "wikivoyage"
@@ -1219,7 +1203,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 20.88,
         "price_layer": "wikivoyage"
@@ -1258,7 +1242,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 2.2,
         "price_layer": "wikivoyage"
@@ -1298,7 +1282,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 4.4,
         "price_layer": "wikivoyage"
@@ -1337,7 +1321,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 19.78,
         "price_layer": "wikivoyage"
@@ -1377,7 +1361,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 5.5,
         "price_layer": "wikivoyage"
@@ -1417,7 +1401,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 8.79,
         "price_layer": "wikivoyage"
@@ -1457,7 +1441,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 4.95,
         "price_layer": "wikivoyage"
@@ -1497,7 +1481,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 34.07,
         "price_layer": "wikivoyage"
@@ -1537,7 +1521,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 16.48,
         "price_layer": "wikivoyage"
@@ -1577,7 +1561,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 384.65,
         "price_layer": "wikivoyage"
@@ -1616,7 +1600,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 16.48,
         "price_layer": "wikivoyage"
@@ -1656,7 +1640,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1691,7 +1675,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1726,7 +1710,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1761,7 +1745,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1796,7 +1780,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1830,7 +1814,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1865,7 +1849,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1900,7 +1884,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1935,7 +1919,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1969,7 +1953,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $8 typical 'nature' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2003,7 +1987,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2038,7 +2022,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2073,7 +2057,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2108,7 +2092,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2143,7 +2127,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2178,7 +2162,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2213,7 +2197,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2248,7 +2232,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2283,7 +2267,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2318,7 +2302,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2353,7 +2337,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "osm_fee"
       },
       "duration_minutes": 60,
@@ -2391,7 +2375,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2426,7 +2410,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 1.099,
         "amount_normalized": 10.99
@@ -2466,7 +2450,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 1.099,
         "amount_normalized": 4.4
@@ -2506,7 +2490,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2541,7 +2525,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2606,7 +2590,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2641,7 +2625,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2676,7 +2660,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2741,7 +2725,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2776,7 +2760,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 5.5,
         "price_layer": "wikivoyage"
@@ -2816,7 +2800,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2851,7 +2835,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2886,7 +2870,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "osm_fee"
       },
       "duration_minutes": 20,
@@ -2924,7 +2908,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2959,7 +2943,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3024,7 +3008,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "fx_rate": 1.099,
         "amount_normalized": 71.44,
         "price_layer": "wikivoyage"
@@ -3064,7 +3048,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3124,7 +3108,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "osm_fee"
       },
       "duration_minutes": 90,
@@ -3162,7 +3146,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3227,7 +3211,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3291,7 +3275,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3325,7 +3309,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3389,7 +3373,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3449,7 +3433,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3513,7 +3497,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3569,7 +3553,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3603,7 +3587,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3638,7 +3622,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3690,7 +3674,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3754,7 +3738,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3818,7 +3802,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3853,7 +3837,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3917,7 +3901,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3958,7 +3942,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4022,7 +4006,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4079,7 +4063,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4114,7 +4098,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4149,7 +4133,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4184,7 +4168,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.0 for cost tier 2. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -4225,7 +4209,7 @@
         "basis": "per_group",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:49Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
         "price_layer": "category_estimate"
       },
@@ -4242,21 +4226,21 @@
   ],
   "feasibility": {
     "budget": 1800.0,
-    "estimated_minimum_total": 1603.0,
+    "estimated_minimum_total": 1703.0,
     "verdict": "very_tight",
-    "reasoning": "Cheapest realistic combination comes to about 1,603 USD against a budget of 1,800 (89%). Largest cost: food and local transport (595). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
+    "reasoning": "Cheapest realistic combination comes to about 1,703 USD against a budget of 1,800 (95%). Largest cost: flights (790). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
     "breakdown": {
-      "flights": 581.0,
-      "lodging": 427.0,
+      "flights": 790.0,
+      "lodging": 318.0,
       "food_and_local_transport": 595.0
     }
   },
   "gaps": [],
   "notes": [
-    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps (no web access) run live.",
     "Lisbon Humberto Delgado Airport (LIS) is the main commercial airport serving Lisbon.",
     "Daily cost covers food and local transport for a mid-range traveller, set on the high side.",
-    "Dates: 2027-03-02 to 2027-03-09; 7 night(s) of lodging. Flight prices are totals for all 1 traveler(s).",
+    "Dates: 2027-03-02 to 2027-03-08 (day 1 is the arrival day, day 7 the departure day); 6 night(s) of lodging. Flight prices are totals for all 1 traveler(s).",
     "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
   ]
 }

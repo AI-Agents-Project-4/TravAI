@@ -1,7 +1,7 @@
 {
   "request_id": "group-of-four",
   "status": "ok",
-  "generated_at": "2026-12-02T21:40:49Z",
+  "generated_at": "2026-12-05T22:28:13Z",
   "currency": "USD",
   "advisories": [
     {
@@ -11,113 +11,52 @@
       "regions": [],
       "map_data_reliability": "good",
       "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isl.html",
-      "retrieved_at": "2026-12-02T21:40:50Z"
+      "retrieved_at": "2026-12-05T22:28:13Z"
     }
   ],
   "flights": [
     {
-      "id": "fl-synthetic-8962",
+      "id": "fl-synthetic-61b3",
       "direction": "round_trip",
       "segments": [
         {
           "from": "SEA",
-          "to": "MIA",
-          "depart_at": "2027-09-08T19:10:00",
-          "arrive_at": "2027-09-09T01:13:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC5257"
+          "to": "ORD",
+          "depart_at": "2027-09-08T11:50:00",
+          "arrive_at": "2027-09-08T17:58:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA6719"
         },
         {
-          "from": "MIA",
+          "from": "ORD",
           "to": "KEF",
-          "depart_at": "2027-09-09T03:32:00",
-          "arrive_at": "2027-09-09T10:54:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC1337"
-        },
-        {
-          "from": "KEF",
-          "to": "LAX",
-          "depart_at": "2027-09-14T10:30:00",
-          "arrive_at": "2027-09-14T08:19:00",
+          "depart_at": "2027-09-08T19:44:00",
+          "arrive_at": "2027-09-09T03:01:00",
           "carrier": "Synthetic Air A",
-          "flight_number": "ZA9152"
-        },
-        {
-          "from": "LAX",
-          "to": "SEA",
-          "depart_at": "2027-09-14T10:52:00",
-          "arrive_at": "2027-09-14T14:28:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA1745"
-        }
-      ],
-      "duration_minutes": 1182,
-      "stops": 2,
-      "cabin": "economy",
-      "price": {
-        "amount": 2931.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-89622828627ad311c7d0e76b",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 2
-    },
-    {
-      "id": "fl-synthetic-7eb6",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "SEA",
-          "to": "MIA",
-          "depart_at": "2027-09-08T09:10:00",
-          "arrive_at": "2027-09-08T16:06:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA4609"
-        },
-        {
-          "from": "MIA",
-          "to": "KEF",
-          "depart_at": "2027-09-08T19:01:00",
-          "arrive_at": "2027-09-09T01:31:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA3776"
+          "flight_number": "ZA750"
         },
         {
           "from": "KEF",
           "to": "DXB",
-          "depart_at": "2027-09-14T05:20:00",
-          "arrive_at": "2027-09-14T14:54:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD6421"
+          "depart_at": "2027-09-13T09:20:00",
+          "arrive_at": "2027-09-13T18:59:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC1694"
         },
         {
           "from": "DXB",
           "to": "SEA",
-          "depart_at": "2027-09-14T17:49:00",
-          "arrive_at": "2027-09-14T09:41:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD1337"
+          "depart_at": "2027-09-13T20:29:00",
+          "arrive_at": "2027-09-13T12:15:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC9515"
         }
       ],
-      "duration_minutes": 1242,
+      "duration_minutes": 1086,
       "stops": 2,
       "cabin": "economy",
       "price": {
-        "amount": 3203.0,
+        "amount": 3205.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -127,7 +66,7 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-7eb636572b8ee9a00eb2374c",
+        "url": "https://synthetic.invalid/flight/synthetic-61b33ef89e43e9b8755e8b62",
         "provider": "synthetic"
       },
       "confidence": {
@@ -138,31 +77,92 @@
       "return_segment_start_index": 2
     },
     {
-      "id": "fl-synthetic-a251",
+      "id": "fl-synthetic-8b32",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "ATL",
+          "depart_at": "2027-09-08T08:30:00",
+          "arrive_at": "2027-09-08T14:04:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC2393"
+        },
+        {
+          "from": "ATL",
+          "to": "KEF",
+          "depart_at": "2027-09-08T16:37:00",
+          "arrive_at": "2027-09-09T00:28:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC4174"
+        },
+        {
+          "from": "KEF",
+          "to": "JFK",
+          "depart_at": "2027-09-13T07:00:00",
+          "arrive_at": "2027-09-13T07:01:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB6152"
+        },
+        {
+          "from": "JFK",
+          "to": "SEA",
+          "depart_at": "2027-09-13T09:50:00",
+          "arrive_at": "2027-09-13T11:14:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB519"
+        }
+      ],
+      "duration_minutes": 1212,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 3352.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-8b32eb1d123f2e48e139122a",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-79c8",
       "direction": "round_trip",
       "segments": [
         {
           "from": "SEA",
           "to": "KEF",
-          "depart_at": "2027-09-08T05:10:00",
-          "arrive_at": "2027-09-08T18:35:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB6461"
+          "depart_at": "2027-09-08T08:30:00",
+          "arrive_at": "2027-09-08T21:55:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9241"
         },
         {
           "from": "KEF",
           "to": "SEA",
-          "depart_at": "2027-09-14T09:30:00",
-          "arrive_at": "2027-09-14T10:55:00",
+          "depart_at": "2027-09-13T09:40:00",
+          "arrive_at": "2027-09-13T11:05:00",
           "carrier": "Synthetic Air B",
-          "flight_number": "ZB7633"
+          "flight_number": "ZB7381"
         }
       ],
       "duration_minutes": 890,
       "stops": 0,
       "cabin": "economy",
       "price": {
-        "amount": 3822.0,
+        "amount": 3954.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -172,7 +172,7 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-a25168da96fa6d425d97ca0d",
+        "url": "https://synthetic.invalid/flight/synthetic-79c81b5de888e338c8136b45",
         "provider": "synthetic"
       },
       "confidence": {
@@ -183,124 +183,47 @@
       "return_segment_start_index": 1
     },
     {
-      "id": "fl-synthetic-b18c",
+      "id": "fl-synthetic-76eb",
       "direction": "round_trip",
       "segments": [
         {
           "from": "SEA",
-          "to": "DOH",
-          "depart_at": "2027-09-08T16:10:00",
-          "arrive_at": "2027-09-09T04:59:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA8757"
+          "to": "LHR",
+          "depart_at": "2027-09-08T06:20:00",
+          "arrive_at": "2027-09-08T18:41:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB7783"
         },
         {
-          "from": "DOH",
-          "to": "LAX",
-          "depart_at": "2027-09-09T06:41:00",
-          "arrive_at": "2027-09-08T22:03:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA8954"
-        },
-        {
-          "from": "LAX",
+          "from": "LHR",
           "to": "RKV",
-          "depart_at": "2027-09-09T00:33:00",
-          "arrive_at": "2027-09-09T10:48:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA7653"
+          "depart_at": "2027-09-08T21:30:00",
+          "arrive_at": "2027-09-08T23:36:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB1728"
         },
         {
           "from": "RKV",
-          "to": "ATL",
-          "depart_at": "2027-09-14T20:30:00",
-          "arrive_at": "2027-09-14T18:12:00",
+          "to": "MAD",
+          "depart_at": "2027-09-13T16:20:00",
+          "arrive_at": "2027-09-13T21:12:00",
           "carrier": "Synthetic Air A",
-          "flight_number": "ZA4326"
+          "flight_number": "ZA3695"
         },
         {
-          "from": "ATL",
-          "to": "MIA",
-          "depart_at": "2027-09-14T19:23:00",
-          "arrive_at": "2027-09-14T22:20:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA1482"
-        },
-        {
-          "from": "MIA",
+          "from": "MAD",
           "to": "SEA",
-          "depart_at": "2027-09-14T23:34:00",
-          "arrive_at": "2027-09-14T23:22:00",
+          "depart_at": "2027-09-13T23:55:00",
+          "arrive_at": "2027-09-13T19:29:00",
           "carrier": "Synthetic Air A",
-          "flight_number": "ZA4666"
+          "flight_number": "ZA2029"
         }
       ],
-      "duration_minutes": 1290,
-      "stops": 4,
-      "cabin": "economy",
-      "price": {
-        "amount": 4948.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-b18c4c2ba10027cf9e106736",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 3
-    },
-    {
-      "id": "fl-synthetic-916d",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "SEA",
-          "to": "AMS",
-          "depart_at": "2027-09-08T13:30:00",
-          "arrive_at": "2027-09-09T01:10:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA9148"
-        },
-        {
-          "from": "AMS",
-          "to": "RKV",
-          "depart_at": "2027-09-09T03:34:00",
-          "arrive_at": "2027-09-09T06:20:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA1574"
-        },
-        {
-          "from": "RKV",
-          "to": "ATL",
-          "depart_at": "2027-09-14T16:30:00",
-          "arrive_at": "2027-09-14T15:23:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC7720"
-        },
-        {
-          "from": "ATL",
-          "to": "SEA",
-          "depart_at": "2027-09-14T17:29:00",
-          "arrive_at": "2027-09-14T19:02:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC979"
-        }
-      ],
-      "duration_minutes": 1162,
+      "duration_minutes": 1225,
       "stops": 2,
       "cabin": "economy",
       "price": {
-        "amount": 6156.0,
+        "amount": 6313.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -310,7 +233,7 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-916ddbb9f977c9bcaeacf462",
+        "url": "https://synthetic.invalid/flight/synthetic-76eb595f4c9b9a88dbd453a7",
         "provider": "synthetic"
       },
       "confidence": {
@@ -321,31 +244,47 @@
       "return_segment_start_index": 2
     },
     {
-      "id": "fl-synthetic-7239",
+      "id": "fl-synthetic-663c",
       "direction": "round_trip",
       "segments": [
         {
           "from": "SEA",
+          "to": "SFO",
+          "depart_at": "2027-09-08T12:00:00",
+          "arrive_at": "2027-09-08T16:06:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD7831"
+        },
+        {
+          "from": "SFO",
           "to": "RKV",
-          "depart_at": "2027-09-08T16:10:00",
-          "arrive_at": "2027-09-09T06:37:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC2109"
+          "depart_at": "2027-09-08T18:16:00",
+          "arrive_at": "2027-09-09T04:37:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD3572"
         },
         {
           "from": "RKV",
+          "to": "ORD",
+          "depart_at": "2027-09-13T16:30:00",
+          "arrive_at": "2027-09-13T14:23:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA7407"
+        },
+        {
+          "from": "ORD",
           "to": "SEA",
-          "depart_at": "2027-09-14T20:20:00",
-          "arrive_at": "2027-09-14T20:47:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD6568"
+          "depart_at": "2027-09-13T17:07:00",
+          "arrive_at": "2027-09-13T19:41:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA7341"
         }
       ],
-      "duration_minutes": 894,
-      "stops": 0,
+      "duration_minutes": 1188,
+      "stops": 2,
       "cabin": "economy",
       "price": {
-        "amount": 6964.0,
+        "amount": 8103.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -355,7 +294,52 @@
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-723923318191dc8a78d6271d",
+        "url": "https://synthetic.invalid/flight/synthetic-663c9736f1475f257084b3fd",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-ed18",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "SEA",
+          "to": "RKV",
+          "depart_at": "2027-09-08T17:40:00",
+          "arrive_at": "2027-09-09T08:07:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB6240"
+        },
+        {
+          "from": "RKV",
+          "to": "SEA",
+          "depart_at": "2027-09-13T11:00:00",
+          "arrive_at": "2027-09-13T11:27:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB8399"
+        }
+      ],
+      "duration_minutes": 894,
+      "stops": 0,
+      "cabin": "economy",
+      "price": {
+        "amount": 9603.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-ed182fb7a3bbd27859b9d6d3",
         "provider": "synthetic"
       },
       "confidence": {
@@ -368,20 +352,20 @@
   ],
   "lodging": [
     {
-      "id": "ho-synthetic-10bc",
-      "name": "Synthetic Hotel 6179",
+      "id": "ho-synthetic-ed9a",
+      "name": "Synthetic Hotel 0441",
       "type": "hotel",
       "location": {
-        "lat": 64.1296,
-        "lng": -21.91445
+        "lat": 64.1541,
+        "lng": -21.92559
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.0,
-      "review_count": 344,
+      "check_out": "2027-09-13",
+      "rating": 4.4,
+      "review_count": 543,
       "price": {
-        "amount": 137.0,
+        "amount": 168.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -391,7 +375,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 822.0,
+        "amount": 840.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -401,7 +385,139 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-10bc665de1d2b427deb9",
+        "url": "https://synthetic.invalid/hotel/synthetic-ed9ade1e963721c5fb5e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 1.3
+    },
+    {
+      "id": "ho-synthetic-b140",
+      "name": "Synthetic Hotel 3081",
+      "type": "hotel",
+      "location": {
+        "lat": 64.1872,
+        "lng": -21.93877
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-13",
+      "rating": 4.6,
+      "review_count": 3635,
+      "price": {
+        "amount": 343.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1715.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-b140485493a273d3de0d",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.6
+    },
+    {
+      "id": "ho-synthetic-bd32",
+      "name": "Synthetic Hotel 8170",
+      "type": "hotel",
+      "location": {
+        "lat": 64.15463,
+        "lng": -21.90639
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-13",
+      "rating": 3.8,
+      "review_count": 403,
+      "price": {
+        "amount": 237.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1185.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-bd323bd64661ca22238c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.0
+    },
+    {
+      "id": "ho-synthetic-5b23",
+      "name": "Synthetic Hotel 3105",
+      "type": "hotel",
+      "location": {
+        "lat": 64.12695,
+        "lng": -21.92709
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-13",
+      "rating": 4.2,
+      "review_count": 767,
+      "price": {
+        "amount": 235.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1175.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-5b234caf97f6f273de6f",
         "provider": "synthetic"
       },
       "confidence": {
@@ -412,20 +528,20 @@
       "distance_to_center_km": 2.3
     },
     {
-      "id": "ho-synthetic-b836",
-      "name": "Synthetic Hotel 5524",
+      "id": "ho-synthetic-e374",
+      "name": "Synthetic Hotel 5756",
       "type": "hotel",
       "location": {
-        "lat": 64.16068,
-        "lng": -21.93321
+        "lat": 64.1263,
+        "lng": -21.90207
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.9,
-      "review_count": 196,
+      "check_out": "2027-09-13",
+      "rating": 3.7,
+      "review_count": 3642,
       "price": {
-        "amount": 187.0,
+        "amount": 172.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -435,7 +551,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1122.0,
+        "amount": 860.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -445,7 +561,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-b8368bcc24332637546e",
+        "url": "https://synthetic.invalid/hotel/synthetic-e374840321343a546be5",
         "provider": "synthetic"
       },
       "confidence": {
@@ -453,23 +569,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 1.7
+      "distance_to_center_km": 3.0
     },
     {
-      "id": "ho-synthetic-cb93",
-      "name": "Synthetic Hotel 0160",
-      "type": "apartment",
+      "id": "ho-synthetic-43d0",
+      "name": "Synthetic Hotel 7025",
+      "type": "hotel",
       "location": {
-        "lat": 64.15072,
-        "lng": -21.93499
+        "lat": 64.14204,
+        "lng": -21.95252
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 5.0,
-      "review_count": 350,
+      "check_out": "2027-09-13",
+      "rating": 3.8,
+      "review_count": 1161,
       "price": {
-        "amount": 287.0,
+        "amount": 183.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -479,7 +595,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1722.0,
+        "amount": 915.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -489,7 +605,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-cb93f98aec4efefd8358",
+        "url": "https://synthetic.invalid/hotel/synthetic-43d07b631bd37b19d222",
         "provider": "synthetic"
       },
       "confidence": {
@@ -500,20 +616,20 @@
       "distance_to_center_km": 0.7
     },
     {
-      "id": "ho-synthetic-b20f",
-      "name": "Synthetic Hotel 4299",
-      "type": "hotel",
+      "id": "ho-synthetic-7d14",
+      "name": "Synthetic Hotel 2174",
+      "type": "apartment",
       "location": {
-        "lat": 64.15504,
-        "lng": -21.92199
+        "lat": 64.1357,
+        "lng": -21.92187
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.6,
-      "review_count": 522,
+      "check_out": "2027-09-13",
+      "rating": 4.3,
+      "review_count": 992,
       "price": {
-        "amount": 276.0,
+        "amount": 379.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -523,7 +639,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1656.0,
+        "amount": 1895.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -533,51 +649,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-b20f2719713008461526",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 1.5
-    },
-    {
-      "id": "ho-synthetic-ba9b",
-      "name": "Synthetic Hotel 9992",
-      "type": "hotel",
-      "location": {
-        "lat": 64.15431,
-        "lng": -21.91534
-      },
-      "area": "Reykjavik",
-      "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 3.8,
-      "review_count": 981,
-      "price": {
-        "amount": 178.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 1068.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-ba9b92ddb90f6aeca160",
+        "url": "https://synthetic.invalid/hotel/synthetic-7d14610c20a8abe14934",
         "provider": "synthetic"
       },
       "confidence": {
@@ -588,20 +660,20 @@
       "distance_to_center_km": 1.6
     },
     {
-      "id": "ho-synthetic-f6a7",
-      "name": "Synthetic Hotel 3439",
+      "id": "ho-synthetic-50f6",
+      "name": "Synthetic Hotel 4712",
       "type": "hotel",
       "location": {
-        "lat": 64.1235,
-        "lng": -21.97224
+        "lat": 64.16278,
+        "lng": -21.89988
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.5,
-      "review_count": 1018,
+      "check_out": "2027-09-13",
+      "rating": 4.6,
+      "review_count": 381,
       "price": {
-        "amount": 129.0,
+        "amount": 344.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -611,7 +683,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 774.0,
+        "amount": 1720.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -621,7 +693,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-f6a76c5c250151205448",
+        "url": "https://synthetic.invalid/hotel/synthetic-50f67754200eace48e4f",
         "provider": "synthetic"
       },
       "confidence": {
@@ -629,23 +701,67 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 2.9
+      "distance_to_center_km": 2.8
     },
     {
-      "id": "ho-synthetic-3830",
-      "name": "Synthetic Hotel 2952",
+      "id": "ho-synthetic-db6d",
+      "name": "Synthetic Hotel 2061",
+      "type": "hotel",
+      "location": {
+        "lat": 64.12925,
+        "lng": -21.92998
+      },
+      "area": "Reykjavik",
+      "check_in": "2027-09-08",
+      "check_out": "2027-09-13",
+      "rating": 3.4,
+      "review_count": 382,
+      "price": {
+        "amount": 282.0,
+        "currency": "USD",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1410.0,
+        "currency": "USD",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-db6dd92342fb604c4cc4",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 2.0
+    },
+    {
+      "id": "ho-synthetic-2f72",
+      "name": "Synthetic Hotel 9427",
       "type": "apartment",
       "location": {
-        "lat": 64.15306,
-        "lng": -21.90365
+        "lat": 64.12082,
+        "lng": -21.87819
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 3.7,
-      "review_count": 1786,
+      "check_out": "2027-09-13",
+      "rating": 3.8,
+      "review_count": 1698,
       "price": {
-        "amount": 212.0,
+        "amount": 126.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -655,7 +771,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1272.0,
+        "amount": 630.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -665,7 +781,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-3830354be1c59eaba8cb",
+        "url": "https://synthetic.invalid/hotel/synthetic-2f722f7e66f184a6fe05",
         "provider": "synthetic"
       },
       "confidence": {
@@ -673,23 +789,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 2.1
+      "distance_to_center_km": 4.2
     },
     {
-      "id": "ho-synthetic-e067",
-      "name": "Synthetic Hotel 9028",
+      "id": "ho-synthetic-1c37",
+      "name": "Synthetic Hotel 0623",
       "type": "hotel",
       "location": {
-        "lat": 64.13671,
-        "lng": -21.93078
+        "lat": 64.11757,
+        "lng": -21.96265
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.8,
-      "review_count": 1193,
+      "check_out": "2027-09-13",
+      "rating": 4.5,
+      "review_count": 454,
       "price": {
-        "amount": 181.0,
+        "amount": 191.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -699,7 +815,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1086.0,
+        "amount": 955.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -709,7 +825,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-e0674149a5f2ee10b8fb",
+        "url": "https://synthetic.invalid/hotel/synthetic-1c373dd2259679f0e805",
         "provider": "synthetic"
       },
       "confidence": {
@@ -717,23 +833,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 1.2
+      "distance_to_center_km": 3.4
     },
     {
-      "id": "ho-synthetic-d8ce",
-      "name": "Synthetic Hotel 7450",
+      "id": "ho-synthetic-8ab7",
+      "name": "Synthetic Hotel 7339",
       "type": "hotel",
       "location": {
-        "lat": 64.14928,
-        "lng": -21.93758
+        "lat": 64.12345,
+        "lng": -21.91654
       },
       "area": "Reykjavik",
       "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.1,
-      "review_count": 725,
+      "check_out": "2027-09-13",
+      "rating": 4.9,
+      "review_count": 246,
       "price": {
-        "amount": 189.0,
+        "amount": 135.0,
         "currency": "USD",
         "basis": "per_night",
         "price_type": "estimate",
@@ -743,7 +859,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1134.0,
+        "amount": 675.0,
         "currency": "USD",
         "basis": "per_group",
         "price_type": "estimate",
@@ -753,7 +869,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-d8ce04d2e30bc73f2c0d",
+        "url": "https://synthetic.invalid/hotel/synthetic-8ab7cf1b7740646de8de",
         "provider": "synthetic"
       },
       "confidence": {
@@ -761,139 +877,7 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 0.5
-    },
-    {
-      "id": "ho-synthetic-1417",
-      "name": "Synthetic Hotel 8332",
-      "type": "hotel",
-      "location": {
-        "lat": 64.11224,
-        "lng": -21.88287
-      },
-      "area": "Reykjavik",
-      "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.2,
-      "review_count": 9099,
-      "price": {
-        "amount": 121.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 726.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-1417aea17bec3946381e",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 4.8
-    },
-    {
-      "id": "ho-synthetic-6214",
-      "name": "Synthetic Hotel 7038",
-      "type": "hotel",
-      "location": {
-        "lat": 64.14644,
-        "lng": -21.95954
-      },
-      "area": "Reykjavik",
-      "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.2,
-      "review_count": 973,
-      "price": {
-        "amount": 225.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 1350.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-62141db0d1036a29d65c",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 0.9
-    },
-    {
-      "id": "ho-synthetic-70b7",
-      "name": "Synthetic Hotel 8012",
-      "type": "hotel",
-      "location": {
-        "lat": 64.17063,
-        "lng": -21.91991
-      },
-      "area": "Reykjavik",
-      "check_in": "2027-09-08",
-      "check_out": "2027-09-14",
-      "rating": 4.4,
-      "review_count": 1249,
-      "price": {
-        "amount": 204.0,
-        "currency": "USD",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 1224.0,
-        "currency": "USD",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-70b73d083db1eb6d38b0",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 3.0
+      "distance_to_center_km": 2.8
     }
   ],
   "activities": [
@@ -914,7 +898,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -949,7 +933,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -984,7 +968,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1019,7 +1003,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1054,7 +1038,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1089,7 +1073,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1124,7 +1108,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1159,7 +1143,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1194,7 +1178,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1229,7 +1213,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 20.03
@@ -1299,7 +1283,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 20.43
@@ -1369,7 +1353,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1434,7 +1418,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 31.24
@@ -1504,7 +1488,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 26.43
@@ -1574,7 +1558,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 12.02
@@ -1640,7 +1624,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 32.04
@@ -1680,7 +1664,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "price_layer": "web_search",
         "fx_rate": 0.0080102,
         "amount_normalized": 8.01
@@ -1746,7 +1730,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1781,7 +1765,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1845,7 +1829,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1880,7 +1864,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1915,7 +1899,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1950,7 +1934,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -1985,7 +1969,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2020,7 +2004,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2055,7 +2039,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2120,7 +2104,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2184,7 +2168,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2248,7 +2232,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2312,7 +2296,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2376,7 +2360,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2432,7 +2416,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2466,7 +2450,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2530,7 +2514,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2594,7 +2578,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2658,7 +2642,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2711,7 +2695,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2775,7 +2759,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2839,7 +2823,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2873,7 +2857,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2918,7 +2902,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2953,7 +2937,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -2988,7 +2972,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate"
       },
@@ -3029,7 +3013,7 @@
         "basis": "per_group",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
         "price_layer": "category_estimate"
       },
@@ -3055,7 +3039,7 @@
         "basis": "per_group",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:50Z",
+        "retrieved_at": "2026-12-05T22:28:13Z",
         "estimate_method": "Rental car estimate: $60/day x 6 days, scaled by cost tier; excludes fuel and insurance.",
         "price_layer": "category_estimate"
       },
@@ -3072,22 +3056,22 @@
   ],
   "feasibility": {
     "budget": 9000.0,
-    "estimated_minimum_total": 9075.0,
+    "estimated_minimum_total": 8933.0,
     "verdict": "very_tight",
-    "reasoning": "Cheapest realistic combination comes to about 9,075 USD against a budget of 9,000 (101%). Largest cost: food and local transport (3,360). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included. The estimate is slightly over budget but within its margin of error; it may only work with the cheapest flights, lodging and meals, and the planner should say so.",
+    "reasoning": "Cheapest realistic combination comes to about 8,933 USD against a budget of 9,000 (99%). Largest cost: food and local transport (3,360). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
     "breakdown": {
-      "flights": 2931.0,
+      "flights": 3205.0,
       "car_rental": 648.0,
-      "lodging": 2136.0,
+      "lodging": 1720.0,
       "food_and_local_transport": 3360.0
     }
   },
   "gaps": [],
   "notes": [
-    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps (no web access) run live.",
     "KEF (Keflavík International) is the main international airport, about 50 km from Reykjavik. RKV (Reykjavík Domestic) is closer to the city but mainly serves domestic flights and flights to Greenland and the Faroe Islands.",
     "Iceland is very expensive for visitors. The daily cost covers food and local transport only.",
-    "Dates: 2027-09-08 to 2027-09-14; 6 night(s) of lodging. Flight prices are totals for all 4 traveler(s).",
+    "Dates: 2027-09-08 to 2027-09-13 (day 1 is the arrival day, day 6 the departure day); 5 night(s) of lodging. Flight prices are totals for all 4 traveler(s).",
     "Hotel prices are per room for up to 2 adults; the feasibility estimate assumes ceil(travelers/2) rooms.",
     "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
   ]

@@ -23,6 +23,11 @@ Owner: Kyle. Written 2026-11-24 after reading the README and `research/core.py`.
 - [ ] Optional: the UI does not show a "live" badge; fresh `fetched_at` and no stale warning are the only signal.
 - [ ] Update the threat model (T4): with the switch on, Ignav and SerpApi responses are untrusted data reaching the agent live; the fetch guard, `validate_option` and the per-trip cap apply.
 
+### Trip length off by one (fixed 2026-12-05)
+- [x] `duration_days` N used to book N nights and return on day N+1. Now you arrive on day 1 and leave on day N: N-1 nights, return flight on day N, and a 1-day trip returns the same day with no lodging (`agent.trip_dates`). Jake's mapper reads nights from the hotel's check-in and check-out, so it follows without a change; the planner still builds N itinerary days.
+- [ ] **The recordings were saved in nights.** A recording for 03-10 to 03-15 (5 nights) is an exact match for a 6-day trip now, and only a near match (an estimate) for a 5-day one. For the demo, use duration = recorded nights + 1 (Tokyo 03-10: 6 days, Paris 04-20: 6, Lisbon 03-02: 8, Lviv 04-10: 4, Honolulu 09-03: 8), or run live. The sample outputs were regenerated; the 13 cases keep their durations.
+- [ ] A same-day return (1-day trip with flights) has never been searched against Ignav; check it accepts it before demoing a 1-day trip with flights.
+
 ### Sandbox (done) and what it leaves open
 - [x] **Demos and live runs use sandbox data.** Done: flights and hotels come from recordings (nearest match), everything else from the exact-request cache, and only Geoapify and `claude -p` with tools off may run live. Web price search never runs (those places get the category estimate). Full network access needs `TRAVAI_ALLOW_NETWORK=1`, which only `--gather` sets. `data_mode()` is always "sandbox" without it.
 - [x] **Synthetic data is never a silent fallback.** Only `TRAVAI_SANDBOX_DATA=synthetic` selects it (tests, CI). With no recordings and no choice, flights and hotels become gaps.

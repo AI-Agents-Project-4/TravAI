@@ -84,7 +84,7 @@ It returns the research output (see [Output at a glance](#output-at-a-glance)). 
 |---|---|
 | `origin` | IATA code (`DEN`) or a city/address (`Denver, CO`). A city enables road routes from the origin. |
 | `destinations` | One or more places, in any form (`"Tokyo"`, `"Japan"`, `"Paris"`). Ambiguous names are resolved and the assumption is recorded in `notes`. |
-| `start_date`, `duration_days` | Trip starts on this date and lasts N days. Lodging is booked for N nights (N > 1), a deliberately high choice. A 1-day trip has no lodging. |
+| `start_date`, `duration_days` | Trip starts on this date and lasts N days: you arrive on day 1 and leave on day N, so lodging is N-1 nights and the return flight is on day N. A 1-day trip returns the same day and has no lodging. (Before 2026-12-05 this booked N nights and returned on day N+1.) |
 | `travelers`, `budget`, `currency` | Budget is in `currency`; all output prices are normalized to it. |
 | `transport_modes` | Any of `flight`, `drive`, `train`. Controls which flights and ground legs are searched. |
 | `start_point`, `end_point` | Optional ordering for multi-city trips. |
