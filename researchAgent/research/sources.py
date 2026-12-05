@@ -10,7 +10,9 @@ from typing import Optional
 
 from . import core as _core, sandbox
 from .core import ApiError, CacheMiss, data_mode, http, secret
-from .security.network_policy import host_is_live
+from .security import config as _sec
+from .security.fetch_guard import BlockedURL
+from .security.network_policy import host_is_live, live_providers_enabled
 
 DAY = 86400
 
@@ -21,56 +23,119 @@ def _ignav_headers(offline: bool = False) -> dict:
     return {"X-Api-Key": secret("IGNAV_API_KEY", offline), "Content-Type": "application/json"}
 
 
-def _no_recording(kind: str, key: dict, what: str) -> ApiError:
+def _no_recording(kind: str, key: dict, what: str, note: Optional[str] = None) -> ApiError:
     sandbox.log_miss(kind, key)
-    return ApiError(404, f"sandbox: no recorded {what} close enough to this request")
+    return ApiError(404, f"sandbox: no recorded {what} close enough to this request" + (f" ({note})" if note else ""))
+
+
+# ---------- opt-in live flights and hotels (TRAVAI_LIVE_FLIGHTS_HOTELS=1) ----------
+# In the sandbox, flights and hotels come from recordings. With the switch on, a real Ignav or SerpApi call is tried first
+# (cache-first, capped per trip in core._fetch). If it fails, hits the cap, has no key or finds nothing, the closest
+# recording is used and its price says why. Nothing here runs unless the switch is on.
+
+def _live_call(key_name: str, label: str, offline: bool, fn):
+    """Run `fn` (a cached http call) as a live lookup. Returns (data, note): data is None when it did not work, and note
+    says why (None when live lookups are simply off)."""
+    if offline or not live_providers_enabled() or sandbox.default_store().synthetic:   # synthetic data is for tests: never live
+        return None, None
+    if not _core.ENV.get(key_name):
+        return None, f"live {label} lookup skipped: {key_name} is not set"
+    try:
+        return fn(), None
+    except BlockedURL as e:
+        return None, f"live {label} lookup was blocked: {str(e)[:80]}"
+    except (ApiError, CacheMiss) as e:
+        status = getattr(e, "status", None)
+        return None, f"live {label} lookup failed" + (f" (HTTP {status})" if status else "") + (": call limit for this trip" if status == 429 else "")
+
+
+def _with_note(data: dict, note: Optional[str]) -> dict:
+    """Say on the price that a live lookup was tried and a recording is shown instead."""
+    if not note:
+        return data
+    for it in data.get("itineraries") or []:
+        if "_sandbox" in it:
+            it["_sandbox"]["note"] = f"{it['_sandbox']['note']} {note[0].upper() + note[1:]}; showing a recording."
+    if "_sandbox" in data and data["_sandbox"].get("note"):
+        data["_sandbox"]["note"] = f"{data['_sandbox']['note']} {note[0].upper() + note[1:]}; showing a recording."
+    return data
+
+
+def _live_timeout() -> int:
+    return _sec.LIVE_PROVIDER_TIMEOUT_SECONDS
 
 
 def ignav_roundtrip(origin: str, dest: str, depart: str, ret: str, adults: int, offline: bool) -> dict:
-    if data_mode() == "sandbox":
-        r = sandbox.find_flights(origin, dest, depart, ret, adults)
-        if r is None:
-            raise _no_recording("flight", {"origin": origin, "destination": dest, "departure_date": depart, "return_date": ret, "adults": adults}, "fares")
-        return r
     body = {"origin": origin, "destination": dest, "departure_date": depart, "return_date": ret}
     if adults > 1:
         body["adults"] = adults
+    if data_mode() == "sandbox":
+        live, note = _live_call("IGNAV_API_KEY", "Ignav", offline, lambda: http(
+            "POST", "https://ignav.com/api/fares/round-trip", body, _ignav_headers(offline), offline=offline, timeout=_live_timeout()))
+        if live and live.get("itineraries"):
+            return live
+        if live is not None:
+            note = "live Ignav lookup returned no fares"
+        r = sandbox.find_flights(origin, dest, depart, ret, adults)
+        if r is None:
+            raise _no_recording("flight", {"origin": origin, "destination": dest, "departure_date": depart, "return_date": ret, "adults": adults}, "fares", note)
+        return _with_note(r, note)
     return http("POST", "https://ignav.com/api/fares/round-trip", body, _ignav_headers(offline), offline=offline)
 
 
 def ignav_oneway(origin: str, dest: str, depart: str, adults: int, offline: bool) -> dict:
-    if data_mode() == "sandbox":
-        r = sandbox.find_flights(origin, dest, depart, None, adults)
-        if r is None:
-            raise _no_recording("flight", {"origin": origin, "destination": dest, "departure_date": depart, "return_date": None, "adults": adults}, "fares")
-        return r
     body = {"origin": origin, "destination": dest, "departure_date": depart}
     if adults > 1:
         body["adults"] = adults
+    if data_mode() == "sandbox":
+        live, note = _live_call("IGNAV_API_KEY", "Ignav", offline, lambda: http(
+            "POST", "https://ignav.com/api/fares/one-way", body, _ignav_headers(offline), offline=offline, timeout=_live_timeout()))
+        if live and live.get("itineraries"):
+            return live
+        if live is not None:
+            note = "live Ignav lookup returned no fares"
+        r = sandbox.find_flights(origin, dest, depart, None, adults)
+        if r is None:
+            raise _no_recording("flight", {"origin": origin, "destination": dest, "departure_date": depart, "return_date": None, "adults": adults}, "fares", note)
+        return _with_note(r, note)
     return http("POST", "https://ignav.com/api/fares/one-way", body, _ignav_headers(offline), offline=offline)
 
 
 def ignav_booking(ignav_id: str, offline: bool) -> dict:
     if data_mode() == "sandbox":
         b = sandbox.find_booking(ignav_id)
-        if b is None:
-            raise ApiError(404, "sandbox: no recorded booking link for this fare")
-        return b
+        if b is not None:
+            return b
+        # A fare found live is not in the recordings; its booking links are a live lookup too (counted against the cap).
+        live, note = _live_call("IGNAV_API_KEY", "Ignav", offline, lambda: http(
+            "POST", "https://ignav.com/api/fares/booking-links", {"ignav_id": ignav_id}, _ignav_headers(offline), offline=offline, timeout=_live_timeout()))
+        if live is not None:
+            return live
+        raise ApiError(404, "sandbox: no recorded booking link for this fare" + (f" ({note})" if note else ""))
     return http("POST", "https://ignav.com/api/fares/booking-links", {"ignav_id": ignav_id}, _ignav_headers(offline), offline=offline)
 
 
 # ---------- SerpApi (hotels) ----------
 
 def serp_hotels(query: str, check_in: str, check_out: str, adults: int, currency: str, offline: bool) -> dict:
+    def url() -> str:
+        q = urllib.parse.urlencode({"engine": "google_hotels", "q": query, "check_in_date": check_in, "check_out_date": check_out,
+                                    "adults": adults, "currency": currency, "gl": "us", "hl": "en", "api_key": secret("SERP_API_KEY", offline)})
+        return "https://serpapi.com/search.json?" + q
+
     if data_mode() == "sandbox":
+        live, note = _live_call("SERP_API_KEY", "SerpApi", offline, lambda: http("GET", url(), offline=offline, timeout=_live_timeout()))
+        if live and any(p.get("gps_coordinates") and (p.get("rate_per_night") or {}).get("extracted_lowest")
+                        for p in live.get("properties") or []):
+            return live
+        if live is not None:
+            note = "live SerpApi lookup returned no priced hotels"
         r = sandbox.find_hotels(query, check_in, check_out, adults, currency, lambda a, b: fx_rate(a, b, offline))
         if r is None:
             raise _no_recording("hotel", {"city": query.removesuffix(" hotels"), "check_in": check_in, "check_out": check_out,
-                                          "adults": adults, "currency": currency}, "hotel rates")
-        return r
-    q = urllib.parse.urlencode({"engine": "google_hotels", "q": query, "check_in_date": check_in, "check_out_date": check_out,
-                                "adults": adults, "currency": currency, "gl": "us", "hl": "en", "api_key": secret("SERP_API_KEY", offline)})
-    return http("GET", "https://serpapi.com/search.json?" + q, offline=offline)
+                                          "adults": adults, "currency": currency}, "hotel rates", note)
+        return _with_note(r, note)
+    return http("GET", url(), offline=offline)
 
 
 # ---------- Geoapify (places, geocoding, routing) ----------

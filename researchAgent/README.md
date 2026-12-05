@@ -111,6 +111,31 @@ to fit your dates. An estimate for other dates gets a Google Flights search link
 that link is for the recorded date. Every sandbox run adds a note saying the prices are recorded snapshots and when they
 were captured. With no flights found, `status` is `partial` and the feasibility verdict is `unknown`.
 
+### Live flights and hotels for a demo (opt-in)
+
+By default, flights and hotels come from recordings. For a demo that shows real, current prices, set
+`TRAVAI_LIVE_FLIGHTS_HOTELS=1` in the environment of whatever runs the agent (the backend, `run_agent.py`). It needs
+`IGNAV_API_KEY` and `SERP_API_KEY` in `researchAgent/.env`. It is a separate switch from `TRAVAI_ALLOW_NETWORK`, which
+stays unset (the backend still refuses to start with that one).
+
+- **What may go live:** only Ignav (fares and booking links) and SerpApi (hotels), plus Geoapify as before. Web search,
+  advisories, exchange rates and Wikivoyage stay cache-only, and every `claude -p` call stays tools-off.
+- **Cache first.** An identical request already in the cache is reused (no call). The backend's `cache_ttl_hours` still
+  applies, so entries older than that are refetched live. Live responses are written to `live_cache/`, which is
+  gitignored, not to the committed `tests/fixtures/`.
+- **A per-trip cap:** at most `MAX_LIVE_PROVIDER_CALLS_PER_TRIP` (20; override with `TRAVAI_LIVE_MAX_CALLS`) real calls.
+  A trip normally needs about 8 to 15 (a fare search per airport, up to 3 booking links per search, one hotel search per stop).
+  Cached requests do not count. Past the cap the run goes on and uses recordings; it does not stop.
+- **Fallback, never a made-up price.** A live call that fails, has no key, hits the cap, or finds no fares or priced hotels
+  falls back to the closest recording. The price's `confidence.notes` says "Live Ignav lookup failed (HTTP 401); showing a
+  recording." and it keeps its original `retrieved_at`.
+- **How to tell live from recorded:** live prices have no "snapshot" note and a fresh `retrieved_at`. The run's `notes` say
+  "Live lookups: N flight/hotel provider call(s)...", `_usage.live_provider_calls` has the count, and `feasibility.reasoning`
+  says whether the prices are live quotes, recorded snapshots or a mix.
+- **Not for tests or CI.** Synthetic test data is never looked up live, and an offline run never goes live.
+- **Quotas:** every live search spends Ignav and SerpApi quota (see Data sources and quotas). Check what is left first, and keep the
+  recorded sandbox as the default and the fallback for the backup video.
+
 ### Synthetic test data (safe to commit and push)
 
 Synthetic data is **never a silent fallback**: with no recordings and no choice, the store is empty and flight and hotel searches become gaps, so a demo cannot show generated prices by accident. Ask for it explicitly with `TRAVAI_SANDBOX_DATA=synthetic` (unit tests, CI, checking the pipeline). The default is `recorded`.

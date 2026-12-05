@@ -6,3 +6,4 @@ tests/outputs/
 sandbox_misses.jsonl
 sandbox_data/
 credit_ledger.jsonl
+live_cache/
