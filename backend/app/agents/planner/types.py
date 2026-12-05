@@ -80,6 +80,10 @@ class Scheduled:
     start_time: str | None = None
     end_time: str | None = None
     locked: bool = False
+    # The planner's travel buffer before this item (api-contract `travel_*`). 0/None = none.
+    travel_minutes: int | None = None
+    travel_from: str | None = None  # hotel | previous_stop | via_hotel
+    travel_basis: str | None = None  # distance | unknown_location
 
 
 @dataclass
