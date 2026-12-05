@@ -125,6 +125,9 @@ def days_to_json(days: list[DayPlan]) -> list[dict[str, Any]]:
                     "start_time": s.start_time,
                     "end_time": s.end_time,
                     "locked": s.locked,
+                    "travel_minutes": s.travel_minutes,
+                    "travel_from": s.travel_from,
+                    "travel_basis": s.travel_basis,
                 }
                 for s in d.items
             ],
@@ -141,6 +144,9 @@ def days_from_json(days: list[dict[str, Any]]) -> dict[int, list[Scheduled]]:
                 i.get("start_time"),
                 i.get("end_time"),
                 bool(i.get("locked")),
+                travel_minutes=i.get("travel_minutes"),
+                travel_from=i.get("travel_from"),
+                travel_basis=i.get("travel_basis"),
             )
             for i in d.get("items") or []
         ]

@@ -59,7 +59,16 @@ def _days(days: list[Day], trip: Trip, known: set[str]) -> dict[int, list[Schedu
                     f"Unknown option {item.option_id} for this trip.",
                 )
         out[d.day] = out.get(d.day, []) + [
-            Scheduled(i.option_id, i.start_time, i.end_time, i.locked) for i in d.items
+            Scheduled(
+                i.option_id,
+                i.start_time,
+                i.end_time,
+                i.locked,
+                travel_minutes=i.travel_minutes,
+                travel_from=i.travel_from,
+                travel_basis=i.travel_basis,
+            )
+            for i in d.items
         ]
     return out
 

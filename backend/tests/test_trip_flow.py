@@ -165,6 +165,36 @@ def test_save_recomputes_the_total_and_keeps_the_users_plan(client: TestClient) 
     assert client.get(f"/plans/{plan['id']}").json() == saved
 
 
+def test_plans_send_travel_time_before_each_timed_item(client: TestClient) -> None:
+    trip_id = plan_trip(client, TOKYO)
+    plan = client.get(f"/trips/{trip_id}/plans").json()["plans"][0]
+    arrival = plan["days"][0]["items"][0]
+    assert arrival["travel_minutes"] == 0 and arrival["travel_from"] is None
+    timed = [i for d in plan["days"] for i in d["items"][1:] if i["start_time"]]
+    assert timed
+    for item in timed:
+        assert item["travel_minutes"] >= 10
+        assert item["travel_from"] in ("hotel", "previous_stop", "via_hotel")
+        assert item["travel_basis"] in ("distance", "unknown_location", None)
+    # Each day's first timed item after the hotel leaves from the hotel.
+    assert plan["days"][1]["items"][0]["travel_from"] == "hotel"
+    assert plan["days"][-1]["items"][-1]["travel_from"] in ("hotel", "via_hotel")
+
+
+def test_save_keeps_travel_as_sent_and_leaves_it_off_edited_days(client: TestClient) -> None:
+    """The frontend drops times and travel on a day the user changed (api-contract PUT /plans)."""
+    trip_id = plan_trip(client, TOKYO)
+    plan = client.get(f"/trips/{trip_id}/plans").json()["plans"][0]
+    plan["days"][1]["items"] = [
+        {"option_id": i["option_id"], "locked": i["locked"]} for i in plan["days"][1]["items"]
+    ]
+    saved = client.put(f"/plans/{plan['id']}", json=plan).json()
+    assert saved["days"][0] == plan["days"][0]  # untouched day: the planner's values
+    assert all(
+        i["travel_minutes"] is None and i["start_time"] is None for i in saved["days"][1]["items"]
+    )
+
+
 def test_a_month_in_japan_on_500_is_honestly_infeasible(client: TestClient) -> None:
     trip_id = plan_trip(client, JAPAN_MONTH)
     body = client.get(f"/trips/{trip_id}/plans").json()

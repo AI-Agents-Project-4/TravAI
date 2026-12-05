@@ -115,3 +115,56 @@ def test_a_day_trip_only_gets_the_minimum_buffer() -> None:
     day = assemble(items, {2: [Scheduled("day-trip")]})[2]
     trip_item = next(s for s in day if s.option_id == "day-trip")
     assert minutes(trip_item.start_time) == 9 * 60 + travel.MIN_BUFFER_MINUTES
+    assert trip_item.travel_minutes == travel.MIN_BUFFER_MINUTES
+    assert trip_item.travel_from == "hotel" and trip_item.travel_basis is None
+
+
+# ---- what the UI is told (api-contract `travel_*`) ---------------------------
+
+
+def test_each_item_says_how_long_and_from_where() -> None:
+    near, far = north(0.4), north(6)
+    items = located(catalog_items(), {"hotel-cheap": HOTEL, "act-1": near, "act-2": far})
+    by_id = {
+        s.option_id: s for s in assemble(items, {2: [Scheduled("act-1"), Scheduled("act-2")]})[2]
+    }
+    first, second = by_id["act-1"], by_id["act-2"]
+    assert (first.travel_minutes, first.travel_from, first.travel_basis) == (
+        travel.buffer_minutes(HOTEL, near),
+        "hotel",
+        "distance",
+    )
+    assert (second.travel_minutes, second.travel_from, second.travel_basis) == (
+        travel.buffer_minutes(near, far),
+        "previous_stop",
+        "distance",
+    )
+    # The reported minutes are the gap the schedule actually leaves.
+    assert minutes(second.start_time) - minutes(first.end_time) == second.travel_minutes
+
+
+def test_a_place_with_no_coordinates_is_labeled_unknown() -> None:
+    items = located(catalog_items(), {"hotel-cheap": HOTEL})  # act-1 has no location
+    item = next(s for s in assemble(items, {2: [Scheduled("act-1")]})[2] if s.option_id == "act-1")
+    assert item.travel_minutes == travel.UNKNOWN_BUFFER_MINUTES
+    assert item.travel_basis == "unknown_location"
+
+
+def test_arrival_has_no_travel_and_departure_goes_via_the_hotel() -> None:
+    items = located(catalog_items(), {"hotel-cheap": HOTEL, "act-1": north(2), "transfer": HOTEL})
+    days = assemble(items, {3: [Scheduled("act-1")]})
+    arrival = days[1][0]
+    assert arrival.option_id == "transfer"
+    assert (arrival.travel_minutes, arrival.travel_from, arrival.travel_basis) == (0, None, None)
+    departure = days[3][-1]
+    assert departure.option_id == "transfer"
+    assert departure.travel_from == "via_hotel"
+    assert departure.travel_minutes == travel.buffer_minutes(north(2), HOTEL)
+
+
+def test_departure_straight_from_the_hotel_says_hotel() -> None:
+    items = located(catalog_items(), {"hotel-cheap": HOTEL, "transfer": HOTEL})
+    departure = assemble(items, {})[3][-1]
+    assert departure.option_id == "transfer"
+    assert departure.travel_from == "hotel"
+    assert departure.travel_minutes == travel.MIN_BUFFER_MINUTES
