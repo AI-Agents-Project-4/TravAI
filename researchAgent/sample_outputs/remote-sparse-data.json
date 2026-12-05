@@ -1,7 +1,7 @@
 {
   "request_id": "remote-sparse-data",
   "status": "error",
-  "generated_at": "2026-12-02T21:40:51Z",
+  "generated_at": "2026-12-05T22:28:15Z",
   "currency": "USD",
   "advisories": [],
   "flights": [],
@@ -22,7 +22,7 @@
     }
   ],
   "notes": [
-    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps (no web access) run live.",
     "Tristan da Cunha has no airport and no scheduled commercial air service, so airports is empty.",
     "Access is only by ship, typically about 6 days each way from Cape Town, South Africa (CPT). Departures are infrequent, and a few fishing and supply vessels and some expedition cruises also call. Landing depends on weather and permission from the island administration. Visitors need advance approval, and berths are limited.",
     "From DEN, fly to Cape Town (CPT), usually via a hub such as Johannesburg, London, or Doha. Then take a ship from Cape Town. Saint Helena (HLE) has flights from Johannesburg, but no ship links it to Tristan da Cunha on a regular schedule.",

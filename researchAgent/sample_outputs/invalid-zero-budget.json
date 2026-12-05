@@ -1,7 +1,7 @@
 {
   "request_id": "invalid-zero-budget",
   "status": "error",
-  "generated_at": "2026-12-02T21:40:51Z",
+  "generated_at": "2026-12-05T22:28:15Z",
   "currency": "USD",
   "advisories": [],
   "flights": [],
@@ -21,7 +21,7 @@
     }
   ],
   "notes": [
-    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps (no web access) run live.",
     "Invalid request: budget must be greater than zero"
   ]
 }

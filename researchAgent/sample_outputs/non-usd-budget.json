@@ -1,52 +1,68 @@
 {
   "request_id": "non-usd-budget",
   "status": "ok",
-  "generated_at": "2026-12-02T21:40:51Z",
+  "generated_at": "2026-12-05T22:28:15Z",
   "currency": "GBP",
   "advisories": [],
   "flights": [
     {
-      "id": "fl-synthetic-1111",
+      "id": "fl-synthetic-4ba8",
       "direction": "round_trip",
       "segments": [
         {
           "from": "LHR",
-          "to": "IST",
-          "depart_at": "2027-10-05T09:30:00",
-          "arrive_at": "2027-10-05T15:10:00",
+          "to": "SFO",
+          "depart_at": "2027-10-05T20:30:00",
+          "arrive_at": "2027-10-05T14:26:00",
           "carrier": "Synthetic Air D",
-          "flight_number": "ZD4564"
+          "flight_number": "ZD7189"
+        },
+        {
+          "from": "SFO",
+          "to": "FRA",
+          "depart_at": "2027-10-05T16:19:00",
+          "arrive_at": "2027-10-06T03:34:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD2544"
+        },
+        {
+          "from": "FRA",
+          "to": "JFK",
+          "depart_at": "2027-10-06T05:42:00",
+          "arrive_at": "2027-10-06T02:37:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD8891"
+        },
+        {
+          "from": "JFK",
+          "to": "IST",
+          "depart_at": "2027-10-08T13:40:00",
+          "arrive_at": "2027-10-08T22:55:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC1584"
         },
         {
           "from": "IST",
-          "to": "JFK",
-          "depart_at": "2027-10-05T16:23:00",
-          "arrive_at": "2027-10-05T12:49:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD1716"
+          "to": "DOH",
+          "depart_at": "2027-10-09T01:35:00",
+          "arrive_at": "2027-10-09T04:35:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC961"
         },
         {
-          "from": "JFK",
-          "to": "AMS",
-          "depart_at": "2027-10-09T05:20:00",
-          "arrive_at": "2027-10-09T13:55:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD5077"
-        },
-        {
-          "from": "AMS",
+          "from": "DOH",
           "to": "LHR",
-          "depart_at": "2027-10-09T16:07:00",
-          "arrive_at": "2027-10-09T19:38:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD4367"
+          "depart_at": "2027-10-09T06:33:00",
+          "arrive_at": "2027-10-09T06:24:00",
+          "carrier": "Synthetic Air C",
+          "flight_number": "ZC9862"
         }
       ],
-      "duration_minutes": 1057,
-      "stops": 2,
+      "duration_minutes": 1371,
+      "stops": 4,
       "cabin": "economy",
       "price": {
-        "amount": 1379.0,
+        "amount": 1385.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -55,10 +71,73 @@
         "price_layer": "api",
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
         "fx_rate": 0.76192,
-        "amount_normalized": 1050.69
+        "amount_normalized": 1055.26
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-1111e468037a1fc2b5f9acc3",
+        "url": "https://synthetic.invalid/flight/synthetic-4ba80eb1037efc51dda446a9",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 3
+    },
+    {
+      "id": "fl-synthetic-56c3",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "FRA",
+          "depart_at": "2027-10-05T19:30:00",
+          "arrive_at": "2027-10-05T23:55:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD5885"
+        },
+        {
+          "from": "FRA",
+          "to": "JFK",
+          "depart_at": "2027-10-06T02:16:00",
+          "arrive_at": "2027-10-05T23:57:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD1010"
+        },
+        {
+          "from": "JFK",
+          "to": "SFO",
+          "depart_at": "2027-10-08T06:40:00",
+          "arrive_at": "2027-10-08T06:56:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB6077"
+        },
+        {
+          "from": "SFO",
+          "to": "LHR",
+          "depart_at": "2027-10-08T09:54:00",
+          "arrive_at": "2027-10-08T21:44:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB630"
+        }
+      ],
+      "duration_minutes": 1171,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1419.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1081.16
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-56c389824844cd138d802ea9",
         "provider": "synthetic"
       },
       "confidence": {
@@ -69,94 +148,31 @@
       "return_segment_start_index": 2
     },
     {
-      "id": "fl-synthetic-ad8a",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "LHR",
-          "to": "ORD",
-          "depart_at": "2027-10-05T20:00:00",
-          "arrive_at": "2027-10-05T17:16:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB3599"
-        },
-        {
-          "from": "ORD",
-          "to": "JFK",
-          "depart_at": "2027-10-05T18:29:00",
-          "arrive_at": "2027-10-05T23:19:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB5459"
-        },
-        {
-          "from": "JFK",
-          "to": "SEA",
-          "depart_at": "2027-10-09T17:00:00",
-          "arrive_at": "2027-10-09T17:44:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC4248"
-        },
-        {
-          "from": "SEA",
-          "to": "LHR",
-          "depart_at": "2027-10-09T19:14:00",
-          "arrive_at": "2027-10-10T06:36:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC922"
-        }
-      ],
-      "duration_minutes": 1015,
-      "stops": 2,
-      "cabin": "economy",
-      "price": {
-        "amount": 1379.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
-        "fx_rate": 0.76192,
-        "amount_normalized": 1050.69
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-ad8a355090265b5fb45833d9",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 2
-    },
-    {
-      "id": "fl-synthetic-8678",
+      "id": "fl-synthetic-51a7",
       "direction": "round_trip",
       "segments": [
         {
           "from": "LHR",
           "to": "JFK",
-          "depart_at": "2027-10-05T06:50:00",
-          "arrive_at": "2027-10-05T08:56:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB1122"
-        },
-        {
-          "from": "JFK",
-          "to": "LHR",
-          "depart_at": "2027-10-09T09:40:00",
-          "arrive_at": "2027-10-09T21:46:00",
+          "depart_at": "2027-10-05T14:30:00",
+          "arrive_at": "2027-10-05T16:36:00",
           "carrier": "Synthetic Air D",
-          "flight_number": "ZD7974"
+          "flight_number": "ZD5301"
+        },
+        {
+          "from": "JFK",
+          "to": "LHR",
+          "depart_at": "2027-10-08T11:30:00",
+          "arrive_at": "2027-10-08T23:36:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD7223"
         }
       ],
       "duration_minutes": 852,
       "stops": 0,
       "cabin": "economy",
       "price": {
-        "amount": 1429.0,
+        "amount": 1444.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -165,10 +181,10 @@
         "price_layer": "api",
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
         "fx_rate": 0.76192,
-        "amount_normalized": 1088.78
+        "amount_normalized": 1100.21
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-8678b235bc63f69291184f4f",
+        "url": "https://synthetic.invalid/flight/synthetic-51a77444e9cf776a4d12ecb2",
         "provider": "synthetic"
       },
       "confidence": {
@@ -179,31 +195,157 @@
       "return_segment_start_index": 1
     },
     {
-      "id": "fl-synthetic-d93e",
+      "id": "fl-synthetic-b0a8",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "DOH",
+          "depart_at": "2027-10-05T18:00:00",
+          "arrive_at": "2027-10-06T01:18:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB8705"
+        },
+        {
+          "from": "DOH",
+          "to": "EWR",
+          "depart_at": "2027-10-06T04:00:00",
+          "arrive_at": "2027-10-05T22:50:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB1271"
+        },
+        {
+          "from": "EWR",
+          "to": "SEA",
+          "depart_at": "2027-10-08T15:10:00",
+          "arrive_at": "2027-10-08T16:05:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA5732"
+        },
+        {
+          "from": "SEA",
+          "to": "LHR",
+          "depart_at": "2027-10-08T18:09:00",
+          "arrive_at": "2027-10-09T05:22:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA9876"
+        }
+      ],
+      "duration_minutes": 1142,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1402.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1068.21
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-b0a83479e07dcaba751372cf",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-2ccf",
+      "direction": "round_trip",
+      "segments": [
+        {
+          "from": "LHR",
+          "to": "ORD",
+          "depart_at": "2027-10-05T09:50:00",
+          "arrive_at": "2027-10-05T07:15:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA3447"
+        },
+        {
+          "from": "ORD",
+          "to": "EWR",
+          "depart_at": "2027-10-05T09:27:00",
+          "arrive_at": "2027-10-05T14:10:00",
+          "carrier": "Synthetic Air A",
+          "flight_number": "ZA2767"
+        },
+        {
+          "from": "EWR",
+          "to": "JFK",
+          "depart_at": "2027-10-08T05:50:00",
+          "arrive_at": "2027-10-08T09:37:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD3980"
+        },
+        {
+          "from": "JFK",
+          "to": "LHR",
+          "depart_at": "2027-10-08T12:32:00",
+          "arrive_at": "2027-10-08T20:53:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD6975"
+        }
+      ],
+      "duration_minutes": 1163,
+      "stops": 2,
+      "cabin": "economy",
+      "price": {
+        "amount": 1444.0,
+        "currency": "USD",
+        "basis": "total_all_travelers",
+        "price_type": "estimate",
+        "includes_taxes_fees": null,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
+        "fx_rate": 0.76192,
+        "amount_normalized": 1100.21
+      },
+      "source": {
+        "url": "https://synthetic.invalid/flight/synthetic-2ccf13353e62a045aaea1bef",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
+      },
+      "return_segment_start_index": 2
+    },
+    {
+      "id": "fl-synthetic-c760",
       "direction": "round_trip",
       "segments": [
         {
           "from": "LHR",
           "to": "EWR",
-          "depart_at": "2027-10-05T17:50:00",
-          "arrive_at": "2027-10-05T19:58:00",
-          "carrier": "Synthetic Air D",
-          "flight_number": "ZD8782"
+          "depart_at": "2027-10-05T08:30:00",
+          "arrive_at": "2027-10-05T10:38:00",
+          "carrier": "Synthetic Air B",
+          "flight_number": "ZB256"
         },
         {
           "from": "EWR",
           "to": "LHR",
-          "depart_at": "2027-10-09T19:10:00",
-          "arrive_at": "2027-10-10T07:18:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC6268"
+          "depart_at": "2027-10-08T14:10:00",
+          "arrive_at": "2027-10-09T02:18:00",
+          "carrier": "Synthetic Air D",
+          "flight_number": "ZD1925"
         }
       ],
       "duration_minutes": 856,
       "stops": 0,
       "cabin": "economy",
       "price": {
-        "amount": 1329.0,
+        "amount": 1486.0,
         "currency": "USD",
         "basis": "total_all_travelers",
         "price_type": "estimate",
@@ -212,10 +354,10 @@
         "price_layer": "api",
         "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
         "fx_rate": 0.76192,
-        "amount_normalized": 1012.59
+        "amount_normalized": 1132.21
       },
       "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-d93e604b1f919a0c6ec42ea4",
+        "url": "https://synthetic.invalid/flight/synthetic-c760e7194bbf7112fb8fccbe",
         "provider": "synthetic"
       },
       "confidence": {
@@ -224,414 +366,24 @@
         "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
       },
       "return_segment_start_index": 1
-    },
-    {
-      "id": "fl-synthetic-b809",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "LHR",
-          "to": "DOH",
-          "depart_at": "2027-10-05T06:40:00",
-          "arrive_at": "2027-10-05T12:44:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA9721"
-        },
-        {
-          "from": "DOH",
-          "to": "EWR",
-          "depart_at": "2027-10-05T14:14:00",
-          "arrive_at": "2027-10-05T10:18:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA100"
-        },
-        {
-          "from": "EWR",
-          "to": "DFW",
-          "depart_at": "2027-10-09T07:10:00",
-          "arrive_at": "2027-10-09T10:26:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA4739"
-        },
-        {
-          "from": "DFW",
-          "to": "LHR",
-          "depart_at": "2027-10-09T12:47:00",
-          "arrive_at": "2027-10-09T21:39:00",
-          "carrier": "Synthetic Air A",
-          "flight_number": "ZA8384"
-        }
-      ],
-      "duration_minutes": 1087,
-      "stops": 2,
-      "cabin": "economy",
-      "price": {
-        "amount": 1386.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
-        "fx_rate": 0.76192,
-        "amount_normalized": 1056.02
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-b809a21e552d6ee54970644e",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 2
-    },
-    {
-      "id": "fl-synthetic-5f40",
-      "direction": "round_trip",
-      "segments": [
-        {
-          "from": "LHR",
-          "to": "DFW",
-          "depart_at": "2027-10-05T19:10:00",
-          "arrive_at": "2027-10-05T17:15:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC6440"
-        },
-        {
-          "from": "DFW",
-          "to": "EWR",
-          "depart_at": "2027-10-05T19:05:00",
-          "arrive_at": "2027-10-05T23:08:00",
-          "carrier": "Synthetic Air C",
-          "flight_number": "ZC3075"
-        },
-        {
-          "from": "EWR",
-          "to": "LAX",
-          "depart_at": "2027-10-09T06:20:00",
-          "arrive_at": "2027-10-09T07:31:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB6856"
-        },
-        {
-          "from": "LAX",
-          "to": "LHR",
-          "depart_at": "2027-10-09T09:53:00",
-          "arrive_at": "2027-10-09T20:50:00",
-          "carrier": "Synthetic Air B",
-          "flight_number": "ZB3384"
-        }
-      ],
-      "duration_minutes": 1108,
-      "stops": 2,
-      "cabin": "economy",
-      "price": {
-        "amount": 1424.0,
-        "currency": "USD",
-        "basis": "total_all_travelers",
-        "price_type": "estimate",
-        "includes_taxes_fees": null,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate fare statistics; not a real fare.",
-        "fx_rate": 0.76192,
-        "amount_normalized": 1084.97
-      },
-      "source": {
-        "url": "https://synthetic.invalid/flight/synthetic-5f4028aaaf56ad317e7f0f8e",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real fare. No booking link: generated test data."
-      },
-      "return_segment_start_index": 2
     }
   ],
   "lodging": [
     {
-      "id": "ho-synthetic-a078",
-      "name": "Synthetic Hotel 2936",
+      "id": "ho-synthetic-3483",
+      "name": "Synthetic Hotel 9488",
       "type": "hotel",
       "location": {
-        "lat": 40.76569,
-        "lng": -73.96009
+        "lat": 40.79852,
+        "lng": -74.03188
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.7,
-      "review_count": 1053,
-      "price": {
-        "amount": 84.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 336.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-a078f77d0169f0a3907e",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 7.1
-    },
-    {
-      "id": "ho-synthetic-4614",
-      "name": "Synthetic Hotel 7445",
-      "type": "hotel",
-      "location": {
-        "lat": 40.72988,
-        "lng": -74.01322
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.0,
-      "review_count": 1446,
-      "price": {
-        "amount": 477.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 1908.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-4614919bfc85c48d0e9c",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 2.1
-    },
-    {
-      "id": "ho-synthetic-3584",
-      "name": "Synthetic Hotel 8102",
-      "type": "hotel",
-      "location": {
-        "lat": 40.74669,
-        "lng": -74.01031
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 3.7,
-      "review_count": 2092,
-      "price": {
-        "amount": 180.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 720.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-3584e3c053f33b993f25",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 3.8
-    },
-    {
-      "id": "ho-synthetic-9c88",
-      "name": "Synthetic Hotel 0516",
-      "type": "hotel",
-      "location": {
-        "lat": 40.78269,
-        "lng": -73.96056
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 3.8,
-      "review_count": 2472,
-      "price": {
-        "amount": 135.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 540.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-9c8876ef9c1e352972df",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 8.7
-    },
-    {
-      "id": "ho-synthetic-0c81",
-      "name": "Synthetic Hotel 8825",
-      "type": "hotel",
-      "location": {
-        "lat": 40.72184,
-        "lng": -73.99449
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.0,
-      "review_count": 1456,
-      "price": {
-        "amount": 97.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 388.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-0c81a09a5b8ebda8412c",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 1.5
-    },
-    {
-      "id": "ho-synthetic-c909",
-      "name": "Synthetic Hotel 0212",
-      "type": "hotel",
-      "location": {
-        "lat": 40.74275,
-        "lng": -74.02016
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.1,
-      "review_count": 445,
-      "price": {
-        "amount": 284.0,
-        "currency": "GBP",
-        "basis": "per_night",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "total_stay_price": {
-        "amount": 1136.0,
-        "currency": "GBP",
-        "basis": "per_group",
-        "price_type": "estimate",
-        "includes_taxes_fees": true,
-        "retrieved_at": "2026-11-22T00:00:00Z",
-        "price_layer": "api",
-        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
-      },
-      "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-c909790f70a94ba73078",
-        "provider": "synthetic"
-      },
-      "confidence": {
-        "level": "low",
-        "verified": false,
-        "notes": "Synthetic test data, not a real rate."
-      },
-      "distance_to_center_km": 3.6
-    },
-    {
-      "id": "ho-synthetic-b5aa",
-      "name": "Synthetic Hotel 3114",
-      "type": "hotel",
-      "location": {
-        "lat": 40.79387,
-        "lng": -73.98977
-      },
-      "area": "New York City",
-      "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
+      "check_out": "2027-10-08",
       "rating": 4.4,
-      "review_count": 980,
+      "review_count": 505,
       "price": {
-        "amount": 146.0,
+        "amount": 173.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -641,7 +393,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 584.0,
+        "amount": 519.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -651,7 +403,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-b5aadd7373d33d4b02f3",
+        "url": "https://synthetic.invalid/hotel/synthetic-348363ec670737881737",
         "provider": "synthetic"
       },
       "confidence": {
@@ -659,23 +411,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 9.2
+      "distance_to_center_km": 9.8
     },
     {
-      "id": "ho-synthetic-ce4c",
-      "name": "Synthetic Hotel 1098",
+      "id": "ho-synthetic-c1d7",
+      "name": "Synthetic Hotel 3354",
       "type": "hotel",
       "location": {
-        "lat": 40.70945,
-        "lng": -73.97372
+        "lat": 40.73376,
+        "lng": -73.96795
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
+      "check_out": "2027-10-08",
       "rating": 3.7,
-      "review_count": 998,
+      "review_count": 908,
       "price": {
-        "amount": 191.0,
+        "amount": 145.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -685,7 +437,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 764.0,
+        "amount": 435.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -695,7 +447,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-ce4c3354b61ac076f791",
+        "url": "https://synthetic.invalid/hotel/synthetic-c1d76a318479438c33e2",
         "provider": "synthetic"
       },
       "confidence": {
@@ -703,23 +455,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 2.8
+      "distance_to_center_km": 4.0
     },
     {
-      "id": "ho-synthetic-860c",
-      "name": "Synthetic Hotel 5654",
+      "id": "ho-synthetic-192f",
+      "name": "Synthetic Hotel 6181",
       "type": "hotel",
       "location": {
-        "lat": 40.73441,
-        "lng": -73.98237
+        "lat": 40.75335,
+        "lng": -74.00192
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 3.9,
-      "review_count": 709,
+      "check_out": "2027-10-08",
+      "rating": 4.5,
+      "review_count": 1784,
       "price": {
-        "amount": 80.0,
+        "amount": 106.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -729,7 +481,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 320.0,
+        "amount": 318.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -739,7 +491,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-860caafa5ebf0ef83159",
+        "url": "https://synthetic.invalid/hotel/synthetic-192fea26c0e807861bbf",
         "provider": "synthetic"
       },
       "confidence": {
@@ -747,23 +499,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 3.2
+      "distance_to_center_km": 4.6
     },
     {
-      "id": "ho-synthetic-13e6",
-      "name": "Synthetic Hotel 4531",
+      "id": "ho-synthetic-29d6",
+      "name": "Synthetic Hotel 5526",
       "type": "hotel",
       "location": {
-        "lat": 40.77417,
-        "lng": -73.99061
+        "lat": 40.76068,
+        "lng": -73.98183
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.0,
-      "review_count": 715,
+      "check_out": "2027-10-08",
+      "rating": 4.5,
+      "review_count": 1627,
       "price": {
-        "amount": 441.0,
+        "amount": 179.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -773,7 +525,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 1764.0,
+        "amount": 537.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -783,7 +535,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-13e621004cc97b745435",
+        "url": "https://synthetic.invalid/hotel/synthetic-29d639ebce4dfa837b16",
         "provider": "synthetic"
       },
       "confidence": {
@@ -791,23 +543,243 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 7.0
+      "distance_to_center_km": 5.8
     },
     {
-      "id": "ho-synthetic-d4dc",
-      "name": "Synthetic Hotel 5877",
+      "id": "ho-synthetic-a924",
+      "name": "Synthetic Hotel 3935",
+      "type": "hotel",
+      "location": {
+        "lat": 40.74572,
+        "lng": -73.98273
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 4.3,
+      "review_count": 1079,
+      "price": {
+        "amount": 349.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1047.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-a92480aca39b95d7545e",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.2
+    },
+    {
+      "id": "ho-synthetic-bb83",
+      "name": "Synthetic Hotel 9188",
+      "type": "hotel",
+      "location": {
+        "lat": 40.76223,
+        "lng": -74.02035
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 4.5,
+      "review_count": 518,
+      "price": {
+        "amount": 111.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 333.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-bb83eeee948bc53efe5c",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 5.7
+    },
+    {
+      "id": "ho-synthetic-80de",
+      "name": "Synthetic Hotel 4530",
+      "type": "hotel",
+      "location": {
+        "lat": 40.7481,
+        "lng": -73.97778
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 3.6,
+      "review_count": 245,
+      "price": {
+        "amount": 250.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 750.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-80de94446b3a87488e4b",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.6
+    },
+    {
+      "id": "ho-synthetic-c3e9",
+      "name": "Synthetic Hotel 5082",
+      "type": "hotel",
+      "location": {
+        "lat": 40.73764,
+        "lng": -73.99469
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 4.4,
+      "review_count": 1653,
+      "price": {
+        "amount": 244.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 732.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-c3e9947329cc56df879a",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.0
+    },
+    {
+      "id": "ho-synthetic-5fcd",
+      "name": "Synthetic Hotel 0001",
+      "type": "hotel",
+      "location": {
+        "lat": 40.75284,
+        "lng": -74.01703
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 4.5,
+      "review_count": 4766,
+      "price": {
+        "amount": 212.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 636.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-5fcdf6e1308b7383ad35",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 4.6
+    },
+    {
+      "id": "ho-synthetic-227b",
+      "name": "Synthetic Hotel 1814",
       "type": "apartment",
       "location": {
-        "lat": 40.77617,
-        "lng": -73.99311
+        "lat": 40.72351,
+        "lng": -73.99809
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 4.2,
-      "review_count": 724,
+      "check_out": "2027-10-08",
+      "rating": 5.0,
+      "review_count": 1130,
       "price": {
-        "amount": 65.0,
+        "amount": 138.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -817,7 +789,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 260.0,
+        "amount": 414.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -827,7 +799,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-d4dce94344d833d1f9d0",
+        "url": "https://synthetic.invalid/hotel/synthetic-227b7c6dd655587e8830",
         "provider": "synthetic"
       },
       "confidence": {
@@ -835,23 +807,23 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 7.2
+      "distance_to_center_km": 1.4
     },
     {
-      "id": "ho-synthetic-62b4",
-      "name": "Synthetic Hotel 1141",
+      "id": "ho-synthetic-c283",
+      "name": "Synthetic Hotel 4863",
       "type": "hotel",
       "location": {
-        "lat": 40.73651,
-        "lng": -73.99247
+        "lat": 40.76441,
+        "lng": -73.99397
       },
       "area": "New York City",
       "check_in": "2027-10-05",
-      "check_out": "2027-10-09",
-      "rating": 3.6,
-      "review_count": 4170,
+      "check_out": "2027-10-08",
+      "rating": 4.0,
+      "review_count": 3060,
       "price": {
-        "amount": 165.0,
+        "amount": 195.0,
         "currency": "GBP",
         "basis": "per_night",
         "price_type": "estimate",
@@ -861,7 +833,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "total_stay_price": {
-        "amount": 660.0,
+        "amount": 585.0,
         "currency": "GBP",
         "basis": "per_group",
         "price_type": "estimate",
@@ -871,7 +843,7 @@
         "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
       },
       "source": {
-        "url": "https://synthetic.invalid/hotel/synthetic-62b4c93113839687c93e",
+        "url": "https://synthetic.invalid/hotel/synthetic-c2836a9249f029fa9181",
         "provider": "synthetic"
       },
       "confidence": {
@@ -879,7 +851,51 @@
         "verified": false,
         "notes": "Synthetic test data, not a real rate."
       },
-      "distance_to_center_km": 2.9
+      "distance_to_center_km": 5.9
+    },
+    {
+      "id": "ho-synthetic-189d",
+      "name": "Synthetic Hotel 2351",
+      "type": "hotel",
+      "location": {
+        "lat": 40.73542,
+        "lng": -74.02545
+      },
+      "area": "New York City",
+      "check_in": "2027-10-05",
+      "check_out": "2027-10-08",
+      "rating": 3.9,
+      "review_count": 512,
+      "price": {
+        "amount": 348.0,
+        "currency": "GBP",
+        "basis": "per_night",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "total_stay_price": {
+        "amount": 1044.0,
+        "currency": "GBP",
+        "basis": "per_group",
+        "price_type": "estimate",
+        "includes_taxes_fees": true,
+        "retrieved_at": "2026-11-22T00:00:00Z",
+        "price_layer": "api",
+        "estimate_method": "Synthetic test data generated from aggregate hotel-rate statistics; not a real rate."
+      },
+      "source": {
+        "url": "https://synthetic.invalid/hotel/synthetic-189d4cc58ee5899b03f4",
+        "provider": "synthetic"
+      },
+      "confidence": {
+        "level": "low",
+        "verified": false,
+        "notes": "Synthetic test data, not a real rate."
+      },
+      "distance_to_center_km": 3.1
     }
   ],
   "activities": [
@@ -900,7 +916,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -936,7 +952,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1002,7 +1018,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1038,7 +1054,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1074,7 +1090,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1110,7 +1126,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1147,7 +1163,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1183,7 +1199,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1220,7 +1236,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1256,7 +1272,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1293,7 +1309,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $16 typical 'museum' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1347,7 +1363,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 11.43
@@ -1412,7 +1428,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 11.43
@@ -1451,7 +1467,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "osm_fee"
       },
       "duration_minutes": 90,
@@ -1488,7 +1504,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 13.71
@@ -1545,7 +1561,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 11.43
@@ -1584,7 +1600,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 22.86
@@ -1654,7 +1670,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 21.33
@@ -1719,7 +1735,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1756,7 +1772,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1793,7 +1809,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'history' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1829,7 +1845,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1865,7 +1881,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1902,7 +1918,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $12 typical 'culture' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1939,7 +1955,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -1975,7 +1991,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2011,7 +2027,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2077,7 +2093,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2143,7 +2159,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2209,7 +2225,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'outdoors' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2245,7 +2261,7 @@
         "basis": "per_person",
         "price_type": "published_rate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "price_layer": "web_search",
         "fx_rate": 0.76192,
         "amount_normalized": 17.49
@@ -2284,7 +2300,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2350,7 +2366,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2416,7 +2432,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $35 typical 'entertainment' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2482,7 +2498,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2548,7 +2564,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2606,7 +2622,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2672,7 +2688,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2739,7 +2755,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2805,7 +2821,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2841,7 +2857,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2877,7 +2893,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $28 typical 'food' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2913,7 +2929,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -2979,7 +2995,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3015,7 +3031,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3051,7 +3067,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3087,7 +3103,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3124,7 +3140,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $30 typical 'nightlife' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3160,7 +3176,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3210,7 +3226,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3276,7 +3292,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3326,7 +3342,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $10 typical 'shopping' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3362,7 +3378,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3399,7 +3415,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3436,7 +3452,7 @@
         "basis": "per_person",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Category estimate: $70 typical 'day_trip' cost x 1.8 for cost tier 4. No published price was found. Set high on purpose.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3479,7 +3495,7 @@
         "basis": "per_group",
         "price_type": "estimate",
         "includes_taxes_fees": null,
-        "retrieved_at": "2026-12-02T21:40:51Z",
+        "retrieved_at": "2026-12-05T22:28:15Z",
         "estimate_method": "Taxi estimate: $4 base + $1.80/km, scaled by country cost tier. Public transit is usually cheaper.",
         "price_layer": "category_estimate",
         "fx_rate": 0.76192,
@@ -3498,22 +3514,22 @@
   ],
   "feasibility": {
     "budget": 3500.0,
-    "estimated_minimum_total": 2132.03,
+    "estimated_minimum_total": 2221.7,
     "verdict": "comfortable",
-    "reasoning": "Cheapest realistic combination comes to about 2,132 GBP against a budget of 3,500 (61%). Largest cost: flights (1,013). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
+    "reasoning": "Cheapest realistic combination comes to about 2,222 GBP against a budget of 3,500 (63%). Largest cost: flights (1,055). Flight and lodging prices are SYNTHETIC test data, not real quotes. Food and local transport are estimates set high. Activities are not included.",
     "breakdown": {
-      "flights": 1012.59,
-      "lodging": 388.0,
+      "flights": 1055.26,
+      "lodging": 435.0,
       "food_and_local_transport": 731.44
     }
   },
   "gaps": [],
   "notes": [
-    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps (no web access) run live.",
+    "Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier (see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps (no web access) run live.",
     "LGA is a third NYC airport but is mainly domestic, so JFK and EWR are listed as the main international options from London.",
     "Daily cost covers food and local transport for a mid-range traveller and is set on the high side. Accommodation is not included.",
     "Assumption for 'New York, USA': Interpreted 'New York' as New York City, New York, rather than New York State.",
-    "Dates: 2027-10-05 to 2027-10-09; 4 night(s) of lodging. Flight prices are totals for all 2 traveler(s).",
+    "Dates: 2027-10-05 to 2027-10-08 (day 1 is the arrival day, day 4 the departure day); 3 night(s) of lodging. Flight prices are totals for all 2 traveler(s).",
     "SYNTHETIC TEST DATA: flight and hotel prices are generated from aggregate statistics. They are not real quotes and not recordings. Do not show them as real prices."
   ]
 }
