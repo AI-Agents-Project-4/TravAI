@@ -16,12 +16,16 @@ from typing import Any, Optional
 
 from .security import budget as _budget
 from .security import config as sec_config
-from .security.network_policy import claude_allowed, host_is_live, network_allowed, require_live_host
+from .security.network_policy import (claude_allowed, host_is_live, is_demo_live_host, live_providers_enabled,
+                                      network_allowed, require_live_host)
 from .security.fetch_guard import BlockedURL, guarded_fetch
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HTTP_CACHE = os.path.join(ROOT, "tests", "fixtures", "http_cache")
 LLM_CACHE = os.path.join(ROOT, "tests", "fixtures", "llm_cache")
+# Real flight/hotel responses fetched live in a demo (TRAVAI_LIVE_FLIGHTS_HOTELS=1) go here, not into the committed
+# fixtures. Gitignored: they are provider data, and a live demo must not quietly add files to a public repo.
+LIVE_HTTP_CACHE = os.path.join(ROOT, "live_cache")
 UA = "travai-research-test/0.1"
 SECRET_PARAMS = {"apikey", "api_key"}
 NO_KEY = "offline-no-key"   # stands in for a missing key when replaying; never sent
@@ -113,9 +117,23 @@ def _redact(text: str) -> str:
     return text
 
 
+def _live_provider_url(url: str) -> bool:
+    return live_providers_enabled() and not network_allowed() and is_demo_live_host(urllib.parse.urlsplit(url).hostname or "")
+
+
+def cached_path(method: str, url: str, body: Any) -> str:
+    """The newest cache file for this request, from the committed fixtures or the live demo cache; else where it would be written."""
+    name = _key(method, url, body) + ".json"
+    found = [p for p in (os.path.join(LIVE_HTTP_CACHE, name), os.path.join(HTTP_CACHE, name)) if os.path.exists(p)]
+    if found:
+        return max(found, key=lambda p: json.load(open(p, encoding="utf-8")).get("saved_at", 0))
+    return os.path.join(LIVE_HTTP_CACHE if _live_provider_url(url) else HTTP_CACHE, name)
+
+
 def cache_put(method: str, url: str, body: Any, text: str) -> None:
-    os.makedirs(HTTP_CACHE, exist_ok=True)
-    open(os.path.join(HTTP_CACHE, _key(method, url, body) + ".json"), "w", encoding="utf-8").write(
+    path = os.path.join(LIVE_HTTP_CACHE if _live_provider_url(url) else HTTP_CACHE, _key(method, url, body) + ".json")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8").write(
         json.dumps({"method": method, "url": _canon_url(url), "body": body, "saved_at": time.time(), "text": _redact(text)}, ensure_ascii=False))
 
 
@@ -123,7 +141,7 @@ def http(method: str, url: str, body: Any = None, headers: Optional[dict] = None
          timeout: int = 90, ttl: Optional[float] = None, parse: bool = True):
     """Cached HTTP. ttl (seconds) lets stale entries be refetched; offline never touches the network."""
     offline = offline or not host_is_live(urllib.parse.urlsplit(url).hostname or "")  # sandbox: cache only, except live hosts
-    path = os.path.join(HTTP_CACHE, _key(method, url, body) + ".json")
+    path = cached_path(method, url, body)
     if os.path.exists(path):
         rec = json.load(open(path, encoding="utf-8"))
         eff = ttl if ttl is not None else _TTL
@@ -165,10 +183,18 @@ def _fetch(url: str, *, method: str = "GET", headers: Optional[dict] = None, bod
     if NO_KEY in url or NO_KEY in (headers or {}).values():
         raise RuntimeError("a live request needs its API key, but none is set (copy .env.example to .env and fill it in)")
     b = _budget.current()
+    if _live_provider_url(url):   # opt-in live flights and hotels: capped per trip, and never without a trip budget
+        if b is None:
+            raise ApiError(0, "live flight/hotel lookups need an active trip budget", url)
+        try:
+            b.charge_provider()
+        except _budget.ProviderLimitReached as e:
+            raise ApiError(429, str(e), url)
     if b is not None:
         b.charge_http()
     # In the sandbox the guard's own allowlist shrinks to the live hosts, so a redirect elsewhere is refused too.
-    allowed = sec_config.FETCH_ALLOWED_HOSTS if network_allowed() else sec_config.SANDBOX_LIVE_HOSTS
+    allowed = (sec_config.FETCH_ALLOWED_HOSTS if network_allowed()
+               else sec_config.SANDBOX_LIVE_HOSTS | (sec_config.DEMO_LIVE_HOSTS if live_providers_enabled() else frozenset()))
     r = guarded_fetch(url, allowed_hosts=allowed, method=method, headers=headers, body=body,
                       timeout=timeout, max_bytes=sec_config.API_MAX_RESPONSE_BYTES)
     if r.truncated:

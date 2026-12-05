@@ -29,6 +29,10 @@ class BudgetExceeded(Exception):
         self.limit = limit
 
 
+class ProviderLimitReached(Exception):
+    """The per-trip cap on live flight/hotel provider calls was reached. Not fatal: the caller uses a recording."""
+
+
 @dataclass(frozen=True)
 class Limits:
     max_tool_calls: int = config.MAX_TOOL_CALLS_PER_TRIP
@@ -38,6 +42,7 @@ class Limits:
     max_http_calls: int = config.MAX_HTTP_CALLS_PER_TRIP
     max_llm_calls: int = config.MAX_LLM_CALLS_PER_TRIP
     max_cost_usd: float = config.MAX_COST_USD_PER_TRIP
+    max_provider_calls: int = config.MAX_LIVE_PROVIDER_CALLS_PER_TRIP
 
 
 @dataclass(frozen=True)
@@ -61,6 +66,7 @@ class TripBudget:
     tokens: int = 0
     cost_usd: float = 0.0
     pages: int = 0
+    provider_calls: int = 0   # real Ignav / SerpApi calls (opt-in live flights and hotels)
     stopped_by: Optional[str] = None
     model_calls: list = field(default_factory=list)
 
@@ -110,6 +116,15 @@ class TripBudget:
         """Call before every real network request (not cache hits)."""
         self._charge("http_calls", "http_calls", self.limits.max_http_calls)
 
+    def charge_provider(self) -> None:
+        """Call before every real Ignav or SerpApi request. Past the cap it raises ProviderLimitReached, which does NOT
+        stop the run: the agent falls back to a recording for that search."""
+        with self._lock:
+            self._check_spend()
+            if self.provider_calls >= self.limits.max_provider_calls:
+                raise ProviderLimitReached(f"live provider call limit is {self.limits.max_provider_calls} per trip")
+            self.provider_calls += 1
+
     def charge_llm(self) -> None:
         """Call before every real model call (not cache hits)."""
         self._charge("llm_calls", "llm_calls", self.limits.max_llm_calls)
@@ -149,6 +164,7 @@ class TripBudget:
             "http_calls": self.http_calls,
             "llm_calls": self.llm_calls,
             "pages": self.pages,
+            "live_provider_calls": self.provider_calls,
             "tokens": self.tokens,
             "cost_usd": round(self.cost_usd, 4),
             "seconds": round(self.clock() - self._started, 2),

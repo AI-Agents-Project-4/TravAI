@@ -15,6 +15,14 @@ Owner: Kyle. Written 2026-11-24 after reading the README and `research/core.py`.
 - [ ] Still open: tell Jake about `advisories[].regions` and `distance_to_center_km` (not in `docs/api-contract.md`); `data_origin` is only `details.synthetic` plus `confidence_notes` text, so a recorded snapshot isn't labelled as such.
 - [ ] `validate_option` is not applied to the agent's own output (the backend maps it instead). Decide whether to delete `research/security/fixtures.py` and the unused parts, or apply it in the backend.
 
+### Live flights and hotels for the demo (built 2026-12-05)
+- [x] Opt-in `TRAVAI_LIVE_FLIGHTS_HOTELS=1`: Ignav and SerpApi only, cache-first, capped at 20 real calls per trip, falls back to the closest recording (and says so on the price). Separate from `TRAVAI_ALLOW_NETWORK`, so the backend's startup guard is unchanged. Live responses go to the gitignored `live_cache/`. Tests in `tests/security/test_live_providers.py` (fake transport, no network). README section "Live flights and hotels for a demo (opt-in)".
+- [ ] **Not yet tried against the real providers.** The real HTTPS transport has still never run against Ignav or SerpApi (all tests fake it). Run one trip with the switch on and real keys and check: `_usage.live_provider_calls`, that a live fare has a booking link, and that nothing lands outside `live_cache/`.
+- [ ] **Check the quotas first** (Ignav 1,000 requests, SerpApi 250 searches a month). A trip uses roughly 8 to 15 provider calls, so decide how many live demo trips you can afford.
+- [ ] Jake: the backend env needs `TRAVAI_LIVE_FLIGHTS_HOTELS=1` and `RESEARCH_REUSE_HOURS=0` (otherwise a repeat of a trip from the last 24 hours is served from Postgres and skips research); his `research_agent.py` docstring says the backend never reaches the providers, which is no longer true with the switch on. No code change needed on his side.
+- [ ] Optional: the UI does not show a "live" badge; fresh `fetched_at` and no stale warning are the only signal.
+- [ ] Update the threat model (T4): with the switch on, Ignav and SerpApi responses are untrusted data reaching the agent live; the fetch guard, `validate_option` and the per-trip cap apply.
+
 ### Sandbox (done) and what it leaves open
 - [x] **Demos and live runs use sandbox data.** Done: flights and hotels come from recordings (nearest match), everything else from the exact-request cache, and only Geoapify and `claude -p` with tools off may run live. Web price search never runs (those places get the category estimate). Full network access needs `TRAVAI_ALLOW_NETWORK=1`, which only `--gather` sets. `data_mode()` is always "sandbox" without it.
 - [x] **Synthetic data is never a silent fallback.** Only `TRAVAI_SANDBOX_DATA=synthetic` selects it (tests, CI). With no recordings and no choice, flights and hotels become gaps.

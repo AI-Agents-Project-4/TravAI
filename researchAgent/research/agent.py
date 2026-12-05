@@ -23,7 +23,7 @@ from .advisory_regions import mentions_place, parse_regions, short_summary
 from .activities import TIER_MULT, build_activities
 from . import sandbox
 from .core import ROOT, ApiError, CacheMiss, claude_json, data_mode, set_cache_ttl, set_data_mode
-from .security.network_policy import network_allowed
+from .security.network_policy import live_providers_enabled, network_allowed
 from .pricing import make_price, now_iso
 from .security.budget import BudgetExceeded, Limits, TripBudget, map_in_context, submit_in_context, use as use_budget
 
@@ -426,8 +426,13 @@ def _price_basis_phrase(out: dict) -> str:
         return "Flight and lodging prices are SYNTHETIC test data, not real quotes."
     if any(i["price"].get("price_type") == "estimate" for i in items):
         return "Some flight and lodging prices are estimates adapted from recorded snapshots and rounded up."
-    if data_mode() == "sandbox":
+    recorded = [i for i in items if "snapshot" in ((i.get("confidence") or {}).get("notes") or "").lower()]
+    if data_mode() == "sandbox" and (not live_providers_enabled() or len(recorded) == len(items)):
         return "Flight and lodging prices are recorded snapshots, not live quotes."
+    if data_mode() == "sandbox" and recorded:
+        return "Some flight and lodging prices are live quotes from this research; the rest are recorded snapshots (see each retrieved_at)."
+    if data_mode() == "sandbox":
+        return "Flight and lodging prices are live quotes retrieved during this research (see each retrieved_at)."
     return "Flight and lodging prices are quotes from when they were retrieved."
 
 
@@ -537,9 +542,11 @@ def run(req: dict, *, offline: bool = False, now: Optional[datetime] = None, pro
     sandbox = not network_allowed()       # core.http / core.claude_json enforce it per host; this only labels the run
     ctx = Ctx(req, offline, now, progress)
     if sandbox:
+        live_fh = live_providers_enabled() and not offline
         ctx.notes.append("Sandbox mode: advisories, exchange rates, curated listings and web price lookups come from data collected earlier "
-                         "(see each price's retrieved_at for its age). Only map lookups (Geoapify) and the model's own reasoning steps "
-                         "(no web access) run live.")
+                         "(see each price's retrieved_at for its age). Only map lookups (Geoapify), the model's own reasoning steps "
+                         "(no web access)" + (" and flight and hotel searches (Ignav, SerpApi; capped per trip, see below)" if live_fh else "")
+                         + " run live.")
     rid = req.get("request_id") or uuid.uuid4().hex[:12]
     budget = TripBudget(limits or Limits())
     try:
@@ -554,6 +561,10 @@ def run(req: dict, *, offline: bool = False, now: Optional[datetime] = None, pro
         out["gaps"].append({"category": "other", "reason": f"Research stopped early: the per-trip {budget.stopped_by} limit was reached"})
         if out["status"] == "ok":
             out["status"] = "partial"
+    if sandbox and budget.provider_calls:
+        out["notes"].append(f"Live lookups: {budget.provider_calls} flight/hotel provider call(s) (Ignav, SerpApi) were made for this trip. "
+                            "Prices from them are current (see retrieved_at); any search that failed, hit the per-trip cap or found nothing "
+                            "uses the closest recording, and its price says so.")
     out["_usage"] = {**budget.usage(), "network": "sandbox" if sandbox else "live"}
     return _finish(out)
 
