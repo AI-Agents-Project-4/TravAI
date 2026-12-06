@@ -2,7 +2,7 @@ import json, os, sys
 from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from research.activities import estimate_price, parse_hours
-from research.agent import pick_flights, split_nights, validate_request
+from research.agent import pick_flights, split_nights, trip_dates, validate_request
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures")
 TODAY = date(2026, 11, 22)
@@ -116,3 +116,12 @@ def test_with_scheme_adds_http_only_when_missing():
     assert with_scheme("https://a.example") == "https://a.example"
     assert with_scheme("http://a.example") == "http://a.example"
     assert with_scheme("  ") is None and with_scheme(None) is None
+
+
+def test_trip_dates_arrive_on_day_one_and_leave_on_day_n():
+    from datetime import date
+    start = date(2027, 3, 10)
+    assert trip_dates(start, 5) == (date(2027, 3, 14), 4)      # day 1 = Mar 10, day 5 = Mar 14, four nights
+    assert trip_dates(start, 2) == (date(2027, 3, 11), 1)
+    assert trip_dates(start, 1) == (start, 0)                  # a 1-day trip is same-day, no lodging
+    assert trip_dates(start, 30) == (date(2027, 4, 8), 29)

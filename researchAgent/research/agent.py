@@ -508,6 +508,13 @@ def _nights_cache(ctx, n_stops, total):
     return split_nights(total, n_stops)
 
 
+def trip_dates(start: date, days: int) -> tuple[date, int]:
+    """(last day of the trip, nights of lodging). Arrive on day 1, leave on day N: N days need N-1 nights, and the return
+    flight is on day N. A 1-day trip returns the same day and has no lodging."""
+    nights = max(days - 1, 0)
+    return start + timedelta(days=nights), nights
+
+
 def split_nights(total: int, n: int) -> list[int]:
     base, rem = divmod(total, n)
     return [base + (1 if i < rem else 0) for i in range(n)]
@@ -601,10 +608,9 @@ def _run(req: dict, ctx: Ctx, rid: str, now: datetime, offline: bool) -> dict:
 
     start = date.fromisoformat(req["start_date"])
     days = int(req["duration_days"])
-    end = start + timedelta(days=days)
-    nights_total = days if days > 1 else 0
+    end, nights_total = trip_dates(start, days)
     nights = split_nights(nights_total, len(stops))
-    ctx.notes.append(f"Dates: {start} to {end}; {nights_total} night(s) of lodging. Flight prices are totals for all {req['travelers']} traveler(s).")
+    ctx.notes.append(f"Dates: {start} to {end} (day 1 is the arrival day, day {days} the departure day); {nights_total} night(s) of lodging. Flight prices are totals for all {req['travelers']} traveler(s).")
     if int(req["travelers"]) > 2:
         ctx.notes.append("Hotel prices are per room for up to 2 adults; the feasibility estimate assumes ceil(travelers/2) rooms.")
 
